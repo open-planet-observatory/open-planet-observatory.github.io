@@ -23,6 +23,11 @@ const logoB64 = (await fs.readFile(path.join(ROOT, 'src', 'brand', 'owlmanac-96.
 const astro = (await read('node_modules/astronomy-engine/astronomy.browser.min.js')).replace(/<\/script/g, '<\\/script');
 const CESIUM_VERSION = JSON.parse(await read('node_modules/cesium/package.json')).version;
 const ionToken = process.env.CESIUM_ION_TOKEN || '';
+// Pull-request preview (20 Nov 2026, .github/workflows/preview.yml): OWL_PREVIEW=1 marks the build as a preview of a proposed
+// change — a fixed banner saying so and when its data was copied from the live site, and no search-engine indexing.
+// Never set by the publish workflow, so theowlmanac.com is built exactly as before.
+const PREVIEW = process.env.OWL_PREVIEW === '1';
+const PREVIEW_SHA = (process.env.OWL_PREVIEW_SHA || '').replace(/[^0-9a-f]/gi, '').slice(0, 7);
 // Intro splash (hosted only): painted before any script runs, so the first thing a visitor sees is the Owlmanac art. owlmanac.js dismisses it.
 // Skipped when the page is opened straight into a sky view, when the visitor already saw it this session, or when ?nosplash is set.
 // BRAND RULE: the splash title keeps its ™ (<sup class="tm">); never ®. See README "Trademarks".
@@ -56,7 +61,7 @@ if (mode === 'hosted') {
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theowlmanac.com/">
 <link rel="canonical" href="${SITE_URL}">
-<script type="application/ld+json">${JSON.stringify(LD).replace(/</g, '\\u003c')}</script>
+${PREVIEW ? '<meta name="robots" content="noindex,nofollow">\n' : ''}<script type="application/ld+json">${JSON.stringify(LD).replace(/</g, '\\u003c')}</script>
 <meta property="og:image" content="https://theowlmanac.com/brand/owl-share-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -92,6 +97,10 @@ ${SPLASH}
   // files served at the site root (robots.txt, ...): everything in src/root, plus a sitemap dated with the build day.
   // The site is one page; hash routes (#page=...) are not separate addresses, so the sitemap lists only the home page.
   await fs.cp(path.join(ROOT, 'src', 'root'), out, { recursive: true });
+  if (PREVIEW) { // a preview is never indexed: robots.txt closed, and Cloudflare Pages sends X-Robots-Tag on every file (_headers)
+    await fs.writeFile(path.join(out, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
+    await fs.writeFile(path.join(out, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow\n');
+  }
   await fs.writeFile(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${SITE_URL}</loc>\n    <lastmod>${new Date().toISOString().slice(0, 10)}</lastmod>\n  </url>\n</urlset>\n`);
   await fs.cp(path.join(ROOT, 'src', 'assets'), path.join(out, 'assets'), { recursive: true });
   await fs.copyFile(path.join(ROOT, 'src', 'stars.js'), path.join(out, 'stars.js'));
@@ -105,7 +114,12 @@ ${SPLASH}
   await fs.mkdir(path.join(out, 'data'), { recursive: true });
   // visit counts (GoatCounter, aggregate only; see src/stats.js and DATA_POLICY.md "Visitors"): hosted site only, last script on the page
   const statsJs = await read('src/stats.js'), railJs = await read('src/railfmt.js'); /* the rail layout runs after every script that adds to the rail */
-  await fs.writeFile(path.join(out, 'index.html'), head + s + `\n<script>${railJs}</script>\n<script>${statsJs}</script>\n</body></html>\n`);
+  let banner = '';
+  if (PREVIEW) {
+    let when = 'unknown time'; try { const m = JSON.parse(await fs.readFile(path.join(dataDir, 'meta.json'), 'utf8')); if (m.updated) when = new Date(m.updated).toISOString().slice(0, 16).replace('T', ' ') + ' UTC'; } catch { }
+    banner = `\n<style>#owlPreview{position:fixed;left:50%;top:env(safe-area-inset-top);transform:translateX(-50%);z-index:2147483000;max-width:calc(100vw - 8px);box-sizing:border-box;padding:2px 9px;border-radius:0 0 6px 6px;background:#7a1f12;color:#fff;font:600 11px/1.4 system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;box-shadow:0 1px 4px rgba(0,0,0,.5)}@media(max-width:640px){#owlPreview .w{display:none}}</style><div id="owlPreview" role="note" title="Preview of a proposed change, not the live site. Data copied from theowlmanac.com at ${when}; it does not refresh here.">PREVIEW<span class="w">${PREVIEW_SHA ? ' ' + PREVIEW_SHA : ''} · not the live site</span> · data copied ${when}<span class="w">, not refreshed</span></div>`;
+  }
+  await fs.writeFile(path.join(out, 'index.html'), head + s + banner + `\n<script>${railJs}</script>\n<script>${statsJs}</script>\n</body></html>\n`);
   // data files, and data subfolders such as fcst/ (the forecast); a folder already in place (collector wrote straight into it) is left as is
   for (const e of await fs.readdir(dataDir, { withFileTypes: true })) { const s = path.join(dataDir, e.name), d = path.join(out, 'data', e.name);
     if (e.isDirectory()) { if (path.resolve(s) !== path.resolve(d)) await fs.cp(s, d, { recursive: true }); } else await fs.copyFile(s, d); }
