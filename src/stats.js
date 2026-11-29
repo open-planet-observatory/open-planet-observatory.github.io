@@ -3,7 +3,8 @@
 // Sent straight to GoatCounter as a plain image request: no third-party script runs on the page, no cookies, nothing
 // stored in the browser except the visitor's own opt-out. GoatCounter keeps totals by page/event, referrer, browser,
 // screen size and country (no regions); it never receives anything that identifies a person. See DATA_POLICY.md "Visitors".
-// Opt out on this browser: open the site with ?stats=off (and ?stats=on to undo). Hosted site only; never on localhost.
+// Opt out on this browser: open the site with ?stats=off (and ?stats=on to undo). Counts only on theowlmanac.com and
+// www.theowlmanac.com: never on localhost, a pull-request preview, theowlmanac.pages.dev or the GitHub Pages copy (20 Nov 2026).
 (function () {
   const END = 'https://owlmanac.goatcounter.com/count';
   let off = false;
@@ -12,9 +13,9 @@
     if (q === 'off') localStorage.setItem('skipgc', 't'); else if (q === 'on') localStorage.removeItem('skipgc');
     off = localStorage.getItem('skipgc') === 't';
   } catch (e) { }
-  const local = /^(localhost|127\.|\[::1\]|0\.0\.0\.0)|\.local$/.test(location.hostname) || location.protocol === 'file:';
+  const site = /^(www\.)?theowlmanac\.com$/.test(location.hostname) && location.protocol === 'https:';
   const test = window.__statsTest === true;
-  if (off || (local && !test) || (navigator.webdriver && !test)) { window.OwlStats = { count() { }, on: false }; return; }
+  if (off || (!site && !test) || (navigator.webdriver && !test)) { window.OwlStats = { count() { }, on: false }; return; }
   const scr = [screen.width, screen.height, devicePixelRatio || 1].join(',');
   const send = (p, ev, title) => {
     const u = new URLSearchParams({ p, t: title || p, s: scr, rnd: Math.random().toString(36).slice(2) });

@@ -1,0 +1,162 @@
+# Preview (20 Nov 2026, testing plan step 2): every pull request's change, built with the LATEST LIVE DATA, published to its
+# own Cloudflare Pages preview address, https://<branch>.theowlmanac.pages.dev, so the maintainer can see how the change
+# really looks (cams, airliners, exchanges and the rest that the seed data lacks). The required checks ("PR check") keep
+# using the frozen seed data; this workflow is advisory and never blocks a merge.
+#
+# What it never touches:
+# - production: the deploy uses --branch=<the PR's branch>, which Cloudflare makes a preview; the job refuses main and
+#   gh-pages outright. Only "Collect and publish" deploys --branch=main.
+# - DNS: *.pages.dev is Cloudflare's own domain.
+# - secrets: CF_PAGES_TOKEN and CLOUDFLARE_ACCOUNT_ID are read, never written. CLOUDFLARE_API_TOKEN (games server) is not used.
+#   Known trade-off accepted by the maintainer (20 Nov): CF_PAGES_TOKEN can also deploy production, and a pull_request run
+#   uses the workflow file from the PR branch. Later improvement: a second Pages token in a GitHub environment "preview".
+# - the data feeds: no collector runs here. The data is the data/ folder of the last successful "Collect and publish"
+#   run (its GitHub Pages artifact), i.e. what theowlmanac.com was serving; the banner says when it was copied.
+#
+# The page carries a fixed banner ("Preview of a proposed change, not the live site"), noindex in the page, robots.txt and
+# an X-Robots-Tag header. Visit counts are off (src/stats.js counts only on theowlmanac.com). The Play-page boards don't load
+# here: the games server accepts theowlmanac.com only (expected).
+# Optional: label the PR "proof-preview" (the proof then runs on the next push) or run this workflow by hand on the branch
+# with proof=true, to run the site proof against the preview.
+name: Preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+    inputs:
+      proof:
+        description: Also run the site proof against the preview (advisory, ~40 min)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: write
+
+concurrency:
+  group: preview-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    name: Preview deploy (live data)
+    # same-repository branches only (a fork's PR gets no secrets anyway)
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      url: ${{ steps.deploy.outputs.url }}
+    env:
+      BRANCH: ${{ github.head_ref || github.ref_name }}
+      SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Refuse production branches
+        run: |
+          b="$(printf '%s' "$BRANCH" | tr '[:upper:]' '[:lower:]')"
+          case "$b" in
+            ''|main|gh-pages|production) echo "::error::Preview refuses branch '$BRANCH' (production branch)"; exit 1 ;;
+          esac
+          [ -n "${{ secrets.CF_PAGES_TOKEN != '' && 'yes' || '' }}" ] || { echo "::error::CF_PAGES_TOKEN is not set"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Copy the live data (last successful publish)
+        run: |
+          run_id="$(gh run list -R "$GITHUB_REPOSITORY" --workflow observatory.yml --branch main --status success -L 1 --json databaseId -q '.[0].databaseId')"
+          [ -n "$run_id" ] || { echo "::error::No successful 'Collect and publish' run found"; exit 1; }
+          mkdir -p live && gh run download "$run_id" -R "$GITHUB_REPOSITORY" -n github-pages -D live
+          mkdir -p live/site && tar -xf live/artifact.tar -C live/site
+          [ -f live/site/data/meta.json ] || { echo "::error::The live build has no data/meta.json"; exit 1; }
+          echo "Live data from run $run_id, updated $(node -p "require('./live/site/data/meta.json').updated")" >> "$GITHUB_STEP_SUMMARY"
+      - name: Build (preview mode)
+        env:
+          OWL_PREVIEW: '1'
+          OWL_PREVIEW_SHA: ${{ env.SHA }}
+          CESIUM_ION_TOKEN: ${{ secrets.CESIUM_ION_TOKEN }}
+          OWL_API: ${{ vars.OWL_API }}
+        run: node build/build.mjs hosted live/site/data dist
+      - name: Cache the test browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-chromium-1.63.0
+      - name: Start-up gate (nothing is deployed if the page doesn't start)
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node tests/smoke.mjs dist
+      - name: Deploy to the branch preview
+        id: deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PAGES_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@3 pages deploy dist --project-name=theowlmanac --branch="$BRANCH" --commit-hash="$SHA" --commit-dirty=true 2>&1 | tee deploy.log
+          # the branch alias wrangler prints; else Cloudflare's documented rule (lowercase, other characters → "-")
+          url="$(grep -oE 'https://[a-z0-9-]+\.theowlmanac\.pages\.dev' deploy.log | grep -v -E '^https://[0-9a-f]{8}\.' | tail -1)"
+          hash_url="$(grep -oE 'https://[0-9a-f]{8}\.theowlmanac\.pages\.dev' deploy.log | tail -1)"
+          if [ -z "$url" ]; then
+            alias="$(printf '%s' "$BRANCH" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//')"
+            url="https://$alias.theowlmanac.pages.dev"
+          fi
+          case "$url" in https://theowlmanac.pages.dev*|https://main.*) echo "::error::Refusing production address $url"; exit 1 ;; esac
+          # it must answer and carry the preview banner; else fall back to this deployment's own address
+          ok=""; for i in 1 2 3 4 5 6; do if curl -fsS "$url/" | grep -q 'id="owlPreview"'; then ok=1; break; fi; sleep 10; done
+          if [ -z "$ok" ] && [ -n "$hash_url" ]; then echo "::warning::$url did not answer with the preview yet; using $hash_url"; url="$hash_url"; fi
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "Preview: $url (this deployment: ${hash_url:-n/a})" >> "$GITHUB_STEP_SUMMARY"
+      - name: Production is unchanged
+        run: |
+          if curl -fsS https://theowlmanac.com/ | grep -q 'id="owlPreview"'; then echo "::error::theowlmanac.com shows the preview banner"; exit 1; fi
+          echo "theowlmanac.com: no preview banner (production untouched)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Post the address on the pull request
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+        env:
+          URL: ${{ steps.deploy.outputs.url }}
+        run: |
+          pr="${{ github.event.pull_request.number }}"
+          [ -n "$pr" ] || pr="$(gh pr list -R "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number -q '.[0].number')"
+          [ -n "$pr" ] || { echo "No open pull request for $BRANCH; address is in the run summary"; exit 0; }
+          body="<!-- owl-preview -->
+          **Preview:** $URL
+          Commit ${SHA:0:7}, built with the live data of the last publish. Not the live site; not indexed; visits not counted. The Play-page boards don't load on pages.dev (expected)."
+          id="$(gh api "repos/$GITHUB_REPOSITORY/issues/$pr/comments" --paginate -q '.[] | select(.body | startswith("<!-- owl-preview -->")) | .id' | head -1)"
+          if [ -n "$id" ]; then gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -f body="$body" >/dev/null
+          else gh api "repos/$GITHUB_REPOSITORY/issues/$pr/comments" -f body="$body" >/dev/null; fi
+
+  proof:
+    name: Site proof on the preview (advisory)
+    needs: preview
+    if: >-
+      needs.preview.outputs.url != '' &&
+      (inputs.proof == true || contains(github.event.pull_request.labels.*.name, 'proof-preview'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund && npm install --no-save --no-audit --no-fund playwright@1.63.0
+      - run: npx playwright install --with-deps chromium
+      - name: Proof (desktop + phone, Chromium)
+        env:
+          PROOF_SLOW: '1'
+        run: node tests/site-proof.mjs --url "${{ needs.preview.outputs.url }}" --browsers chromium --sizes desktop,phone --out preview-proof
+      - name: Add the report to the run summary
+        if: always()
+        run: cat preview-proof/report.md >> "$GITHUB_STEP_SUMMARY" || echo "no report" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview-proof
+          path: preview-proof
+          retention-days: 7
