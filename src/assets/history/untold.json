@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-27",
+ "built": "2026-11-29",
  "stories": [
   {
    "id": "cherokee",
@@ -9055,6 +9055,651 @@
    ],
    "warn": "All five quotations are English translations from Persian; none are by the people of Delhi. The quotations have been checked letter by letter against the page images of the printed editions, accents included. The spaces before semicolons are those of the printed text. The Malfuzat-i Timuri is widely thought to be a later compilation or forgery, and the version printed by Elliot and Dowson was revised in 1637 to agree with Yazdi; both it and Yazdi are written to praise Timur. The figures of 100,000 and 1,000,000 are the sources' own and cannot be checked.",
    "note": "Research in progress: no words of Delhi's inhabitants, captives or deported craftsmen were found in any public-domain printing, so 'In their own words' is empty; the two Indian chroniclers are placed among the outside witnesses. Darby's 1723 English Yazdi (The History of Timur-Bec) was not read in full text, and Charles Stewart's 1830 Mulfuzat Timury stops before the Indian campaign. A modern study of the deportation of Indian craftsmen to Samarkand was not found."
+  },
+  {
+   "id": "lagos1444",
+   "title": "The Portuguese raids on the Saharan coast and the Lagos slave landing of 1444",
+   "region": "Africa",
+   "where": "The Arguin coast of Mauritania (Banc d'Arguin), where the captives were seized; pin: Arguin island (approximate). They were landed and divided at Lagos, in the Algarve, Portugal, on 8 August 1444",
+   "lat": 20.6,
+   "lon": -16.45,
+   "from": 1441,
+   "to": 1455,
+   "themes": [
+    "Slavery",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "In 1444 Prince Henry gave Lançarote, the royal treasurer at Lagos, and other inhabitants of Lagos permission to sail to the coast of Arguin with a fleet of six caravels. The mission had a commercial side based mostly on the capture of slaves, and there took place the first large capture of natives, which according to Zurara amounted to 235 people.",
+     "https://eve.fcsh.unl.pt/index.php/en/people/lazanrote"
+    ],
+    [
+     "Zurara's chronicle describes the raiders attacking the people they found, shouting \"St. James\", \"St. George\" and \"Portugal\", killing and taking all they could, and records that they took captive 165 men, women and children in that attack.",
+     "https://archive.org/stream/thechronicleofth35738gut/35738-0.txt"
+    ],
+    [
+     "On 8 August 1444 the captives were brought ashore at Lagos and divided; Zurara writes that, to make an equal partition of the fifths, fathers were parted from sons, husbands from wives and brothers from brothers, and that 46 people fell to Prince Henry as his fifth.",
+     "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    ],
+    [
+     "Zurara records that the Moors of the Saharan coast themselves held Black slaves. On an earlier voyage Antão Gonçalves took a captured noble back to his country to raise a ransom, but the noble never returned to fulfil his promise; for two captive youths Gonçalves received ten Black men and women from various countries, whom Zurara calls the Moors' slaves, and Martin Fernandez, the Infant's alfaqueque (ransomer), managed the exchange.",
+     "https://archive.org/stream/thechronicleofth35738gut/35738-0.txt"
+    ],
+    [
+     "Arguin island was the site of the first Portuguese trading post on the west coast of Africa; its trade was in slaves, gold dust and gum arabic brought by Sudanese caravans, paid for with cloth, grain and horses, and a fort was begun beside it in the mid-1450s.",
+     "https://eve.fcsh.unl.pt/en/places/arguin-island"
+    ],
+    [
+     "Zurara closes his chronicle with his own count of the people brought to Portugal from the beginning of the conquest: nine hundred and twenty-seven, of whom, by his account, the greater part became Christians.",
+     "https://archive.org/stream/thechronicleofth35764gut/35764-0.txt"
+    ],
+    [
+     "Pope Nicholas V's bull Dum Diversas of 18 June 1452 was addressed to King Afonso V of Portugal and consigned enemies defeated in war to perpetual servitude; Nicholas issued the further bull Romanus Pontifex in 1455.",
+     "https://en.wikipedia.org/wiki/Dum_Diversas"
+    ],
+    [
+     "At Valle da Gafaria, Lagos, excavators found burials dated to the 15th to 17th centuries, including a discard deposit with the remains of 158 people; the geneticists who studied them write that they may belong to slaves captured in Africa by the Portuguese.",
+     "https://www.nature.com/articles/srep05994"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "But what heart could be so hard as not to be pierced with piteous feeling to see that company? For some kept their heads low and their faces bathed in tears, looking one upon another; others stood groaning very dolorously, looking up to the height of heaven, fixing their eyes upon it, crying out loudly, as if asking help of the Father of Nature; others struck their faces with the palms of their hands, throwing themselves at full length upon the ground; others made their lamentations in the manner of a dirge, after the custom of their country.",
+     "who": "Gomes Eanes de Zurara, royal chronicler of Portugal and an admirer of Prince Henry (the Infant), who put the chronicle together after 1450 from oral accounts and the papers of Henry's secretary Afonso Cerveira; English translation by C. R. Beazley and Edgar Prestage, The Chronicle of the Discovery and Conquest of Guinea, vol. 1 (Hakluyt Society, 1896), chapter XXV, p. 81. The captives' own words were not recorded: Zurara says the Portuguese could not understand their language",
+     "date": "events of 8 August 1444; written after 1450 (translation 1896)",
+     "url": "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    },
+    {
+     "text": "But to increase their sufferings still more, there now arrived those who had charge of the division of the captives, and who began to separate one from another, in order to make an equal partition of the fifths; and then was it needful to part fathers from sons, husbands from wives, brothers from brothers. No respect was shewn either to friends or relations, but each fell where his lot took him.",
+     "who": "Gomes Eanes de Zurara, royal chronicler of Portugal and an admirer of Prince Henry (the Infant), who put the chronicle together after 1450 from oral accounts and the papers of Henry's secretary Afonso Cerveira; English translation by C. R. Beazley and Edgar Prestage, The Chronicle of the Discovery and Conquest of Guinea, vol. 1 (Hakluyt Society, 1896), chapter XXV, pp. 81–82",
+     "date": "events of 8 August 1444; written after 1450 (translation 1896)",
+     "url": "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    },
+    {
+     "text": "so that noble of whom we have already spoken, seeing himself held in captivity, although he was very gently treated, greatly desired to be free, and often asked Antam Gonçalvez to take him back to his country, where he declared he would give for himself five or six Black Moors; and also he said that there were among the other captives two youths for whom a like ransom would be given.",
+     "who": "The words of a captured Azenegue (Saharan) noble, reported at second hand by Zurara, the Portuguese royal chronicler (the captors' side); chapter XVI, 'How Antam Gonçalvez went to make the first ransom', Beazley and Prestage translation, vol. 1 (Hakluyt Society, 1896)",
+     "date": "early 1440s; written after 1450 (translation 1896)",
+     "url": "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "The Infant was there, mounted upon a powerful steed, and accompanied by his retinue, making distribution of his favours, as a man who sought to gain but small treasure from his share; for of the forty-six souls that fell to him as his fifth, he made a very speedy partition of these; for his chief riches lay in his purpose; for he reflected with great pleasure upon the salvation of those souls that before were lost.",
+     "who": "Gomes Eanes de Zurara, Prince Henry's chronicler, on Henry at the division at Lagos (chapter XXV, p. 82, Beazley and Prestage translation, Hakluyt Society, 1896). The translators' footnotes read 'Among others' at 'partition of these' and 'The accomplishment of' at 'lay in'",
+     "date": "events of 8 August 1444; written after 1450 (translation 1896)",
+     "url": "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    },
+    {
+     "text": "And certainly his expectation was not in vain; for, as we said before, as soon as they understood our language they turned Christians with very little ado; and I who put together this history into this volume, saw in the town of Lagos boys and girls (the children and grandchildren of those first captives, born in this land) as good and true Christians as if they had directly descended, from the beginning of the dispensation of Christ, from those who were first baptised.",
+     "who": "Gomes Eanes de Zurara, the chronicler's justification of the trade by the captives' conversion (chapter XXV, pp. 82–83, Beazley and Prestage translation, Hakluyt Society, 1896)",
+     "date": "written after 1450 (translation 1896)",
+     "url": "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    },
+    {
+     "text": "since we had formerly by other letters of ours granted among other things free and ample faculty to the aforesaid King Alfonso — to invade, search out, capture, vanquish, and subdue all Saracens and pagans whatsoever, and other enemies of Christ wheresoever placed, and the kingdoms, dukedoms, principalities, dominions, possessions, and all movable and immovable goods whatsoever held and possessed by them and to reduce their persons to perpetual slavery",
+     "who": "Pope Nicholas V, bull Romanus Pontifex to King Afonso V of Portugal, recalling his earlier grant (Davenport's note identifies the 'other letters' as the bull of 18 June 1452, Dum Diversas). English translation in F. G. Davenport, European Treaties bearing on the History of the United States and its Dependencies to 1648 (Carnegie Institution, 1917), doc. 1, p. 23",
+     "date": "8 January 1455 (translation 1917)",
+     "url": "https://archive.org/stream/europeantreaties01daveuoft/europeantreaties01daveuoft_djvu.txt"
+    }
+   ],
+   "today": {
+    "text": "A propósito da questão da reparação a esses Estados e aos seus povos pelo passado colonial do Estado português, importa sublinhar que o Governo actual se pauta pela mesma linha dos Governos anteriores. 3. Não esteve e não está em causa nenhum processo ou programa de acções específicas com esse propósito. 4. Ainda assim, o Estado português, através dos seus órgãos de soberania - designadamente, do Presidente da República e do Governo -, tem tido gestos e programas de cooperação de reconhecimento da verdade histórica com isenção e imparcialidade.",
+    "who": "Government of Portugal, Presidency of the Council of Ministers, communiqué, paragraphs 2 to 4 (official statement, quoted briefly). Plain gloss: on the question of reparation to those states and their peoples for the Portuguese state's colonial past, the present government follows the same line as previous governments; no process or programme of specific actions for that purpose has been or is under way; even so, through the President and the Government, the Portuguese state has made gestures and cooperation programmes recognising the historical truth, impartially. The communiqué also lists Portugal's funding of memorial projects, among them the restoration of the slave ramp on the Island of Mozambique. It concerns Portugal's former colonies (it names Angola, Cape Verde and Mozambique), not Mauritania or the events of 1444",
+    "date": "27 April 2024",
+    "url": "https://portugal.gov.pt/gc24/comunicacao/comunicados/comunicado-da-presidencia-do-conselho-de-ministros"
+   },
+   "disputed": [
+    [
+     "How far can Zurara be trusted? He is almost the only source for the raids and for the Lagos landing. The Encyclopaedia of Portuguese Expansion notes that he gathered oral accounts and used the papers of Henry's secretary Afonso Cerveira, warns that his works should not be read as absolute truths, and judges that his portrait of Henry as a devout crusader is not shown to be invented. David Abulafia, reviewing Peter Russell's biography of Henry (2000), notes that Zurara recorded the horrors of the Lagos sale yet did not falter in his admiration for Henry, and that Russell, who stresses Henry's interest in sugar profits and in the Canary Islands as a source of slaves, draws a far less heroic figure.",
+     [
+      "https://eve.fcsh.unl.pt/index.php/en/node/5246",
+      "https://reviews.history.ac.uk/review/144/print"
+     ]
+    ],
+    [
+     "Does 1444 mark the start of the Atlantic slave trade? Wikipedia's article on the Mercado de Escravos in Lagos describes the site as that of the first slave market in Europe of the modern era, and the 2014 study of the Lagos burials is titled 'Genetic Evidence of African Slavery at the Beginning of the Trans-Atlantic Slave Trade'. Zurara himself records earlier captures and a ransom exchange on the same coast before the 1444 voyage, so 1444 was the first large capture, not the first. David Wheat (2026) dates the start of the transatlantic trade proper to voyages that sailed directly from Arguin to the Caribbean in 1519–1521. Wheat also writes that the transatlantic trade was initially rooted in older forms of commerce between Christians and Muslims, and Russell, as Abulafia's review reports, describes Henry's interest in the Canary Islands as a source of slaves. The present Mercado de Escravos building in Lagos was constructed in 1691.",
+     [
+      "https://en.wikipedia.org/wiki/Mercado_de_Escravos",
+      "https://www.nature.com/articles/srep05994",
+      "https://www.cambridge.org/core/product/B3CCB41441516FC5E20133B483767435/core-reader",
+      "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt",
+      "https://reviews.history.ac.uk/review/144/print"
+     ]
+    ],
+    [
+     "How many were taken? The figure of 235 for 1444 is Zurara's, and his own total for the whole period of his chronicle is 927. Later counts are larger: Wikipedia gives 800 enslaved people a year shipped from Arguin to Portugal by 1455, an estimate it cites to an Anti-Slavery International web page, and Wheat cites an estimate of 2,000 a year reaching Portugal from Arguin by the 1520s–1530s. None of these is a full count, and they count people brought to Portugal, not those killed in the raids.",
+     [
+      "https://eve.fcsh.unl.pt/index.php/en/people/lazanrote",
+      "https://archive.org/stream/thechronicleofth35764gut/35764-0.txt",
+      "https://en.wikipedia.org/wiki/Arguin",
+      "https://www.cambridge.org/core/product/B3CCB41441516FC5E20133B483767435/core-reader"
+     ]
+    ],
+    [
+     "What did the papal bulls do? The Vatican's 2023 statement notes that certain scholars find the basis of the 'doctrine of discovery' in Dum Diversas (1452), Romanus Pontifex (1455) and Inter Caetera (1493), and Wikipedia's article on Dum Diversas says the bulls gave the Portuguese what they saw as moral justification to acquire slaves along the African coast. The Dicasteries for Culture and Education and for Promoting Integral Human Development, which issued the statement, say that these documents have never been considered expressions of the Catholic faith, that their contents were manipulated for political purposes by competing colonial powers, and that the 'doctrine of discovery' is not part of Catholic teaching; the statement recalls that recent popes have asked forgiveness for evil done to indigenous peoples.",
+     [
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html",
+      "https://en.wikipedia.org/wiki/Dum_Diversas"
+     ]
+    ]
+   ],
+   "blind": "Every account here comes from the captors' side: a Portuguese royal chronicler writing for the court, a pope, and modern Portuguese and Vatican statements. The 235 people landed at Lagos are numbers in Zurara's tally; he says the Portuguese could not understand their language. The only captive's words that survive are a Saharan noble's ransom offer, told at second hand. Neither the Azenegue people raided on the Arguin coast nor the Black Africans they themselves held and traded left a written account, and the burials at Valle da Gafaria are a physical trace of enslaved people in Lagos, not a record of who they were.",
+   "reading": [
+    [
+     "Gomes Eanes de Zurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 1, tr. C. R. Beazley and E. Prestage (Hakluyt Society, 1896, archive.org)",
+     "https://archive.org/stream/chronicleofdisco01zura/chronicleofdisco01zura_djvu.txt"
+    ],
+    [
+     "Zurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 2 (Hakluyt Society, 1899; Project Gutenberg text on archive.org)",
+     "https://archive.org/stream/thechronicleofth35764gut/35764-0.txt"
+    ],
+    [
+     "Frances G. Davenport (ed.), European Treaties bearing on the History of the United States and its Dependencies to 1648 (Carnegie Institution, 1917, archive.org)",
+     "https://archive.org/stream/europeantreaties01daveuoft/europeantreaties01daveuoft_djvu.txt"
+    ],
+    [
+     "Teresa Lacerda, 'Lançarote' (Encyclopaedia of Portuguese Expansion, 2009)",
+     "https://eve.fcsh.unl.pt/index.php/en/people/lazanrote"
+    ],
+    [
+     "David Wheat, 'Luso-African Islands and Spanish Archipelagos in the Rise of the Atlantic Slave Trade, ca. 1519-1545' (Itinerario, 2026, CC BY 4.0)",
+     "https://www.cambridge.org/core/product/B3CCB41441516FC5E20133B483767435/core-reader"
+    ],
+    [
+     "R. Martiniano et al., 'Genetic Evidence of African Slavery at the Beginning of the Trans-Atlantic Slave Trade' (Scientific Reports, 2014)",
+     "https://www.nature.com/articles/srep05994"
+    ]
+   ],
+   "warn": "All the English quotations are in the 1896 Hakluyt translation; Zurara wrote in Portuguese, and his original (Paris, 1841) was not checked here. The translators call the captives 'Moors' and 'blacks'; Zurara's pity for the captives sits beside his praise of Henry and his claim that enslavement saved their souls, and he wrote years after the events. The papal text is Davenport's 1917 translation of the Latin. The Portuguese government statement is quoted in Portuguese with a plain gloss; it keeps the old spelling 'actual' and 'acções'.",
+   "note": "Research in progress: no words of the people taken in 1441–1444 survive except a ransom offer reported by Zurara, so 'In their own words' is empty. The Portuguese original of chapter XXV (1841 edition) and Cadamosto's account of the Arguin trade were not checked, and no quotable text from the Lagos slave market museum (Núcleo Museológico Rota da Escravatura) was found. See also the cards kongo1526, atlantic-trade-1700s and zong."
+  },
+  {
+   "id": "vinland1004",
+   "title": "The Norse and the Skraelings in Vinland",
+   "region": "Americas",
+   "where": "Vinland, the lands south and west of Greenland reached by Norse voyagers about 1000; pin: the Norse site at L'Anse aux Meadows, northern tip of Newfoundland, Canada (the only confirmed Norse site in the Americas; the sagas' fights cannot be placed on a map)",
+   "lat": 51.596,
+   "lon": -55.533,
+   "from": 1000,
+   "to": 1021,
+   "themes": [
+    "War",
+    "Massacre"
+   ],
+   "facts": [
+    [
+     "Two Norse sagas, Grænlendinga saga (Saga of the Greenlanders) and Eiríks saga rauða (Erik the Red's Saga), tell of voyages from Greenland to lands they called Helluland, Markland and Vinland around 1000, led by Leif Eriksson, Thorvald and the Icelandic trader Thorfinn Karlsefni; the two sagas differ in their details.",
+     "https://www.britannica.com/place/Vinland"
+    ],
+    [
+     "The Saga of the Greenlanders and the Saga of Erik the Red were written in the 13th century, long after the voyages of the early 11th century that they describe.",
+     "https://en.wikipedia.org/wiki/Skr%C3%A6ling"
+    ],
+    [
+     "In the Saga of the Greenlanders, Thorvald's men find three skin boats on a beach with three men under each, seize all but one, who escapes, and kill the eight; Thorvald later dies of an arrow wound when 'a countless number' of skin boats attacks them. In Erik the Red's Saga, Karlsefni's men find five Skrellings in Markland, seize the two boys, take them away and have them baptized.",
+     "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    ],
+    [
+     "By Britannica's account, in both sagas Karlsefni's party traded with the local people and the trade turned to fighting; in Erik the Red's Saga there are deaths on both sides and the Norse, feeling outnumbered, return to Greenland.",
+     "https://www.britannica.com/place/Vinland"
+    ],
+    [
+     "In Erik the Red's Saga, two of Karlsefni's men and 'a great number' of Skrellings (four, in the other manuscript) fall in the fight at the camp; afterwards Karlsefni's party finds five Skrellings asleep by the sea, concludes they must have been banished from their own land, and puts them to death.",
+     "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    ],
+    [
+     "In 1960 local people led Helge Ingstad and his daughter Benedicte to grass-covered mounds at L'Anse aux Meadows; excavations led by Anne Stine Ingstad from 1961 to 1968 proved the site Norse and of the 11th century. It had eight buildings in four complexes, was occupied for only about a decade, and was designated a UNESCO World Heritage Site in 1978.",
+     "https://thecanadianencyclopedia.ca/article/lanse-aux-meadows"
+    ],
+    [
+     "Three pieces of wood from the Norse deposits, cut with metal tools that the local Indigenous peoples did not use at that time, were dated by tree rings and radiocarbon to trees felled in 1021.",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119"
+    ],
+    [
+     "Indigenous peoples used the L'Anse aux Meadows site for about 6000 years, and the tools and camps of five or six distinct groups have been found there; the Dorset people camped on the bay more than two hundred years before the Norse, but no group appears to have been there while the Norse were.",
+     "https://parks.canada.ca/lhn-nhs/nl/meadows/culture/sites"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Karlsefni and his people took the boys, but the others escaped, and these Skrellings sank down into the earth. They bore the lads away with them, and taught them to speak, and they were baptized. They said, that their mother's name was Vætilldi, and their father's Uvægi. They said, that kings governed the Skrellings, one of whom was called Avalldamon, and the other Valldidida. They stated, that there were no houses there, and that the people lived in caves or holes.",
+     "who": "Two Skræling boys seized in Markland by Karlsefni's party, as recorded in Eiríks saga rauða (the Norse side's 13th-century tradition) after their captors had taught them Norse and baptized them; these names are the only words attributed to the Skrælings in the sagas. Reeves translation (1890), Saga of Eric the Red, about pp. 50–51; note numbers left out",
+     "date": "written down 13th century, on events about 1000–1010",
+     "url": "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    },
+    {
+     "text": "Here we provide evidence that the Vikings were present in Newfoundland in ad 1021. We overcome the imprecision of previous age estimates by making use of the cosmic-ray-induced upsurge in atmospheric radiocarbon concentrations in ad 993 (ref. 6). Our new date lays down a marker for European cognisance of the Americas, and represents the first known point at which humans encircled the globe.",
+     "who": "Margot Kuitems, Birgitta L. Wallace, Charles Lindsay, Andrea Scifo et al., 'Evidence for European presence in the Americas in AD 1021', Nature 601 (2022; online 20 October 2021), abstract; Creative Commons Attribution 4.0 licence",
+     "date": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119"
+    }
+   ],
+   "official": [
+    {
+     "text": "They then returned to the ship, and discovered on the sands, in beyond the headland, three mounds ; they went up to these, and saw that they were three skin-canoes, with three men under each. They, thereupon divided their party, and succeeded in seizing all of the men but one, who escaped with his canoe. They killed the eight men, and then ascended the headland again, and looked about them, and discovered within the firth certain hillocks, which they concluded must be habitations.",
+     "who": "Grænlendinga saga, the Norse side's own account of Thorvald Eriksson's voyage, preserved in the Icelandic manuscript known as the Flatey Book (Flateyjarbók); the saga gives no reason for the killing. Reeves translation (1890), The Wineland History of the Flatey Book, pp. 68–69",
+     "date": "written down 13th century, on events about 1000–1010",
+     "url": "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    },
+    {
+     "text": "They also desired to buy swords and spears, but Karlsefni and Snorri forbade this. In exchange for perfect unsullied skins, the Skrellings would take red stuff a span in length, which they would bind around their heads. So their trade went on for a time, until Karlsefni and his people began to grow short of cloth, when they divided it into such narrow pieces, that it was not more than a finger's breadth wide, but the Skrellings still continued to give just as much for this as before, or more.",
+     "who": "Eiríks saga rauða on the trade between Karlsefni's party and the Skrellings before the fighting, told from the Norse side (Karlsefni and Snorri Thorbrandsson led the expedition); Reeves translation (1890), Saga of Eric the Red, about pp. 47–48",
+     "date": "written down 13th century, on events about 1000–1010",
+     "url": "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    },
+    {
+     "text": "Freydis sought to join them, but lagged behind, for she was not hale ; she followed them, however, into the forest, while the Skrellings pursued her ; she found a dead man in front of her ; this was Thorbrand, Snorri's son, his skull cleft by a flat stone ; his naked sword lay beside him ; she took it up, and prepared to defend herself with it. The Skrellings then approached her, whereupon she stripped down her shift, and slapped her breast with the naked sword. At this the Skrellings were terrified and ran down to their boats, and rowed away.",
+     "who": "The anonymous 13th-century Icelandic author of Eiríks saga rauða (the Norse side's tradition, written down about two centuries after the events), on the Skrellings' attack on Karlsefni's camp; Freydis is Leif Eriksson's half-sister. Translated by Arthur Middleton Reeves, The Finding of Wineland the Good (London, 1890), Saga of Eric the Red, about pp. 49–50; Reeves's note numbers are left out",
+     "date": "written down 13th century, on events about 1000–1010",
+     "url": "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    }
+   ],
+   "today": {
+    "text": "The Norse did encounter indigenous people in other parts of Vinland and also to the north of L’Anse aux Meadows. The Norse called them skrælings. Some believed that clashes with the skrælings discouraged the Norse from making deeper inroads into Vinland and eventually forced them to return home.",
+    "who": "Parks Canada (Government of Canada), 'Indigenous Sites', L'Anse aux Meadows National Historic Site",
+    "date": "page last modified 6 January 2025; accessed 29 November 2026",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/culture/sites"
+   },
+   "disputed": [
+    [
+     "Who were the Skrælings? The sagas use the one word for the Indigenous peoples the Norse met and do not tell groups apart, in Vinland or later in Greenland. The Canadian Encyclopedia says the peoples the sagas describe in Vinland would have been ancestors of the Mi'kmaq, Beothuk and Innu, and its article on Norse–Indigenous contact names the 'Recent Period' ancestors of the Innu and Beothuk in Labrador and Newfoundland. Britannica's L'Anse aux Meadows article instead says the Norse called the Inuit Skraeling. The Great Unsolved Mysteries in Canadian History project (2007) notes that the Thule ancestors of the Inuit did not reach the eastern Arctic until the 13th century and that the Dorset had disappeared from the south by the late 8th century, and leaves the question open. In Greenland the Norse used the same word, and the accounts do not say whether a given passage means the Dorset or the Inuit.",
+     [
+      "https://thecanadianencyclopedia.ca/article/lanse-aux-meadows",
+      "https://thecanadianencyclopedia.ca/en/article/norse-indigenous-contact",
+      "https://www.britannica.com/place/LAnse-aux-Meadows",
+      "https://canadianmysteries.ca/sites/vinland/othermysteries/skraelings/indexen.html"
+     ]
+    ],
+    [
+     "How far can the sagas be trusted? Kuitems and colleagues call them oral histories written down only centuries later, and the Canadian Encyclopedia notes that the Norse accounts were written by people who did not witness the encounters. The two sagas differ on who went where and for how long (about thirteen years from first arrival to last return in the Saga of the Greenlanders, about three in Erik the Red's Saga), and even on how Thorvald died: in Erik the Red's Saga a 'Uniped' shoots the arrow. Archaeology confirms the Norse at L'Anse aux Meadows about 1000 and the date 1021, but no confirmed Norse object has been found at any Indigenous site in Newfoundland or Atlantic Canada, so the killings, the trade and the battle are known only from the sagas.",
+     [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119",
+      "https://thecanadianencyclopedia.ca/en/article/norse-indigenous-contact",
+      "https://www.britannica.com/place/Vinland",
+      "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+     ]
+    ],
+    [
+     "Why did the Norse leave? Parks Canada says some believed clashes with the skrælings discouraged them and forced them home, and the sagas say the outnumbered Norse withdrew; Britannica's L'Anse aux Meadows article gives the more probable reason as the Greenland colony being unable to support so distant an outpost. The length of stay is also uncertain: Parks Canada says perhaps only a few years, the Canadian Encyclopedia about a decade.",
+     [
+      "https://parks.canada.ca/lhn-nhs/nl/meadows/culture/sites",
+      "https://parks.canada.ca/lhn-nhs/nl/meadows/culture/saga",
+      "https://www.britannica.com/place/LAnse-aux-Meadows",
+      "https://thecanadianencyclopedia.ca/article/lanse-aux-meadows"
+     ]
+    ]
+   ],
+   "blind": "No account by the people the Norse called Skrælings survives in these sources: their only reported words are the names given by two boys whom the Norse seized, taught their language and baptized, and the sagas never say what the nine men under the skin boats were doing or why the later attacks came. Everything else comes from 13th-century Icelanders writing about two centuries after the events about their own ancestors. No Mi'kmaq, Beothuk or Innu oral tradition of the encounter was found in the sources searched. The archaeology of L'Anse aux Meadows records the Norse buildings in detail but shows no Indigenous people there during the Norse stay.",
+   "reading": [
+    [
+     "Arthur Middleton Reeves, The Finding of Wineland the Good: the history of the Icelandic discovery of America (London, 1890; both sagas in English with the Icelandic texts), archive.org",
+     "https://archive.org/stream/findingofwinelan00reev/findingofwinelan00reev_djvu.txt"
+    ],
+    [
+     "Vinland (Britannica)",
+     "https://www.britannica.com/place/Vinland"
+    ],
+    [
+     "L'Anse aux Meadows (The Canadian Encyclopedia)",
+     "https://thecanadianencyclopedia.ca/article/lanse-aux-meadows"
+    ],
+    [
+     "Norse–Indigenous contact (The Canadian Encyclopedia)",
+     "https://thecanadianencyclopedia.ca/en/article/norse-indigenous-contact"
+    ],
+    [
+     "M. Kuitems et al., 'Evidence for European presence in the Americas in AD 1021', Nature, 2021 (open access, PubMed Central)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119"
+    ],
+    [
+     "Who were the Skrælings? (Great Unsolved Mysteries in Canadian History, Where is Vinland?)",
+     "https://canadianmysteries.ca/sites/vinland/othermysteries/skraelings/indexen.html"
+    ]
+   ],
+   "warn": "Every word on this card about the Skrælings was written by the other side: Icelandic saga authors of the 13th century, translated by Reeves in 1890. 'Skræling' was the Norse name for all the native peoples they met (in modern Icelandic skrælingi means 'barbarian'); it is used on this card only as the sagas' term. The quoted saga passages come from two different sagas that often disagree. Reeves's English is archaic; his note numbers have been left out of the quotations, and the spaces before semicolons are those of his 1890 printing as scanned. The names the captured boys are said to have given (Vætilldi, Uvægi, Avalldamon, Valldidida) have passed through Norse ears and a 13th-century scribe. The 2021 date is from tree rings on cut wood and fixes only the year that trees were felled at L'Anse aux Meadows; the saga events cannot be dated so exactly.",
+   "note": "Research in progress: no Indigenous words survive except the names reported through the sagas, so 'In their own words' is empty. Mary Sephton's 1880 translation of Eirik the Red's saga was not checked. The printed page numbers in Reeves are read from garbled running heads in the archive.org text and need confirming on the page images. No statement by a Mi'kmaq, Innu or Inuit body on the Norse encounter was found."
+  },
+  {
+   "id": "moriori1835",
+   "title": "The invasion of Rēkohu and the enslavement of the Moriori",
+   "region": "Oceania",
+   "where": "Rēkohu (Chatham Island), Chatham Islands, New Zealand; pin: Waitangi, Chatham Island, scene of killings in 1835–36 and seat of the 1870 Native Land Court (approximate)",
+   "lat": -43.95,
+   "lon": -176.56,
+   "from": 1835,
+   "to": 1863,
+   "themes": [
+    "Massacre",
+    "Slavery",
+    "Removal and dispossession",
+    "Colonial rule"
+   ],
+   "facts": [
+    [
+     "Moriori share the same Polynesian ancestry as Māori: they came to the Chatham Islands from New Zealand, or possibly directly from East Polynesia, in the 1400s. Some Europeans once believed they were a Melanesian people.",
+     "https://www.teara.govt.nz/en/moriori/1"
+    ],
+    [
+     "Moriori tradition tells that the chief Nunuku-whenua, speaking to warring sides, banned murder and the eating of human flesh, and that this covenant, Nunuku's Law, was backed by a curse.",
+     "https://www.teara.govt.nz/en/moriori/2"
+    ],
+    [
+     "In the 1820s several northern Taranaki tribes, under pressure from the muskets of their Waikato neighbours, moved south to Cook Strait. Ngāti Tama and Ngāti Mutunga, quarrelling with others over the spoils of war, looked for a refuge, and in November 1835 they seized the Rodney, a Sydney trading ship in Wellington Harbour; it carried about 470 people on its first voyage and about 430 on its second.",
+     "https://teara.govt.nz/en/chatham-islands/page-3"
+    ],
+    [
+     "The newcomers arrived weakened and were nursed back to health by their Moriori hosts. A council of 1,000 Moriori men met at Te Awapātiki; the younger men wanted to repel the invaders, whom they outnumbered two to one, but the elders held that Nunuku's Law was a sacred covenant that could not be broken.",
+     "https://www.teara.govt.nz/en/moriori/4"
+    ],
+    [
+     "Following their custom, the invaders killed between a fifth and a sixth of the Moriori and enslaved the rest, and used Moriori slave labour to grow potatoes and other vegetables for sale to whalers and markets.",
+     "https://teara.govt.nz/en/chatham-islands/page-3"
+    ],
+    [
+     "According to records made by Moriori elders, 1,561 Moriori died between 1835 and 1863, when they were released from slavery; in 1862 only 101 remained. From the 1850s Moriori elders petitioned New Zealand's governor for recognition of their status.",
+     "https://www.teara.govt.nz/en/moriori/4"
+    ],
+    [
+     "Rēkohu was annexed to New Zealand in 1842, and the Crown took no action before the late 1850s to alleviate the conditions of Moriori enslavement. In 1870 the Native Land Court awarded more than 97% of the land to the Māori arrivals and less than 3% to Moriori, who were left virtually landless.",
+     "https://www.legislation.govt.nz/act/public/2021/49/en/latest/"
+    ],
+    [
+     "In 2021 Parliament enacted the Crown's apology to Moriori; in it the Crown acknowledges the deaths of a significant number of Moriori as a consequence of their enslavement, as detailed in an 1862 petition to the Crown.",
+     "https://www.legislation.govt.nz/act/public/2021/49/en/latest/"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "When the people were landed the vessel went away, and returned with four hundred more and their effects. The men had guns, spears, tomahawks, axes, and meres, and commenced their custom of slaughtering and eating people. Many of our relatives and friends fell. We did not understand fighting, and having no weapons were not able to resist. We were terrified, fled to the bush, concealed ourselves in holes under ground, and in any place to escape our enemies. It was of no avail; we were discovered and killed, men, women, and children indiscriminately.",
+     "who": "The elder of two Moriori men, Mina and Kirapu, speaking at Kaingaroa (Halse does not say which of them it was; a Māori named Hapimana was present), as recorded in English by H. Halse, a colonial government officer reporting from the Native Secretary's Office,, who visited to discuss land surveys and the coming Native Land Court. 'The vessel' is the brig Rodney, which, the speaker had just said, first landed four hundred people",
+     "date": "April 1867 (Halse went to Kaingaroa on the 11th), on 1835",
+     "doc": "H. Halse, Report on the Chatham Islands, Appendix to the Journals of the House of Representatives (AJHR) 1867, A-4, p. 6 (page as read from the National Library's page view)",
+     "url": "https://paperspast.natlib.govt.nz/parliamentary/appendix-to-the-journals-of-the-house-of-representatives/1867/I/281",
+     "lic": "Public domain (New Zealand parliamentary paper, 1867; the English is Halse's own of 1867)"
+    },
+    {
+     "text": "Hearken, this Island is claimed by my masters, the Maoris, and by us the Morioris, and there is a great deal of confusion—there is also confusion amongst the Maoris themselves—one says the land is his, another says it is his, this is the cause of confusion. We the Morioris, have nothing to say because everything rests with our masters. The law (Native Lands Act) read by you is only understood by the young men who have been to school. Do you listen, the desire to lease land here is very strong, nothing else is thought of. We do not know whether the land belongs to the Maoris or to us. Make this clear that we may know.",
+     "who": "Wiremu Tapu, Moriori, speaking at a meeting of Māori and Moriori at Paremata called by H. Halse, a colonial government officer reporting from the Native Secretary's Office, to discuss surveys and the Native Land Court, as recorded in English by Halse ('my masters' are the Māori who held Moriori as slaves)",
+     "date": "2 April 1867",
+     "doc": "H. Halse, Report on the Chatham Islands, AJHR 1867, A-4, p. 4 (meeting begun on p. 3)",
+     "url": "https://paperspast.natlib.govt.nz/parliamentary/appendix-to-the-journals-of-the-house-of-representatives/1867/I/279",
+     "lic": "Public domain (New Zealand parliamentary paper, 1867; the English is Halse's own of 1867)"
+    },
+    {
+     "text": "One Moriori, recently dead—Heremaia Tau—said “they were laid out touching one another, the parent and the child.” “Ko te Matua, ko te tamaiti.”",
+     "who": "Heremaia Tau, a Moriori survivor, on the bodies of the Waitangi Moriori killed by a hapū of the invaders and laid out on the beach at Waitangi; as recorded by Alexander Shand, a European settler and interpreter on the Chatham Islands, in an account that he says was derived from the Māori themselves, though in Part II he also cites Moriori informants. The Moriori words mean 'the parent and the child'",
+     "date": "spoken before 1892, on the killings of 1835–36",
+     "doc": "A. Shand, 'The Occupation of the Chatham Islands by the Maoris in 1835', Part II, Journal of the Polynesian Society, vol. 1 (1892), p. 159",
+     "url": "https://archive.org/stream/journal-of-the-polynesian-society_1892_1/journal-of-the-polynesian-society_1892_1_djvu.txt",
+     "lic": "Public domain (published 1892)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "Not only have their numbers been thinned by slavery, but the skulls which are seen lying on the beach, pierced by musket-balls or battered by clubs, show that many of the natives, who were perfectly inoffensive, have been murdered by the New Zealanders; and, when questioned about it, the latter acknowledge the fact; but one tribe always lays it at the door of another.",
+     "who": "Ernst Dieffenbach, naturalist to the New Zealand Company, who visited the Chatham Islands in 1840 ('the natives' are the Moriori, 'the New Zealanders' the Māori invaders), 'An Account of the Chatham Islands', Journal of the Royal Geographical Society, vol. 11 (1841), p. 208",
+     "date": "1840 visit, published 1841",
+     "url": "https://archive.org/stream/bub_gb_iSY7AQAAIAAJ/bub_gb_iSY7AQAAIAAJ_djvu.txt"
+    },
+    {
+     "text": "On being thus enslaved, the Maoris set them to works which they did not understand, such as carrying heavy burdens, and so forth, for which their previous life had quite unsuited them, for they were not a race of cultivators. Not understanding the new order of things, in many cases they ran away from their masters, for which they were often killed ; or at other times, scared by a side blow from a tomahawk, or severely thrashed with the first thing handy.",
+     "who": "Alexander Shand, settler and interpreter on the Chatham Islands, who says his account was derived from the Māori themselves, 'The Occupation of the Chatham Islands by the Maoris in 1835', Part II, Journal of the Polynesian Society, vol. 1 (1892), pp. 158–159",
+     "date": "1892",
+     "url": "https://archive.org/stream/journal-of-the-polynesian-society_1892_1/journal-of-the-polynesian-society_1892_1_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "After her arrival, we persuaded the captain to take his boat and go with us to Somes’s Island—Matiu—where we told him we had a quantity of muka (scraped flax) and pigs. On arrival at the island we seized the crew, but did not tie the captain, telling him that we did not wish to injure him, but only desired him to take us all to the Chatham Islands; and that we would pay him well in muka and pigs, or even firearms, for doing so. The captain demurred for some time, and said ‘that the Chatham Islands were owned by King George, and that the natives were his subjects; therefore he might be called to account if he took the Maoris thither.’",
+     "who": "Te Wharepa, eldest son of Te Poki, of Ngāti Mutunga, 'and others', on how the invaders seized the brig Rodney in Wellington Harbour, as recorded by Alexander Shand ('The Occupation of the Chatham Islands by the Maoris in 1835', Part II, Journal of the Polynesian Society, vol. 1, 1892, p. 156)",
+     "date": "told before 1892, on October–November 1835",
+     "url": "https://archive.org/stream/journal-of-the-polynesian-society_1892_1/journal-of-the-polynesian-society_1892_1_djvu.txt"
+    },
+    {
+     "text": "It was not the number we killed which reduced them, but after taking them as slaves, we frequently found them of a morning dead in their houses. It was the infringement of their own tapu which killed them. They were a very tapu people.",
+     "who": "'Some of the Maoris', speaking of the Moriori, as recorded by Alexander Shand ('The Moriori People of the Chatham Islands: their Traditions and History', Journal of the Polynesian Society, vol. 3, 1894, p. 79; reprinted in the Polynesian Society Memoir of 1911, p. 4). Shand's footnote to 'infringement' explains it as 'Being compelled by the Maoris to do things which desecrated their tapu.'",
+     "date": "recorded before 1894",
+     "url": "https://archive.org/stream/journal-of-the-polynesian-society_1894_3/journal-of-the-polynesian-society_1894_3_djvu.txt"
+    },
+    {
+     "text": "The Court having fully and carefully considered the evidence given in this claim is of opinion that Wi Naera Pomare and his coclaimants have clearly shown that the original inhabitants of these Islands were conquered by them and the lands were taken possession of by force of arms and the Moriori People were made subject to their rule and also that they maintained their conquest by actual occupation without having subsequently given up any part of the estate to the original owners they (the New Zealanders) only having given sufficient land to the Morioris to cultivate for their support.",
+     "who": "Native Land Court (Judge John Rogan, with the assessor Charles Wirikake), Kekerione judgment, Waitangi, Chatham Islands, from the court's 1870 minute book (1 Chatham Islands MB) as transcribed by R. P. Boast in the Victoria University of Wellington Law Review, vol. 41 (2010), appendix, p. 650. The court then found Wi Naera Pomare and Ngāti Mutunga the owners 'according to Native custom' and ordered a block for Te Wetini and others of the Moriori",
+     "date": "23 June 1870",
+     "url": "https://ojs.victoria.ac.nz/vuwlr/article/download/5213/4756/7559"
+    }
+   ],
+   "today": {
+    "text": "To the Moriori people, tchakat henu (tangata whenua) and waina pono (original inhabitants) of Rēkohu (the Chatham Islands), to your karāpuna and mokopū, the Crown is profoundly sorry that for too long it failed to uphold the partnership and provide the protection envisaged by te Tiriti o Waitangi/the Treaty of Waitangi and its principles and sought by Moriori karāpuna since the 1840s.",
+    "who": "The Crown's apology to Moriori, Moriori Claims Settlement Act 2021 (New Zealand), section 10(a). There is no copyright in New Zealand legislation (Copyright Act 1994, s 27)",
+    "date": "2021",
+    "url": "https://www.legislation.govt.nz/act/public/2021/49/en/latest/"
+   },
+   "disputed": [
+    [
+     "How many were killed? Te Ara's Chatham Islands story says more than 200 Moriori were killed at the time, between a fifth and a sixth of them; Te Ara's Moriori story says around 300 were initially slaughtered; the 2021 settlement Act gives Māori accounts of around 300, about one-sixth of the population. The larger figure is the deaths over the whole period: 1,561 Moriori between 1835 and 1863 by the elders' own records. The Māori informants quoted by Shand said it was not the killing but slavery and the breaking of Moriori tapu that reduced the Moriori; the Crown now acknowledges that a significant number died as a consequence of their enslavement.",
+     [
+      "https://teara.govt.nz/en/chatham-islands/page-3",
+      "https://www.teara.govt.nz/en/moriori/4",
+      "https://www.legislation.govt.nz/act/public/2021/49/en/latest/",
+      "https://archive.org/stream/journal-of-the-polynesian-society_1894_3/journal-of-the-polynesian-society_1894_3_djvu.txt"
+     ]
+    ],
+    [
+     "Were the Moriori a separate, earlier race? Some Europeans once believed they were Melanesian, and the 2021 Act lists the spreading of myths about Moriori in the School Journal among the matters in its historical account. Te Ara now says it is clear they share the same Polynesian ancestry as Māori; there is a scholarly consensus on this. Dates differ: Te Ara gives the 1400s, Britannica the early 16th century, and Moriori tradition, as Britannica gives it, holds that the islands were first peopled by the Hamata, a mythical race descended from the gods.",
+     [
+      "https://www.teara.govt.nz/en/moriori/1",
+      "https://www.legislation.govt.nz/act/public/2021/49/en/latest/",
+      "https://www.britannica.com/topic/Moriori"
+     ]
+    ],
+    [
+     "Did the Moriori die out? When Tommy Solomon died in 1933 many thought this marked the extinction of the Moriori, and Britannica still says the last person of strictly Moriori descent died then. Te Ara says this was a myth that a 1980 television documentary helped to dispel; Britannica records almost 600 people identifying as Moriori in the 2001 census and a late-20th-century revival.",
+     [
+      "https://www.teara.govt.nz/en/moriori/4",
+      "https://teara.govt.nz/en/moriori/print",
+      "https://www.britannica.com/topic/Moriori"
+     ]
+    ],
+    [
+     "Conquest by custom, or a wrong? The Native Land Court in 1870 held that Ngāti Mutunga had conquered the islands by force of arms and kept them by occupation, which gave them ownership according to Native custom, and Te Ara describes the killing and enslavement as done following the invaders' custom. Te Ara also says the court took no account of the long, peaceful Moriori occupation before them. In the Waitangi Tribunal's Rekohu inquiry (report 2001), Ngāti Mutunga argued that Moriori were not Māori and so not covered by the Treaty of Waitangi Act 1975; the Tribunal found that they were covered and that both Moriori and Māori are tangata whenua of the Chatham Islands, that the slavery was contrary to the law and to human-rights standards of the time, and that the Crown's failure to intervene cost many Moriori lives. In 2021 the Crown apologised to Moriori for failing to give them the protection they had sought since the 1840s. In its 2026 deed of settlement with Ngāti Mutunga o Wharekauri, which awaits legislation, the Crown acknowledges that the 1842 annexation failed to respect their mana and tino rangatiratanga, and apologises for its breaches of the Treaty. The ship was a third party: by Te Wharepa's account the invaders seized the crew and the captain gave in, while Shand writes that the captain assented when alarmed for his own safety.",
+     [
+      "https://ojs.victoria.ac.nz/vuwlr/article/download/5213/4756/7559",
+      "https://teara.govt.nz/en/chatham-islands/page-3",
+      "https://www.teara.govt.nz/en/moriori/4",
+      "https://www.legislation.govt.nz/act/public/2021/49/en/latest/",
+      "https://waitangitribunal.govt.nz/assets/Te-Manutukutuku/Te-Manutukutuku-Issue-53.pdf",
+      "https://whakatau.govt.nz/te-kahui-whakatau-treaty-settlements/find-a-treaty-settlement/ngati-mutunga-o-wharekauri",
+      "https://archive.org/stream/journal-of-the-polynesian-society_1892_1/journal-of-the-polynesian-society_1892_1_djvu.txt"
+     ]
+    ]
+   ],
+   "blind": "The Moriori who survived speak here only through Europeans: a government officer writing their words in English in 1867, and Alexander Shand, whose own account of 1892 was, he says, derived from the Māori themselves. The 1,561 Moriori who died between 1835 and 1863 are counted in their elders' records but not heard, and the women taken from their husbands appear only in Shand's narrative. The invaders' side reaches us through the same collector, Shand, and through the 1870 court. The 1862 Moriori petition to the Governor and the Moriori and Ngāti Mutunga evidence to the 1870 court survive in manuscript, but no printing of them before 1931 was found.",
+   "reading": [
+    [
+     "Moriori, by Denise Davis and Māui Solomon (Te Ara – the Encyclopedia of New Zealand)",
+     "https://www.teara.govt.nz/en/moriori/1"
+    ],
+    [
+     "H. Halse, Report on the Chatham Islands (AJHR 1867, A-4; National Library of New Zealand)",
+     "https://dynamic-rsnz.natlib.govt.nz/parliamentary/AJHR1867-I.2.1.2.6"
+    ],
+    [
+     "A. Shand, The Occupation of the Chatham Islands by the Maoris in 1835, Journal of the Polynesian Society vol. 1 (1892, archive.org)",
+     "https://archive.org/stream/journal-of-the-polynesian-society_1892_1/journal-of-the-polynesian-society_1892_1_djvu.txt"
+    ],
+    [
+     "A. Shand, The Moriori People of the Chatham Islands: their History and Traditions (Polynesian Society Memoir, 1911; National Library of New Zealand)",
+     "https://dynamic-rsnz.natlib.govt.nz/books/ALMA1911-9917503443502836-The-Moriori-people-of-the-Chatha"
+    ],
+    [
+     "R. P. Boast, Contextualising the Decisions of the Native Land Court: the Chatham Islands Investigations of 1870 (Victoria University of Wellington Law Review, 2010)",
+     "https://ojs.victoria.ac.nz/vuwlr/article/view/5213"
+    ],
+    [
+     "Moriori Claims Settlement Act 2021 (New Zealand Legislation)",
+     "https://www.legislation.govt.nz/act/public/2021/49/en/latest/"
+    ]
+   ],
+   "warn": "Every Moriori word here comes through a European recorder: Halse's English of 1867 is a translation made on the spot (no interpreter is named; Halse says Shand went with him to Kaingaroa), and Shand collected his accounts decades after the events. The 1860s–90s sources say 'Maoris' and 'Morioris', 'New Zealanders' for Māori, and 'masters' for slave-holders. The Rodney is the brig the invaders seized. The texts describe killing and cannibalism. The 1870 judgment is quoted from a 2010 transcription of the handwritten minute book.",
+   "note": "Research in progress: the Moriori petitions of the 1850s and 1862 and the 1870 court evidence of Moriori and Ngāti Mutunga witnesses were not found in any printing before 1931; the English versions in circulation are modern translations and are not quoted. The Waitangi Tribunal's Rekohu report (2001) itself was not read; its findings are used only as the Tribunal's own newsletter summarises them. Ngāti Mutunga o Wharekauri's present-day position appears only through the Tribunal's summary and the Crown's settlement page; no statement in their own words is quoted."
+  },
+  {
+   "id": "partition1947",
+   "title": "The Partition of India, 1947",
+   "region": "Asia",
+   "where": "The pin marks the Punjab border crossing at Wagah (Pakistan) and Attari (India), on the Radcliffe line between Lahore and Amritsar; Partition also divided Bengal in the east",
+   "lat": 31.6046,
+   "lon": 74.5732,
+   "from": 1947,
+   "to": 1949,
+   "themes": [
+    "Removal and dispossession",
+    "Massacre",
+    "Colonial rule"
+   ],
+   "facts": [
+    [
+     "The Indian Independence Act was passed by the British Parliament on 18 July 1947 and took effect on 15 August 1947; it provided for two independent dominions, India and Pakistan, and some 15 million Hindus, Sikhs and Muslims crossed the hastily demarcated borders.",
+     "https://www.britannica.com/topic/Indian-Independence-Act"
+    ],
+    [
+     "Violence in the Punjab began months before independence: a British minister told the House of Commons that communal rioting broke out in Lahore on 4 March 1947, spread to Multan, Amritsar and Rawalpindi and then to rural Muslim-majority districts of the north and west, and that verified casualties up to 16 March were 1,046 killed and 1,167 injured, with no figures available for each community.",
+     "https://api.parliament.uk/historic-hansard/commons/1947/mar/17/punjab-riots-use-of-british-troops"
+    ],
+    [
+     "Cyril Radcliffe, who had never been to India before his appointment, arrived on 8 July 1947 and was given about five weeks to draw the border; his award was ready before 15 August but was not published until 17 August 1947, two days after independence.",
+     "https://en.wikipedia.org/wiki/Radcliffe_Line"
+    ],
+    [
+     "Killing ran in both directions. A telegram from the UK High Commissioner in India of 23 September 1947 (National Archives, DO 142/416) reports a convoy of non-Muslims attacked in Lahore district on its way to Amritsar, with 17 killed, and three attacks on Muslim refugee columns in Kangra and the Indian part of Gurdaspur district; a 1948 report by J. S. H. Shattock of the British High Commission in Delhi (DO 142/439) describes violent and widespread massacres of Muslims by Sikhs and Jats in August and September 1947, followed by the evacuation of some four million Muslims from the province and the arrival of a similar number of Hindus and Sikhs from West Pakistan.",
+     "https://www.nationalarchives.gov.uk/education/resources/partition-of-british-india/source-2d/"
+    ],
+    [
+     "According to the Digital Archive of the Lahore University of Management Sciences, abductions officially reported in Pakistan came to roughly 50,000 Muslim women and children, while 33,000 Hindu and Sikh women and children were reported missing or abducted in India. Both governments passed ordinances for their 'recovery', and by 1955, 9,032 Hindu and Sikh women had been recovered from Pakistan and 20,728 Muslim women from India.",
+     "https://archive.lums.edu.pk/app/abducted-persons/abducted-persons.html"
+    ],
+    [
+     "Women were often targeted as symbols of community honour, and up to 100,000 were raped or abducted; many people were killed by members of other communities and sometimes by their own families.",
+     "https://theconversation.com/how-the-partition-of-india-happened-and-why-its-effects-are-still-felt-today-81766"
+    ],
+    [
+     "On 18 December 1947 the British government told the House of Commons that about 8,500,000 refugees had moved between East and West Punjab in the two directions combined.",
+     "https://api.parliament.uk/historic-hansard/commons/1947/dec/18/india-and-pakistan-refugees-relief"
+    ],
+    [
+     "India's Abducted Persons (Recovery and Restoration) Act, 1949 (Act 65 of 1949) defined an abducted person as a female of any age, or a boy under sixteen, who was a Muslim on or immediately before 1 March 1947 and who had become separated from family between that date and 1 January 1949 and was living with or under the control of another person or family, including children born to such women after that date. A police officer not below the rank of assistant sub-inspector who had reason to believe that someone was such a person could, after recording his reasons, enter and search without a warrant and take that person to a camp; a tribunal decided disputed cases, its decision final subject to review by the central government, and the person could then be restored to relatives or conveyed out of India.",
+     "https://www.casemine.com/act/in/5a979d8e4a93263ca60b7040"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Bajpai told me last night that a non-Muslim caravan of 500 moving on October 3 under guard from NWFP toward East Punjab was attacked by Muslims and that about 400 killed and remainder including women and children wounded. These 500 were part of the concentration of about 50,000 non-Muslims who have during recent weeks fled from West Punjab into NWFP for safety.",
+     "who": "Henry F. Grady, United States Ambassador in New Delhi, telegram 922 to the Secretary of State, reporting what G. S. Bajpai, Secretary-General of India's Ministry of External Affairs, told him (Foreign Relations of the United States, 1947, vol. III, document 112, pp. 166-167; a US government publication, public domain). The figures are the Government of India's, passed on by the ambassador",
+     "date": "5 October 1947",
+     "url": "https://history.state.gov/historicaldocuments/frus1947v03/d112"
+    },
+    {
+     "text": "However, serious disturbances were avoided until the arrival in early September of a second influx of refugees. The Ambassador’s own investigations and those of his Government had convinced him that these refugees came prepared to make trouble. The instigators were the Sikhs, the militant Hindu organization Rashtriya Swayam Sewak Sangh, and “counter-revolutionary” elements. The last were certain rulers of princely states in the Punjab, notably Patiala and Faridkot who had stores of arms and ammunition.",
+     "who": "Robert A. Lovett, Acting US Secretary of State, memorandum of conversation recording what India's Ambassador to the United States, Asaf Ali, told him about the disturbances in Delhi in September 1947 (Foreign Relations of the United States, 1947, vol. III, document 113, file 845.00/10-747; public domain). The words are Lovett's summary of the Indian ambassador's account, not a transcript",
+     "date": "7 October 1947",
+     "url": "https://history.state.gov/historicaldocuments/frus1947v03/d113"
+    }
+   ],
+   "official": [
+    {
+     "text": "A division had to take place. On both sides, in Hindustan and Pakistan, there are sections of people who may not agree with it, who may not like it, but in my judgment there was no other solution and I am sure future history will record its verdict in favour of it. And what is more it will be proved by actual experience as we go on that that was the only solution of India’s constitutional problem. Any idea of a United India could never have worked and in my judgment it would have led us to terrific disaster.",
+     "who": "Muhammad Ali Jinnah, leader of the Muslim League and President of the Constituent Assembly of Pakistan, presidential address to the Assembly at Karachi (text as published by the National Assembly of Pakistan)",
+     "date": "11 August 1947",
+     "url": "https://na.gov.pk/en/content.php?id=74"
+    },
+    {
+     "text": "But we know that there is no rejoicing in the whole of the country. There is enough of grief in our hearts. Not far from Delhi, big cities are ablaze and its heat is reaching us here. Our happiness cannot be complete. At this hour we have to face all these things with a brave heart. We are not to raise a hue and cry and get perturbed. When the reins of Government have come to our hands, we have to do things in the right way.",
+     "who": "Jawaharlal Nehru, about to become India's first Prime Minister, at the midnight session of the Constituent Assembly of India (Constituent Assembly Debates, vol. 5, paragraph 5.36.10; the official English translation of the part of his speech given in Hindustani)",
+     "date": "14 August 1947",
+     "url": "https://www.constitutionofindia.net/debates/14-aug-1947/"
+    },
+    {
+     "text": "I am conscious too that the award cannot go far towards satisfying sentiments and aspirations deeply held on either side but directly in conflict as to their bearing on the placing of the boundary. If means are to be found to gratify to the full those sentiments and aspirations, I think that they must be found in political arrangements with which I am not concerned, and not in the decision of a boundary line drawn under the terms of reference of this Commission.",
+     "who": "Sir Cyril Radcliffe, Chairman of the Punjab Boundary Commission, Report of the Commission (the award), paragraph 12; the award of 12 August 1947 is a government document, quoted here from its printing in N. Mansergh (ed.), The Transfer of Power 1942-7, vol. XII (HMSO, 1983), No. 488, Appendix 1, p. 747",
+     "date": "12 August 1947 (published 17 August)",
+     "url": "https://archive.org/stream/indiatransferofp12nich/indiatransferofp12nich_djvu.txt"
+    }
+   ],
+   "today": {
+    "text": "Partition’s pains can never be forgotten. Millions of our sisters and brothers were displaced and many lost their lives due to mindless hate and violence. In memory of the struggles and sacrifices of our people, 14th August will be observed as Partition Horrors Remembrance Day.",
+    "who": "Narendra Modi, Prime Minister of India, announcing an annual day of remembrance on 14 August, which is also Pakistan's Independence Day (Prime Minister's Office website). Pakistan's Foreign Ministry objected in 2022: see 'Who was responsible?' below",
+    "date": "14 August 2021",
+    "url": "https://www.pmindia.gov.in/en/news_updates/in-memory-of-the-struggles-and-sacrifices-of-our-people-14th-august-will-be-observed-as-partition-horrors-remembrance-day-pm/"
+   },
+   "disputed": [
+    [
+     "How many died? There is no agreed count. Estimates range from 200,000 to two million. Wikipedia's Partition of India article reports further estimates: some 500,000 Muslims dying on the way to West Punjab, according to its Governor, Sir Francis Mudie; 800,000 in all, according to the British High Commissioner in Karachi; and half a million at the lowest estimate, according to Richard Symonds. The same article, citing other works, reports some 30,000 Muslim Meos said to have been massacred in the princely states of Alwar and Bharatpur, many Muslims killed in Jammu by Hindus and Sikhs aided by state forces between September and November 1947, and Nehru writing to Gandhi that twice as many Muslims had been killed in East Punjab as Hindus and Sikhs in West Punjab; it says most scholars accept a figure of roughly one million. None of these figures is checked here.",
+     [
+      "https://theconversation.com/how-the-partition-of-india-happened-and-why-its-effects-are-still-felt-today-81766",
+      "https://en.wikipedia.org/wiki/Partition_of_India"
+     ]
+    ],
+    [
+     "Who was responsible? In its letter to the UN Security Council of 15 January 1948, Pakistan's government accused Sikhs, encouraged and helped by Hindus and backed by the East Punjab government and Sikh princely states, of a planned campaign of genocide against Muslims. A Sikh account compiled for the Shiromani Gurdwara Parbandhak Committee by Gurbachan Singh Talib blames a Muslim League conspiracy and a war waged by the Muslims of the Punjab, and presents Sikh and Hindu attacks as retaliation. India's own ambassador told the United States in October 1947 that Sikhs, the RSS and some princes had instigated the killing in Delhi. On the British side, critics point out that Mountbatten brought independence forward from a June 1948 deadline to August 1947 and that Britain was reluctant to use its troops to keep order; Mountbatten's chief of staff, Lord Ismay, wrote in a personal note marked Top Secret that no one in authority had anticipated the character or extent of the violence. The argument continues in official memory: in a press release of 10 August 2022 on India's Partition Horrors Remembrance Day, Pakistan's government said that 'the BJP-RSS led dispensation has again sought to hypocritically and one-sidedly invoke the tragic events and mass migration that occurred in the wake of Independence in 1947'.",
+     [
+      "https://digitallibrary.un.org/record/469219/files/S_646-EN.pdf",
+      "https://www.allaboutsikhs.com/muslim-league-attack-on-sikhs-and-hindus-in-the-punjab-1947-preface",
+      "https://history.state.gov/historicaldocuments/frus1947v03/d113",
+      "https://theconversation.com/how-the-partition-of-india-happened-and-why-its-effects-are-still-felt-today-81766",
+      "https://www.nationalarchives.gov.uk/education/resources/partition-of-british-india/source-2d/",
+      "https://pid.gov.pk/site/press_detail/20490"
+     ]
+    ],
+    [
+     "Was the Radcliffe line tampered with? Pakistanis have long held that giving Gurdaspur district to India, although the Indian Independence Act had listed it among the territories of West Punjab, made India's occupation of Kashmir possible; the historian Hugh Tinker (Journal of Asian Studies, 1977) sets out this view and the theory, given credence in Chaudhri Muhammad Ali's The Emergence of Pakistan, that the award was reversed at the last moment under pressure from the Viceroy. Wikipedia's Radcliffe Line article reports that Jinnah condemned the award as unjust, that Alastair Lamb, Andrew Roberts and Stanley Wolpert also argue that Mountbatten pressed Radcliffe, that Shereen Ilahi replies that the route to Kashmir ran through Pathankot tehsil, which went to India in any case, and that Radcliffe denied the charges and destroyed his papers. Mountbatten stated on 11 August 1947 that he had nothing to do with the findings of the Boundary Commission (Transfer of Power, vol. XII, No. 427).",
+     [
+      "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/pressure-persuasion-decision-factors-in-the-partition-of-the-punjab-august-1947/495E18B4C4B9DE6D7DF15DFAD926EE94",
+      "https://en.wikipedia.org/wiki/Radcliffe_Line",
+      "https://archive.org/stream/indiatransferofp12nich/indiatransferofp12nich_djvu.txt"
+     ]
+    ],
+    [
+     "Was it genocide? This card does not use the word, because scholars disagree. Pakistan's government used 'genocide' at the UN in 1948 for the killing of Muslims in East Punjab. The political scientist Paul Brass, in an article titled 'The partition of India and retributive genocide in the Punjab, 1946-47' (Journal of Genocide Research 5:1, 2003), places the killings on a range running from riots to massacres and genocide, and notes that observers at the time did not use the word. Wikipedia's Partition of India article reports that Ian Talbot and Gurharpal Singh (The Partition of India, Cambridge, 2009) see genocidal features in much of the violence and the first signs of ethnic cleansing in the Calcutta killings of 16-19 August 1946, a term also used for the expulsions of Muslims from the Sikh princely states and from Alwar and Bharatpur.",
+     [
+      "https://www.sacw.net/article2283.html",
+      "https://en.wikipedia.org/wiki/Partition_of_India",
+      "https://digitallibrary.un.org/record/469219/files/S_646-EN.pdf"
+     ]
+    ]
+   ],
+   "blind": "Every quotation on this card comes from those who governed or watched: the leaders of the two new states, the British judge who drew the line, and American diplomats passing on what Indian officials told them. The millions who walked in the columns, rode the trains, lost their villages or were abducted are present only as numbers. Their own words survive in huge quantity, in oral-history archives recorded since the 1990s (the 1947 Partition Archive, Andrew Whitehead's interviews at SOAS) and in memoirs and novels, but all of these are still in copyright and can only be linked here. The abducted women are the least heard of all: both governments 'recovered' them under ordinances, and under India's 1949 Act police could take them into custody, a tribunal decided whether they were abducted persons, and officials, not the women themselves, could restore them to relatives or send them out of India.",
+   "reading": [
+    [
+     "Constituent Assembly of India Debates, 14 August 1947 (Centre for Law and Policy Research, constitutionofindia.net)",
+     "https://www.constitutionofindia.net/debates/14-aug-1947/"
+    ],
+    [
+     "N. Mansergh (ed.), The Transfer of Power 1942-7, vol. XII, 8 July - 15 August 1947 (HMSO, 1983; archive.org), incl. the Radcliffe awards",
+     "https://archive.org/details/indiatransferofp12nich"
+    ],
+    [
+     "Foreign Relations of the United States, 1947, vol. III: India and Pakistan (US Office of the Historian)",
+     "https://history.state.gov/historicaldocuments/frus1947v03/ch4subch1"
+    ],
+    [
+     "The Partition of British India, teaching resource with original documents (The National Archives, UK)",
+     "https://www.nationalarchives.gov.uk/education/resources/partition-of-british-india/"
+    ],
+    [
+     "India: a people partitioned, oral history interviews recorded by Andrew Whitehead (SOAS Digital Collections; listen only)",
+     "https://digital.soas.ac.uk/oa3"
+    ],
+    [
+     "The 1947 Partition Archive (oral histories of survivors)",
+     "https://in.1947partitionarchive.org/"
+    ]
+   ],
+   "warn": "Nehru's words are the Constituent Assembly's official English translation of a speech he gave in Hindustani. The two American documents are diplomats' summaries of what Indian officials told them, written in telegram style, and give the Indian government's account, not checked figures; Pakistan's government speaks on this card through Jinnah's address and, in 'Who was responsible?', its UN letter and its 2022 statement. The numbers on this card (killed, abducted, recovered, displaced) were claimed by governments in the middle of a conflict and differ widely between sources; several in 'How many died?' are reported only by Wikipedia and are labelled as such. 'Genocide' is left off the themes on purpose: see 'Was it genocide?' below. The descriptions of killings include violence by Muslims, Hindus and Sikhs; the card does not weigh one against another.",
+   "note": "Research in progress: no words of the ordinary people who were driven out, abducted or bereaved were found in a source this site may quote, so the card has no 'In their own words' section; the card will be completed when one is found. Survivor testimony (the 1947 Partition Archive, SOAS, BBC and published collections such as Urvashi Butalia's) is in copyright; Gandhi's 1947 writings are too under the US test this site uses, though they have been public domain in India since 2009."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
