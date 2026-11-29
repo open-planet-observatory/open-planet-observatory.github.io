@@ -9700,6 +9700,641 @@
    ],
    "warn": "Nehru's words are the Constituent Assembly's official English translation of a speech he gave in Hindustani. The two American documents are diplomats' summaries of what Indian officials told them, written in telegram style, and give the Indian government's account, not checked figures; Pakistan's government speaks on this card through Jinnah's address and, in 'Who was responsible?', its UN letter and its 2022 statement. The numbers on this card (killed, abducted, recovered, displaced) were claimed by governments in the middle of a conflict and differ widely between sources; several in 'How many died?' are reported only by Wikipedia and are labelled as such. 'Genocide' is left off the themes on purpose: see 'Was it genocide?' below. The descriptions of killings include violence by Muslims, Hindus and Sikhs; the card does not weigh one against another.",
    "note": "Research in progress: no words of the ordinary people who were driven out, abducted or bereaved were found in a source this site may quote, so the card has no 'In their own words' section; the card will be completed when one is found. Survivor testimony (the 1947 Partition Archive, SOAS, BBC and published collections such as Urvashi Butalia's) is in copyright; Gandhi's 1947 writings are too under the US test this site uses, though they have been public domain in India since 2009."
+  },
+  {
+   "id": "sandcreek1864",
+   "title": "The Sand Creek massacre",
+   "region": "Americas",
+   "where": "Big Sandy Creek, Kiowa County, Colorado, USA; pin: Sand Creek Massacre National Historic Site (approximate)",
+   "lat": 38.54,
+   "lon": -102.51,
+   "from": 1864,
+   "to": 1865,
+   "themes": [
+    "Massacre",
+    "War",
+    "Colonial rule",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "On the morning of 29 November 1864 about 675 United States troops, mostly Colorado volunteers, under Colonel John M. Chivington attacked a camp of about 750 Cheyenne and Arapaho on Sand Creek. Black Kettle, White Antelope and about 30 other chiefs and headmen had brought their people there under instructions from Colorado's territorial governor, John Evans, to report to their nearest Indian agent.",
+     "https://www.britannica.com/event/Sand-Creek-Massacre"
+    ],
+    [
+     "War had broken out on the Great Plains earlier in 1864; the National Park Service names the deaths of the Hungate family, which enraged settlers, and the killing of the Cheyenne chief Lean Bear as causes. Black Kettle sought peace, sent a letter by One Eye to Major Edward Wynkoop at Fort Lyon with the promise of four freed white captives, and spoke at the Camp Weld council on 28 September 1864; the army then directed him to return to Sand Creek to await an army delegation.",
+     "https://www.nps.gov/sand/learn/historyculture/black-kettle-biography.htm"
+    ],
+    [
+     "Beginning on 7 August 1864, Sioux, Cheyenne and Arapaho war parties attacked stage stations and ranches along the Oregon Trail in Nebraska; the National Park Service says about 100 people were killed along the upper Little Blue River, and that Mrs. Eubanks, two children and Laura Roper were taken prisoner and held captive for months.",
+     "https://www.nps.gov/places/000/1864-indian-raids.htm"
+    ],
+    [
+     "Over about eight hours the troops killed around 230 Cheyenne and Arapaho, mostly women, children and the elderly. Two officers of the 1st Colorado, Captain Silas Soule and Lieutenant Joseph Cramer, held their companies back and bore witness instead of taking part.",
+     "https://www.nps.gov/sand/learn/historyculture/index.htm"
+    ],
+    [
+     "Captain Silas Soule refused to fire at Sand Creek and was one of the first to testify against Chivington in the army's inquiry in January 1865. Less than 80 days later he was shot dead in a Denver street while serving as provost marshal, and his murderers, though known, were never brought to justice.",
+     "https://www.nps.gov/sand/learn/historyculture/the-life-of-silas-soule.htm"
+    ],
+    [
+     "Congress's Joint Committee on the Conduct of the War condemned Chivington's conduct in 1865, and he resigned from the army over his role in the massacre; across the country most saw it as a revolting butchery of mostly women and children.",
+     "https://www.nps.gov/people/john-chivington.htm"
+    ],
+    [
+     "In the Treaty of the Little Arkansas (14 October 1865) the United States condemned the attack on bands who were at peace and under its flag, promised land to four named chiefs and to each person of those bands widowed or orphaned there, and promised compensation for property its troops destroyed or took. In the same treaty the bands gave up their claims to the country between the forks of the Platte, the Rocky Mountains and the Arkansas, and agreed to remove, when the President directed, to a reservation south of the Arkansas River.",
+     "https://treaties.okstate.edu/treaties/treaty-with-the-cheyenne-and-arapaho-1865.-(0887)"
+    ],
+    [
+     "Black Kettle survived Sand Creek, though his wife Medicine Woman Later was wounded nine times; on 27 November 1868 troops of the 7th US Cavalry shot and killed them both as they fled across the Washita River.",
+     "https://www.nps.gov/sand/learn/historyculture/black-kettle-biography.htm"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "SIR : We received a letter from Bent, wishing us to make peace. We held a council in regard to it. All come to the conclusion to make peace with you, providing you make peace with the Kioways, Comanches, Arapahoes, Apaches, and Sioux. We are going to send a messenger to the Kioways and to the other nations about our going to make peace with you. We heard that you have some provisions in Denver. We have seven prisoners of yours which we are willing to give up, providing you give up yours.",
+     "who": "Black Kettle and other Cheyenne chiefs, in a letter written in English on their behalf (the printing does not name the writer) to Samuel G. Colley, US Indian agent for the Upper Arkansas, who forwarded it to Governor Evans",
+     "date": "Cheyenne village, 29 August 1864",
+     "doc": "Annual Report of the Commissioner of Indian Affairs for the year 1864 (Washington: GPO, 1865), Colorado Superintendency, p. 233; the letter continues with news of war parties still out and ends 'We want true news from you in return — that is, a letter.' It is signed 'BLACK KETTLE, and other Chiefs.'",
+     "url": "https://archive.org/stream/usindianaffairs64usdorich/usindianaffairs64usdorich_djvu.txt",
+     "lic": "Public domain (US government publication, 1864–65)"
+    },
+    {
+     "text": "When I looked toward the chief's lodge [he says] I saw that Black Kettle had a large American flag up on a long lodge-pole as a signal to the troop that the camp was friendly. Part of the warriors were running out toward the pony herds and the rest of the people were rushing about the camp in great fear. All the time Black Kettle kept calling out not to be frightened; that the camp was under protection and there was no danger. Then suddenly the troops opened fire on this mass of men, women and children, and all began to scatter and run.",
+     "who": "George Bent, of the Bent trading family and the Cheyenne, who 'was in the village at the time' and was wounded in the hip; as told to and printed by George Bird Grinnell, an ethnographer who wrote with Cheyenne informants ('[he says]' is Grinnell's insertion)",
+     "date": "29 November 1864 (told to Grinnell in later years; printed 1915)",
+     "doc": "George Bird Grinnell, The Fighting Cheyennes (New York: Scribner, 1915), ch. XIV 'The Sand Creek Massacre, 1864', pp. 170–171",
+     "url": "https://archive.org/stream/fightingcheyenne00lcgrin/fightingcheyenne00lcgrin_djvu.txt",
+     "lic": "Public domain (published 1915)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "Yes, sir; I saw the bodies of those lying there cut all to pieces, worse mutilated than any I ever saw before; the women cut all to pieces. By Mr. Buckalew: Question. How cut? Answer. With knives; scalped; their brains knocked out; children two or three months old; all ages lying there, from sucking infants up to warriors.",
+     "who": "John S. Smith, US interpreter and trader who was in the camp during the attack, answering the Joint Committee on the Conduct of the War (question: whether acts of barbarity came under his own observation); Massacre of Cheyenne Indians (1865), p. 9",
+     "date": "testimony of 14 March 1865, on 29 November 1864",
+     "url": "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+    },
+    {
+     "text": "They went out by permission of Major Anthony to do some trading with the Indians. It is a hard matter to tell how they did escape. Louderback escaped toward the command with some cloth or handkerchief on a stick. He had a white rag on a stick. I would not swear it was white, but thought it was. It was a rag or piece of cloth. I did not see how the others escaped. John Smith attempted to come to Anthony’s battalion, but the fire was so hot he went back into a lodge.",
+     "who": "Captain Silas S. Soule of the 1st Colorado Cavalry, who kept his company out of the attack, testifying under oath before the army's military commission at Denver; asked how the white men in the camp (the interpreter John Smith, Private David H. Louderback and the driver of Major Colley's ambulance) came there and how they escaped. Printed in Sand Creek Massacre: Report of the Secretary of War (Senate Ex. Doc. 26, 39th Congress, 2nd session, 1867), p. 14",
+     "date": "testimony of 16 February 1865 (seventh day), on 29 November 1864",
+     "url": "https://archive.org/stream/GR_4292/GR_4292_djvu.txt"
+    },
+    {
+     "text": "Every one whom I have spoken to, either officer or soldier, agrees in the relation that the most fearful atrocities were committed that ever were heard of. Women and children were killed and scalped, children shot at their mothers' breasts, and all the bodies mutilated in the most horrible manner.",
+     "who": "Major Edward W. Wynkoop, former commander at Fort Lyon, reporting what officers and soldiers told him (he was not at Sand Creek; the report goes on to say eye-witnesses described Chivington 'all the time inciting his troops'); report to Lieutenant Tappan, printed in Massacre of Cheyenne Indians (1865), p. 82 (running into p. 83)",
+     "date": "Fort Lyon, 15 January 1865",
+     "url": "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "Now, therefore, I, John Evans, governor of Colorado Territory, do issue this my proclamation, authorizing all citizens of Colorado, either individually or in such parties as they may organize, to go in pursuit of all hostile Indians on the plains, scrupulously avoiding those who have responded to my said call to rendezvous at the points indicated; also, to kill and destroy, as enemies of the country, wherever they may be found, all such hostile Indians.",
+     "who": "John Evans, governor and superintendent of Indian affairs of Colorado Territory, proclamation printed in Massacre of Cheyenne Indians (1865), p. 47",
+     "date": "11 August 1864",
+     "url": "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+    },
+    {
+     "text": "We made a forced march of forty miles, and surprised, at break of day, one of the most powerful villages of the Cheyenne nation, and captured over five hundred animals; killing the celebrated chiefs One Eye, White Antelope, Knock Kno, Black Kettle, and Little Robe, with about five hundred of their people, destroying all their lodges and equipage, making almost an annihilation of the entire tribe.",
+     "who": "Colonel John M. Chivington, commanding the Colorado expedition, first report from the field to his headquarters in Denver, printed in Massacre of Cheyenne Indians (1865), p. 48; the report opens by calling the fight 'one of the most bloody Indian battles ever fought on these plains' and his men's aim to 'avenge the horrid deeds of those savages' (Black Kettle and Little Robe in fact survived)",
+     "date": "Sand Creek, 29 November 1864",
+     "url": "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+    },
+    {
+     "text": "As to Colonel Chivington, your committee can hardly find fitting terms to describe his conduct. Wearing the uniform of the United States, which should be the emblem of justice and humanity; holding the important position of commander of a military district, and therefore having the honor of the government to that extent in his keeping, he deliberately planned and executed a foul and dastardly massacre which would have disgraced the veriest savage among those who were the victims of his cruelty.",
+     "who": "US Congress, Joint Committee on the Conduct of the War, report 'Massacre of Cheyenne Indians' (38th Congress, 2nd session), p. V",
+     "date": "1865",
+     "url": "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+    }
+   ],
+   "today": {
+    "text": "WHEREAS, Governor John Hickenlooper created the Sand Creek Massacre Commemoration Commission in 2014 to increase public awareness and community engagement about this important chapter in Colorado’s history, as well as offering the first public apology on behalf of the State of Colorado to the descendents of the massacre and to the Cheyenne and Arapaho Tribes for the State’s role in the Sand Creek Massacre;",
+    "who": "Governor John W. Hickenlooper, State of Colorado, proclamation on Sand Creek (hosted by the Colorado Commission of Indian Affairs)",
+    "date": "23 November 2017",
+    "url": "https://ccia.colorado.gov/sites/g/files/lrnvjt4281/files/documents/Sand%20Creek%20Proclamation%202017%20%281%29.pdf"
+   },
+   "disputed": [
+    [
+     "How many died? Chivington reported 'about five hundred' killed in his first report and 'between five and six hundred Indians' left dead in his second, and claimed Black Kettle among them, though Black Kettle lived until 1868. The National Park Service gives around 230 killed, mostly women, children and the elderly, and Britannica more than 230, including some 150 women, children and elderly.",
+     [
+      "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt",
+      "https://www.nps.gov/sand/learn/historyculture/index.htm",
+      "https://www.britannica.com/event/Sand-Creek-Massacre",
+      "https://www.nps.gov/sand/learn/historyculture/black-kettle-biography.htm"
+     ]
+    ],
+    [
+     "Battle or massacre? Chivington called it 'one of the most bloody Indian battles ever fought on these plains' and said his men were avenging the 'horrid deeds' of 1864; both his reports say he was shown the scalp of a white man found in a lodge in the camp, and his second report says it could not have been taken more than two or three days before. The National Park Service says the camp's men went for their weapons and fought back, and that at least 16 soldiers were killed or died of their wounds and as many as 78 were wounded. Congress's Joint Committee in 1865 called it a foul and dastardly massacre of people who trusted in the government's protection, the United States repudiated the 'gross and wanton outrages' in the Treaty of the Little Arkansas the same year, and the National Park Service and the State of Colorado today call it a massacre.",
+     [
+      "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt",
+      "https://www.nps.gov/articles/000/sand_historicaloverview.htm",
+      "https://treaties.okstate.edu/treaties/treaty-with-the-cheyenne-and-arapaho-1865.-(0887)",
+      "https://www.nps.gov/sand/learn/historyculture/index.htm",
+      "https://ccia.colorado.gov/sites/ccia/files/documents/Sand%20Creek%20Proclamation%202017%20%281%29.pdf"
+     ]
+    ],
+    [
+     "What flag flew, and did it matter? George Bent, as printed by Grinnell, says Black Kettle raised a large American flag on a lodge-pole; Captain Soule testified in 1865 that Private David Louderback, who had gone into the camp to trade, came toward the troops with a rag on a stick that he thought, but would not swear, was white; Britannica says the camp was under a white flag of truce, and the 1865 treaty says the bands were 'under its flag'. The sources agree that the camp signalled it was at peace and that troops fired anyway.",
+     [
+      "https://archive.org/stream/fightingcheyenne00lcgrin/fightingcheyenne00lcgrin_djvu.txt",
+      "https://archive.org/stream/GR_4292/GR_4292_djvu.txt",
+      "https://www.britannica.com/event/Sand-Creek-Massacre",
+      "https://treaties.okstate.edu/treaties/treaty-with-the-cheyenne-and-arapaho-1865.-(0887)"
+     ]
+    ],
+    [
+     "How far was Governor Evans to blame? A Northwestern University committee (2014) found no evidence that he helped plan the attack or knew of it in advance, but held that his failures as superintendent of Indian affairs, including at Camp Weld, helped make it possible, and called his conduct afterwards reprehensibly obtuse and self-interested. A University of Denver committee (2014) concluded that Evans was culpable for the massacre, a finding its chancellor called quite different from Northwestern's. Evans's own August 1864 proclamation told citizens to kill hostile Indians while sparing those who had come in to the forts, and in his testimony of 15 March 1865 he told Congress's Joint Committee that the first raid of spring 1864 was the theft of 175 cattle and that attacks through the summer were of very frequent occurrence.",
+     [
+      "https://news.northwestern.edu/stories/2014/05/john-evans-study-committee-issues-report.html",
+      "https://www.du.edu/news/john-evans-study-committee-report",
+      "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+     ]
+    ]
+   ],
+   "blind": "The Cheyenne and Arapaho reach us here only through others' pens: Black Kettle's letter was written in English by an unnamed writer and survives in a government printing, and George Bent, of the Bent trading family and the Cheyenne, is heard through an ethnographer half a century on. No account by a Cheyenne or Arapaho woman, by the Arapaho chief Left Hand's people, or by any of the children who survived is quoted on this card, though the dead were mostly women, children and the elderly. The soldiers and officials, by contrast, left reports, sworn testimony and a congressional record; the Colorado volunteers who did the killing are heard only through their commander and through officers who refused or condemned it.",
+   "reading": [
+    [
+     "US Congress, Joint Committee on the Conduct of the War, Massacre of Cheyenne Indians (1865, archive.org)",
+     "https://archive.org/stream/massacreofcheyen00unit/massacreofcheyen00unit_djvu.txt"
+    ],
+    [
+     "George Bird Grinnell, The Fighting Cheyennes (1915, archive.org), ch. XIV",
+     "https://archive.org/stream/fightingcheyenne00lcgrin/fightingcheyenne00lcgrin_djvu.txt"
+    ],
+    [
+     "Sand Creek Massacre National Historic Site: History and culture (National Park Service)",
+     "https://www.nps.gov/sand/learn/historyculture/index.htm"
+    ],
+    [
+     "Annual Report of the Commissioner of Indian Affairs for 1864 (archive.org), Colorado Superintendency",
+     "https://archive.org/stream/usindianaffairs64usdorich/usindianaffairs64usdorich_djvu.txt"
+    ],
+    [
+     "Treaty with the Cheyenne and Arapaho, 1865 (Kappler, Oklahoma State University)",
+     "https://treaties.okstate.edu/treaties/treaty-with-the-cheyenne-and-arapaho-1865.-(0887)"
+    ],
+    [
+     "Sand Creek Massacre (Britannica)",
+     "https://www.britannica.com/event/Sand-Creek-Massacre"
+    ]
+   ],
+   "warn": "This card describes the killing and mutilation of women and children. The congressional texts are read from OCR of an 1865 printing; line-break hyphens are joined and spacing before punctuation is closed up. Chivington's report names chiefs as killed who survived, and his figure of about five hundred dead is far above modern estimates. Wynkoop was not at Sand Creek and reports what others told him. Black Kettle's letter is in English written on his behalf and is cut here before its last lines; the National Park Service says Black Kettle sent a letter by One Eye to Major Wynkoop, while the printed letter is addressed to Major Colley, and it offers seven prisoners where the National Park Service speaks of four captives; George Bent's account was told to Grinnell long after the event, and Grinnell inserted '[he says]'. Soule's sworn testimony is read from OCR of the 1867 Senate printing; it describes the white men's escape, not the whole attack.",
+   "note": "Research in progress: the 1867 Senate printing of the army's military commission testimony has been reached for Soule only; the testimony of Cramer and of Cheyenne-speaking witnesses in it, Chivington's own deposition, and the 1865 Little Arkansas council speeches of Black Kettle have not been used; Cheyenne and Arapaho tribal statements today were not found in a quotable text."
+  },
+  {
+   "id": "nanjing1937",
+   "title": "The Nanjing massacre",
+   "region": "Asia",
+   "where": "Nanjing (Nanking), then the capital of the Republic of China, and its surroundings; pin: the walled city of Nanjing (approximate centre)",
+   "lat": 32.06,
+   "lon": 118.78,
+   "from": 1937,
+   "to": 1938,
+   "themes": [
+    "Massacre",
+    "War"
+   ],
+   "facts": [
+    [
+     "Japanese forces seized Nanjing, the Nationalist Chinese capital since 1928, on 13 December 1937; over the following weeks, into January 1938, soldiers carried out mass executions and tens of thousands of rapes, and troops looted and burned the city and the towns around it, destroying more than a third of its buildings.",
+     "https://www.britannica.com/event/Nanjing-Massacre"
+    ],
+    [
+     "The Tokyo tribunal found that as the Japanese army under Matsui Iwane approached in early December 1937, over half of Nanjing's one million inhabitants fled, and all but a few neutrals, who stayed to organise an International Safety Zone; the Chinese army left about 50,000 troops to defend the city, most of whom escaped through the North and West Gates on the night of 12 December, and by the morning of 13 December nearly all Chinese soldiers had either left or abandoned their arms and uniforms and sought refuge in the Safety Zone.",
+     "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html"
+    ],
+    [
+     "The tribunal found that at least 12,000 non-combatant men, women and children were killed in the first two or three days, that about 20,000 cases of rape occurred in the city in the first month, and that more than 20,000 men of military age were marched out and killed on the pretext that they were soldiers who had shed their uniforms; over 30,000 prisoners of war were killed without any trial.",
+     "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html"
+    ],
+    [
+     "The historian David Askew (2004) writes that a large part of Nanjing was destroyed by fire in the early weeks of the occupation and that much of the arson was the work of Japanese soldiers; pointing to the official Chinese scorched-earth policy and to looting of the city by Chinese as well as Japanese, he argues that the possibility that some of it was Chinese sabotage has been almost completely overlooked.",
+     "https://apjjf.org/?p=13736"
+    ],
+    [
+     "Matsui made a triumphal entry into Nanjing on 17 December 1937 and stayed five to seven days; the Tokyo tribunal held that he knew what was happening, did nothing effective to abate it although he had the power and the duty to control his troops, and found him guilty under Count 55 of the indictment.",
+     "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html"
+    ],
+    [
+     "According to Wikipedia, the Nanjing War Crimes Tribunal, set up in 1946 by the Nationalist government, found Lieutenant General Tani Hisao guilty on 6 February 1947 and had him shot on 26 April 1947; the officers Mukai Toshiaki, Noda Tsuyoshi and Tanaka Gunkichi were also sentenced to death and executed in 1948.",
+     "https://en.wikipedia.org/wiki/Nanjing_War_Crimes_Tribunal"
+    ],
+    [
+     "On 27 February 2014 the Standing Committee of China's National People's Congress made 13 December the national day of remembrance for the victims of the Nanjing massacre, with state commemorations each year.",
+     "https://jp.china-embassy.gov.cn/zrdtx/202405/t20240507_11296414.htm"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "It can be said, however, that such facts as reported in Tokyo’s telegram under reference have been fully authenticated here and that this office has on file written statements from responsible American citizens testifying to the absolutely barbarous action of Japanese troops, whose officers made no apparent effort to control them, after the occupation of Nanking. While conditions have improved, discipline has not yet been completely restored and we continue to receive from American residents a daily average of three or four reports of rape or attempted rape within the refugee zone.",
+     "who": "John M. Allison, Third Secretary of the US Embassy, writing from Nanking, telegram no. 32 to the Secretary of State (Foreign Relations of the United States 1938, vol. III, The Far East, doc. 53, file 793.94/12176, p. 49). He is relaying written statements and reports from American residents of the city; in the same telegram he recalls reporting on 6 January what they had told him. The United States was formally neutral in the war at the time",
+     "date": "22 January 1938",
+     "url": "https://history.state.gov/historicaldocuments/frus1938v03/d53"
+    }
+   ],
+   "official": [
+    {
+     "text": "The General regretted the prominence which had been given abroad to reports of atrocities committed in Nanking by Japanese troops and in extenuation pointed out the long and strenuous fighting and the unexpected strong resistance of the Chinese. The rapid advance had caused the failure of food supplies and the exhaustion of the troops had led to a lack of discipline and hence looting and violence. However, he added that the Japanese troops were the best disciplined in the world and that in the Russo-Japanese War and in the Manchurian incident which had been comparatively mild there had been no atrocities.",
+     "who": "Major General Amaya, the new Japanese garrison commander at Nanking, speaking to the foreign diplomats at a tea at the Japanese Embassy, as summarised in English by the US diplomat John M. Allison, who checked his summary with his British and German colleagues (telegram no. 49, Foreign Relations of the United States 1938, vol. III, doc. 86, file 793.94/12336, p. 73). These are Allison's words reporting Amaya, not Amaya's own; the general went on to say the troops were angry at 'snipers and spies' among the Chinese, and he criticised the foreigners who had been sending reports of atrocities abroad, warning that their criticism and interference could lead to 'some unpleasant incident'",
+     "date": "5 February 1938 (telegram sent 6 February)",
+     "url": "https://history.state.gov/historicaldocuments/frus1938v03/d86"
+    },
+    {
+     "text": "Estimates made at a later date indicate that the total number of civilians and prisoners of war murdered in Nanking and its vicinity during the first six weeks of the Japanese occupation was over 200,000. That these estimates are not exaggerated is borne out by the fact that burial societies and other organizations counted more than 155,000 bodies which they buried. They also reported that most of those were bound with their hands tied behind their backs. These figures do not take into account those persons whose bodies were destroyed by burning, or by throwing them into the Yangtze River, or otherwise disposed of by Japanese.",
+     "who": "International Military Tribunal for the Far East (the Tokyo tribunal), judgment, Part B, Chapter VIII 'Conventional War Crimes (Atrocities)', section 'The Rape of Nanking' (text as transcribed on the HyperWar site)",
+     "date": "judgment delivered 4–12 November 1948",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html"
+    },
+    {
+     "text": "The Government of Japan believes that it cannot be denied that following the entrance of the Japanese Army into Nanjing in 1937, the killing of noncombatants, looting and other acts occurred. However, there are numerous theories as to the actual number of victims, and the Government of Japan believes it is difficult to determine which the correct number is. The feelings of deep remorse and heartfelt apology for the actions during the war have been upheld consistently by the post-war Cabinets.",
+     "who": "Ministry of Foreign Affairs of Japan, 'History Issues Q&A', answer to Q6, 'What is the view of the Government of Japan on the incident known as the \"Nanjing Incident\"?', item 1 and the first sentence of item 2. The rest of item 2 traces these feelings to the Murayama and Koizumi statements for the 50th and 60th anniversaries of the end of the war; item 3 says they will be upheld as unshakable, as the Prime Minister's statement of 14 August 2015 made clear",
+     "date": "page dated 1 February 2021, read 29 November 2026",
+     "url": "https://www.mofa.go.jp/policy/q_a/faq16.html"
+    }
+   ],
+   "today": {
+    "text": "１９３７年１２月１３日，侵华日军在中国南京开始对我同胞实施长达四十多天惨绝人寰的大屠杀，制造了震惊中外的南京大屠杀惨案，三十多万人惨遭杀戮。这是人类文明史上灭绝人性的法西斯暴行。这一公然违反国际法的残暴行径，铁证如山，早有历史结论和法律定论。",
+    "who": "Standing Committee of the National People's Congress of the People's Republic of China, decision establishing the National Memorial Day for the victims of the Nanjing massacre, as quoted ('the decision states') in the Xinhua report reproduced on the website of the Chinese Embassy in Japan. Plain gloss: on 13 December 1937 the Japanese army invading China began an appallingly inhuman massacre of our compatriots in Nanjing lasting more than forty days, the Nanjing massacre that shocked China and the world, in which more than 300,000 people were slaughtered. This was an inhuman fascist atrocity in the history of human civilisation. This brutal act in open breach of international law is proved by ironclad evidence and was long ago settled by historical and legal judgment",
+    "date": "27 February 2014",
+    "url": "https://jp.china-embassy.gov.cn/zrdtx/202405/t20240507_11296414.htm"
+   },
+   "disputed": [
+    [
+     "How many were killed? The Tokyo tribunal's chapter on Nanjing put civilians and prisoners murdered in the first six weeks at over 200,000, while its own verdict on Matsui said upwards of 100,000 were killed; the Nanjing War Crimes Tribunal's 1947 verdict, as quoted on Wikipedia, counted 'more than 300,000 victims', the figure China's government uses today. Britannica says most estimates range from 100,000 to more than 300,000. The historian David Askew (2004) sorts Japanese research into a 'middle-of-the-road' school of professional historians (about 13,000 to 42,000; Hata Ikuhiko 38,000 to 42,000) and a 'great massacre' school (100,000 to 200,000 or more, e.g. Kasahara Tokushi), and notes that by then no one in Japan accepted 300,000 as plausible. The Japan–China joint history study published in 2010 did not settle it: according to AFP, the Chinese side cited the 1947 tribunal's ruling of more than 300,000, the Japanese side various estimates from 20,000 up to 200,000. Japan's government says the number is difficult to determine.",
+     [
+      "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+      "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+      "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+      "https://jp.china-embassy.gov.cn/zrdtx/202405/t20240507_11296414.htm",
+      "https://www.britannica.com/event/Nanjing-Massacre",
+      "https://apjjf.org/?p=13736",
+      "https://www.historynewsnetwork.org/article/122811",
+      "https://www.mofa.go.jp/policy/q_a/faq16.html"
+     ]
+    ],
+    [
+     "Did a massacre happen at all? Askew describes a Japanese 'illusion' school (maboroshi-ha), mostly non-professional, which counts from zero to about 10,000 'massacred' and has no academic supporters in English- or Chinese-language scholarship. A cabinet minister has voiced it: in May 1994 Japan's justice minister, Nagano Shigeto, resigned ten days after taking office, having called the 'Rape of Nanjing' a 'fabrication' in an interview, as the Christian Science Monitor reported. The Tokyo tribunal found the neutral evidence overwhelming although Japanese witnesses denied the extent of the atrocities, and Japan's Foreign Ministry today says it cannot be denied that the killing of noncombatants, looting and other acts occurred. The dispute among historians is over scale and definitions, not over whether mass killing took place.",
+     [
+      "https://apjjf.org/?p=13736",
+      "https://csmonitor.com/1994/0509/09021.html",
+      "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+      "https://www.mofa.go.jp/policy/q_a/faq16.html"
+     ]
+    ],
+    [
+     "Soldiers or civilians? The Japanese garrison commander at Nanjing, General Amaya, spoke in February 1938 of exhausted troops and of anger at 'snipers and spies' among the population, and men were seized as soldiers who had shed their uniforms. The Tokyo tribunal found that more than 20,000 men of military age were killed on that pretext and over 30,000 prisoners of war were killed with not even a pretence of trial, besides at least 12,000 non-combatants in the first days; how to count disarmed soldiers executed without trial is one of the definitional questions in the numbers debate.",
+     [
+      "https://history.state.gov/historicaldocuments/frus1938v03/d86",
+      "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+      "https://apjjf.org/?p=13736"
+     ]
+    ],
+    [
+     "Genocide? Some scholars use the word: Wikipedia cites the sociologist Bradley Campbell, who calls the massacre a genocide, and the historian Yuki Tanaka, who calls the campaign in China 'genocidal'; the historian Jean-Louis Margolin considered the killing of prisoners of war systematic and tolerated by senior officers, but the killing of civilians individual acts not ordered by command, and so argues it did not reflect a centrally directed genocidal policy. The term is not settled for Nanjing, so this site does not list 'Genocide' as a theme.",
+     [
+      "https://en.wikipedia.org/wiki/Nanjing_Massacre"
+     ]
+    ]
+   ],
+   "blind": "The quotations here come from a US diplomat, a Japanese general as summarised by that diplomat, the Tokyo tribunal and two governments. The people of Nanjing who were killed, raped, robbed or burned out do not speak here. Their words do survive: survivors such as Hsu Chuan-ying, Shang Teh-yi and Wu Chang-teh gave statements to the prosecution at the Tokyo tribunal in 1946, and the Safety Zone's Western volunteers recorded residents' complaints. Those 1946 statements are tribunal documents in English that this site could quote, but online they survive only as page scans that could not be read for this card; other records are in modern editions or translations that this site may not quote. So their voices appear here only as the tribunal's counts. The Chinese soldiers who were executed, and the women and girls who were raped, are almost entirely unnamed. Japanese soldiers' own diaries are also largely in modern, copyrighted editions.",
+   "reading": [
+    [
+     "International Military Tribunal for the Far East, Judgment (1948), Chapter VIII, 'The Rape of Nanking' (HyperWar transcription)",
+     "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html"
+    ],
+    [
+     "Foreign Relations of the United States, 1938, vol. III, The Far East: John M. Allison's telegrams from Nanking (Office of the Historian, US Department of State)",
+     "https://history.state.gov/historicaldocuments/frus1938v03/d53"
+    ],
+    [
+     "David Askew, 'New Research on the Nanjing Incident' (The Asia-Pacific Journal: Japan Focus, 2004)",
+     "https://apjjf.org/?p=13736"
+    ],
+    [
+     "Nanjing Massacre (Encyclopaedia Britannica)",
+     "https://www.britannica.com/event/Nanjing-Massacre"
+    ],
+    [
+     "Statement of Shang Teh Yi, IPS Document No. 1735, 7 April 1946 (catalogue record, University of Virginia Law Library, Tokyo War Crimes Trial digital collection)",
+     "https://imtfe.law.virginia.edu/collections/sutton/7/27/statement-shang-teh-yi"
+    ],
+    [
+     "History Issues Q&A (Ministry of Foreign Affairs of Japan)",
+     "https://www.mofa.go.jp/policy/q_a/faq16.html"
+    ]
+   ],
+   "warn": "The Tokyo judgment is quoted from the HyperWar transcription, which keeps its own typing slips elsewhere in the chapter ('tow or three days', 'Solders'); the passage quoted has none. Its two death figures (over 200,000 in the chapter on Nanjing, upwards of 100,000 in the verdict on Matsui) are both the tribunal's. General Amaya's words reach us only in the summary of a US diplomat. The Chinese decision is quoted in the original, with full-width digits as printed; the gloss in 'who' is the site's plain summary, not a translation. Spellings vary: Nanking and Nanjing are the same city, and Chinese names are given in the older Wade–Giles spelling where the record uses it.",
+   "note": "Research in progress: no words of Nanjing's people were found in a source this site may quote and could read, so the card has no 'In their own words' section; the card will be completed when one is found. What is missing is the survivors' own evidence to the Tokyo tribunal: the transcripts of the Nanking phase (late July 1946) holding Shang Teh-yi's and Hsu Chuan-ying's testimony are not online as text, and their 1946 statements to the prosecution (and Wu Chang-teh's affidavit, Exhibit 207) are listed by the University of Virginia and the National Diet Library only as catalogue records or page scans that could not be read; the ICC Legal Tools Database scan that appears to hold the relevant day (https://www.legal-tools.org/doc/a4c38a/pdf/) could not be fetched. The 'Documents of the Nanking Safety Zone' (Shanghai, 1939) were not found online and their copyright status is unclear, and the Nanjing Memorial Hall's survivor testimony (e.g. Wu Changde) is in modern English renderings with no stated source, so neither is quoted."
+  },
+  {
+   "id": "sefarad1492",
+   "title": "The expulsion of the Jews from Spain, 1492",
+   "region": "Europe",
+   "where": "Granada, Spain: the pin marks the Alhambra, in the city where the edict of expulsion was dated on 31 March 1492 (the exiles left through ports and land borders across Castile and Aragon)",
+   "lat": 37.176,
+   "lon": -3.588,
+   "from": 1492,
+   "to": 1492,
+   "themes": [
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "On 31 March 1492, in the city of Granada, Ferdinand and Isabella signed an edict ordering every Jew in their kingdoms, of any age, to leave by the end of July and never return, on pain of death and confiscation of all their property; after that date no one was to receive, shelter or defend a Jew.",
+     "https://archive.org/stream/boletndelarealac11madr/boletndelarealac11madr_djvu.txt"
+    ],
+    [
+     "The edict allowed the Jews to sell their property and take their goods out by sea or land, but not gold, silver, minted coin or other goods whose export the laws of the kingdoms forbade. Its stated reason was that contact with Jews led converts to Christianity to return to Judaism.",
+     "https://archive.org/stream/boletndelarealac11madr/boletndelarealac11madr_djvu.txt"
+    ],
+    [
+     "The Spanish Inquisition had been set up in Castile in 1478; Britannica writes that the grand inquisitor Tomás de Torquemada's hostility to the Jews probably influenced the monarchs' decision, and estimates about 2,000 burnings at the stake during his tenure.",
+     "https://www.britannica.com/biography/Tomas-de-Torquemada"
+    ],
+    [
+     "The Jewish Encyclopedia (1906) dates the great massacre at Seville to 6 June 1391, when it says several thousand Jews were killed and many forced to accept baptism, and the attacks spread throughout Castile, Aragon and Majorca. Many Spanish Jews had thus become Christians (conversos) long before 1492.",
+     "https://www.jewishencyclopedia.com/articles/10442"
+    ],
+    [
+     "Isaac Abravanel, who had served Ferdinand and Isabella as treasurer for eight years, tried to prevent the expulsion, including by offering large sums to the crown; he went into exile in Naples and died in Venice in 1508.",
+     "https://www.nli.org.il/en/discover/judaism/figures/isaac-abarbanel"
+    ],
+    [
+     "Exiles went west to Portugal, north to Navarre, south to Africa and east to Italy and later Ottoman lands; in Portugal, King Manuel ordered the Jews out on 5 December 1496, and in October 1497 those gathered in Lisbon to leave were forcibly converted.",
+     "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal"
+    ],
+    [
+     "The Sephardim (from Sefarad, the Hebrew name for Spain) settled first in North Africa and the Ottoman Empire and later in places such as Amsterdam, and largely kept their Judeo-Spanish language (Ladino).",
+     "https://www.britannica.com/topic/Sephardi"
+    ],
+    [
+     "In 2015 Spain passed a law offering nationality to descendants of Sephardic Jews, without requiring them to give up their other nationality; applicants had to prove Sephardic origin and a special link with Spain, pass tests of Spanish and of the Constitution, and apply within three years of 1 October 2015 (extendable by one year).",
+     "https://www.boe.es/buscar/pdf/2015/BOE-A-2015-7045-consolidado.pdf"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "I was at court when the royal decree was announced. I wearied myself to distraction in imploring compassion. Thrice on my knees I besought the king. “Regard us, O king, use not thy subjects so cruelly. Why do thus to thy servants? Rather exact from us our gold and silver, even all the house of Israel possesses, if he may remain in his country.”",
+     "who": "Isaac Abravanel, Jewish courtier and former royal treasurer, who went into exile himself, in the preface to his commentary on the Book of Kings (Hebrew), as condensed into English by E. H. Lindo, a Sephardic Jewish historian in London (a summary rendering, not a full translation)",
+     "date": "written in exile in Italy in the 1490s (Lindo's English 1848)",
+     "doc": "E. H. Lindo, The History of the Jews of Spain and Portugal (London, 1848), ch. XXV, p. 284 (Lindo's footnote: 'pref. to Abar. Com. on Kings')",
+     "url": "https://archive.org/stream/historyofjewsins00lind/historyofjewsins00lind_djvu.txt",
+     "lic": "Public domain (published 1848). Lindo's own English rendering of the Hebrew, condensed; the scan's OCR prints 'O king' as '0 king'"
+    },
+    {
+     "text": "If his heart turn not, let us go, in the name of “the Lord our portion.” Let us abandon our settlements, and seek for homes elsewhere. In one day, on foot and unarmed, 300,000 collected from every province, young and old, aged and infirm, women and children, all ready to go anywhere. Among the number was I, and, with God for our leader, we set out.",
+     "who": "Isaac Abravanel, describing how the Jews encouraged each other to leave rather than convert, in the preface to his commentary on Kings, as condensed into English by E. H. Lindo (a summary rendering, not a full translation) (his figure of 300,000 is disputed; see below)",
+     "date": "written in exile in Italy in the 1490s (Lindo's English 1848)",
+     "doc": "E. H. Lindo, The History of the Jews of Spain and Portugal (London, 1848), ch. XXV, p. 284 (Lindo's footnote mark after 'set out' omitted)",
+     "url": "https://archive.org/stream/historyofjewsins00lind/historyofjewsins00lind_djvu.txt",
+     "lic": "Public domain (published 1848). Lindo's own English rendering of the Hebrew, condensed"
+    },
+    {
+     "text": "And there came upon them many sorrows and afflictions, and the souls of the people became weary on the way. For some of them the Turks killed, to take out the gold which they had swallowed to hide it ; and some of them hunger and the plague consumed ; and some of them were cast naked by the captain upon the isles of the sea ; and some of them were sold for men-servants and maid-servants in Genoa and its villages",
+     "who": "Joseph ha-Kohen, Jewish chronicler born at Avignon in 1496 to a family that had lived at Cuenca and left Spain at the expulsion, in his Hebrew chronicle of the kings of France and the Ottomans (Dibre ha-Yamim), translated by C. H. F. Bialloblotzky; not himself a witness: he was born four years after the expulsion and wrote decades later from what others reported",
+     "date": "mid-16th century (English 1835)",
+     "doc": "The Chronicles of Rabbi Joseph ben Joshua ben Meir, the Sphardi, translated by C. H. F. Bialloblotzky, vol. 1 (London, 1835), section 433, pp. 322–324 (running heads garbled in the scan; page not certain)",
+     "url": "https://archive.org/stream/in.ernet.dli.2015.49378/2015.49378.Chronicles-Of-Joshua-Ben-Meir--Vol-1_djvu.txt",
+     "lic": "Public domain (published 1835); translation by C. H. F. Bialloblotzky. The spaces before semicolons are the 1835 typesetting as the scan reads; OCR line-break hyphens (hun- ger, men- servants, vil- lages) joined"
+    }
+   ],
+   "witness": [
+    {
+     "text": "pospuesta la gloria de todo esto, y confiando en las vanas esperanzas de su ceguedad, se metieron al trabajo del camino, y salieron de las tierras de sus nacimientos, chicos é grandes, viejos é niños, á pié y caballeros en asnos y otras bestias, y en carretas, y continuaron sus viajes cada uno á los puertos que habían de ir; é iban por los caminos y campos por donde iban con muchos trabajos y fortunas",
+     "who": "Andrés Bernáldez, priest of Los Palacios near Seville, a supporter of the expulsion and hostile to the Jews, in his Historia de los Reyes Católicos, ch. CXII (Seville, 1870 printing, vol. 1, p. 341). Plain gloss: setting aside the glory of all this [their wealth], and trusting in the vain hopes of their blindness, they took to the hardship of the road and left the lands of their birth, small and great, old and young, on foot, on donkeys and other beasts and in carts, each making for the port he was to sail from; and they went along the roads and through the fields with many hardships and misfortunes",
+     "date": "written in the decades after 1492 (printed 1870)",
+     "url": "https://archive.org/stream/historiadelosrey00bern/historiadelosrey00bern_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "Sabedes ó devedes saber que, porque nos fuemmos ynformados que en estos nuestros Reynos avía algunos malos christianos, que judaysavan é apostatavan de nuestra Santa fe católica, de lo cual era mucha cabsa la comunicación de los Judíos con christianos",
+     "who": "Ferdinand and Isabella, the Castilian edict of expulsion, as printed by Fidel Fita, Boletín de la Real Academia de la Historia, vol. 11 (Madrid, 1887), p. 513 (Fita's variant-note numbers omitted). Plain gloss: you know, or ought to know, that we were informed that in our kingdoms there were some bad Christians who judaized and fell away from our holy Catholic faith, of which a great cause was the contact between Jews and Christians",
+     "date": "31 March 1492",
+     "url": "https://archive.org/stream/boletndelarealac11madr/boletndelarealac11madr_djvu.txt"
+    },
+    {
+     "text": "Por ende, nos con consejo y parescer de algunos perlados é grandes é cavalleros de nuestros Reynos, é de otras personas de ciencia é conciencia de nuestro consejo, aviendo ávido sobre ello mucha deliberación, acordamos de mandar salir todos los dichos judíos é judías de nuestros Reynos, é que jamás tornen nin buelvan á ellos, ni á algunos dellos",
+     "who": "Ferdinand and Isabella, the Castilian edict of expulsion, as printed by Fidel Fita, Boletín de la Real Academia de la Historia, vol. 11 (Madrid, 1887), p. 517 (Fita's variant-note numbers omitted). Plain gloss: therefore, with the counsel and opinion of some prelates, grandees and knights of our kingdoms and other learned and conscientious persons of our council, after much deliberation, we have resolved to order all the said Jews, men and women, out of our kingdoms, and that they never return to them or to any of them",
+     "date": "31 March 1492",
+     "url": "https://archive.org/stream/boletndelarealac11madr/boletndelarealac11madr_djvu.txt"
+    }
+   ],
+   "today": {
+    "text": "Se denomina sefardíes a los judíos que vivieron en la Península Ibérica y, en particular, a sus descendientes, aquéllos que tras los Edictos de 1492 que compelían a la conversión forzosa o a la expulsión tomaron esta drástica vía. Tal denominación procede de la voz «Sefarad», palabra con la que se conoce a España en lengua hebrea, tanto clásica como contemporánea.",
+    "who": "Kingdom of Spain, Ley 12/2015, de 24 de junio, en materia de concesión de la nacionalidad española a los sefardíes originarios de España, preamble, section I (BOE, consolidated text). Plain gloss: Sephardim is the name for the Jews who lived in the Iberian Peninsula and, in particular, their descendants, those who after the edicts of 1492, which forced them to convert or leave, took this drastic path; the name comes from 'Sefarad', the Hebrew word for Spain, classical and modern",
+    "date": "24 June 2015",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-7045"
+   },
+   "disputed": [
+    [
+     "How many left? Abravanel, who went into exile himself, wrote that 300,000 set out, and, according to Wikipedia's summary, the Spanish historian Juan de Mariana spoke of 800,000; modern historians treat such figures as exaggerated. Britannica says more than 40,000 Jews left Spain; Henry Kamen estimates no more than 70,000 Jews in Castile and 10,000 in Aragon, and Gretchen Starr-LeBeau writes that perhaps 40,000 to 50,000 left overall, a figure that may itself be high; Wikipedia's summary gives a range of 40,000 to 200,000. There is agreement that the old figures are too high, but no agreed number.",
+     [
+      "https://archive.org/stream/historyofjewsins00lind/historyofjewsins00lind_djvu.txt",
+      "https://en.wikipedia.org/wiki/Expulsion_of_Jews_from_Spain",
+      "https://www.britannica.com/biography/Tomas-de-Torquemada",
+      "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal"
+     ]
+    ],
+    [
+     "Did most leave or convert? Abravanel and Bernáldez describe a mass departure. Starr-LeBeau writes that the best evidence suggests most Jews converted rather than emigrated; Wikipedia's summary reports Henry Kamen's estimate that about 50,000 accepted baptism to stay, and Joseph Pérez's count of fewer than 150,000 Jews in Spain at the expulsion. Some who left for Portugal were forcibly converted there in 1497.",
+     [
+      "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal",
+      "https://en.wikipedia.org/wiki/Expulsion_of_Jews_from_Spain"
+     ]
+    ],
+    [
+     "Why was it done? The Castilian edict gives a religious reason: to stop Jews drawing converts back to Judaism. According to Wikipedia's summary, a separate edict for the Crown of Aragon, signed by Ferdinand alone, also accused the Jews of usury. Starr-LeBeau writes that most scholars connect the expulsion to that anxiety about Jews and conversos, while many also argue its real aim was to push the remaining Jews into conversion. Britannica says Torquemada's hostility probably influenced the monarchs; the National Library of Israel writes that his influence prevailed over Abravanel's efforts.",
+     [
+      "https://archive.org/stream/boletndelarealac11madr/boletndelarealac11madr_djvu.txt",
+      "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal",
+      "https://www.britannica.com/biography/Tomas-de-Torquemada",
+      "https://www.nli.org.il/en/discover/judaism/figures/isaac-abarbanel",
+      "https://en.wikipedia.org/wiki/Expulsion_of_Jews_from_Spain"
+     ]
+    ]
+   ],
+   "blind": "The voices here are of men: a royal treasurer (Abravanel), a chronicler born in exile four years later (Joseph ha-Kohen), the monarchs who signed the edict, and a Castilian priest who approved of it. The Jewish women, children and poor who walked to the ports, and those who died on the road or at sea, appear only as numbers or in other people's descriptions. The tens of thousands who chose baptism and stayed speak mostly through Inquisition trial records, which survive in Spanish archives but are largely unpublished or in modern copyrighted editions; Judeo-Spanish (Ladino) songs and family traditions carry memory of the expulsion but were written down much later.",
+   "reading": [
+    [
+     "Fidel Fita, 'Edicto de los Reyes Católicos (31 marzo 1492) desterrando de sus estados á todos los judíos', Boletín de la Real Academia de la Historia, vol. 11 (1887), pp. 512–528 (archive.org)",
+     "https://archive.org/stream/boletndelarealac11madr/boletndelarealac11madr_djvu.txt"
+    ],
+    [
+     "E. H. Lindo, The History of the Jews of Spain and Portugal (1848, archive.org)",
+     "https://archive.org/stream/historyofjewsins00lind/historyofjewsins00lind_djvu.txt"
+    ],
+    [
+     "The Chronicles of Rabbi Joseph ben Joshua ben Meir, the Sphardi, tr. C. H. F. Bialloblotzky, vol. 1 (1835, archive.org)",
+     "https://archive.org/stream/in.ernet.dli.2015.49378/2015.49378.Chronicles-Of-Joshua-Ben-Meir--Vol-1_djvu.txt"
+    ],
+    [
+     "Andrés Bernáldez, Historia de los Reyes Católicos D. Fernando y Doña Isabel, vol. 1 (Seville, 1870, archive.org)",
+     "https://archive.org/stream/historiadelosrey00bern/historiadelosrey00bern_djvu.txt"
+    ],
+    [
+     "Gretchen D. Starr-LeBeau, 'Jews, Expulsion of (Spain; Portugal)', Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Encyclopedia.com)",
+     "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal"
+    ],
+    [
+     "Ley 12/2015 on nationality for Sephardim of Spanish origin (Boletín Oficial del Estado, consolidated text)",
+     "https://www.boe.es/buscar/pdf/2015/BOE-A-2015-7045-consolidado.pdf"
+    ]
+   ],
+   "warn": "The Spanish quotations keep the spelling of their printings (é = and, nin = nor, cabsa = causa); the glosses in 'who' are the site's plain summaries, not translations. Fita printed the edict from a copy, with numbered notes of variant readings; those note numbers are left out of the quotations. Abravanel wrote in Hebrew; Lindo's 1848 English is his own condensed rendering, not a full translation, and its 'if he may remain' (for Israel) is as printed. The Jewish Encyclopedia calls Bialloblotzky's 1835 English of Joseph ha-Kohen a bad translation; the 'Turks' and the 'captain' are his words. Bernáldez wrote as a supporter of the expulsion: the 'vain hopes of their blindness' are his judgement of the Jews' refusal to convert.",
+   "note": "Research in progress: Abravanel's and Joseph ha-Kohen's Hebrew originals were not checked against their English renderings. Bernáldez's next words, the often-quoted 'unos cayendo, otros levantando, otros moriendo, otros naciendo' (some falling, others rising, others dying, others being born), could not be read cleanly in the 1870 scan, so they are not quoted. The Genoese chronicler Bartolomeo Senarega (Latin) and the Hebrew accounts printed by Alexander Marx (Jewish Quarterly Review, 1908) were not consulted. Ferdinand's separate Aragonese edict was not found in a public-domain printing and is not quoted. No woman's voice was found."
+  },
+  {
+   "id": "chimu1470",
+   "title": "The Inca conquest of the Chimú",
+   "region": "Americas",
+   "where": "Chan Chan, the Chimú capital, in the Moche valley near Trujillo, Peru (the pin marks the ruins)",
+   "lat": -8.106,
+   "lon": -79.074,
+   "from": 1465,
+   "to": 1470,
+   "themes": [
+    "War",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "The Chimú kept the largest and most important political system in Peru before the Inca. Their state seems to have taken shape in the first half of the 14th century, and it expanded by conquest along the coast from Piura in the north to Casma and Paramonga in the south.",
+     "https://www.britannica.com/topic/Chimu"
+    ],
+    [
+     "Their capital, Chan Chan, lies in the Moche valley between the Pacific and Trujillo and covers nearly 36 square km. Most of the city's people, artisans and farmers, lived outside the walled citadels (quadrangles) in modest quarters.",
+     "https://www.britannica.com/place/Chan-Chan"
+    ],
+    [
+     "The Chimú state carried out killings of its own: about AD 1450, at Huanchaquito-Las Llamas in the Moche valley, more than 140 children and over 200 camelids were killed in a single sacrifice that the excavators say was directed by the Chimú state; the children came from several regions and ethnic groups within it.",
+     "https://doaj.org/article/1c4ef82b5fcb4e6a99b6b02cf0f39ac2"
+    ],
+    [
+     "Between 1465 and 1470 the Chimú came under Inca rule. Britannica names Pachacuti Inca Yupanqui and his son Topa Inca Yupanqui as the conquerors and says the Inca took over much of the Chimú political organisation, irrigation and road engineering.",
+     "https://www.britannica.com/topic/Chimu"
+    ],
+    [
+     "According to the Australian Museum, Chimú people in the core area of the north rebelled against the Inca; the rebellion was defeated, and afterwards the coastal people were not allowed to bear weapons. Many Chimú artisans were taken to the Inca capital, Cuzco, where they went on working at their crafts.",
+     "https://australian.museum/learn/cultures/international-collection/chimu-state/"
+    ],
+    [
+     "Garcilaso de la Vega, telling the Inca royal tradition in 1609, heads the chapter on this campaign as a cruel war (book VI, ch. XXXII). He says many were killed and wounded on both sides, that the war was more desperate than any the Incas had fought before, and that the Chimú saw their wives and children taken away as slaves (ch. XXXIII).",
+     "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt"
+    ],
+    [
+     "Pedro Sarmiento de Gamboa's history of 1572 says Topa Inca took the valleys of Pacasmayu and Chimu and destroyed it (ch. XLIV), and that troops he sent along the coast took from Chimu gold and silver worked into wands and into beams of the house of the Chimú ruler, Chimu Ccapac, and carried it to the Inca army at Cajamarca (ch. XLVI).",
+     "https://archive.org/stream/historyofincas00sarm/historyofincas00sarm_djvu.txt"
+    ],
+    [
+     "UNESCO describes Chan Chan as the largest earthen-architecture city in pre-Columbian America. The site was placed on the List of World Heritage in Danger in 1986, and UNESCO lists endemic plundering of archaeological remains among the threats it has faced.",
+     "https://whc.unesco.org/en/list/366/"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "They say that in the valley of Chimu there was a fierce war with the lord, and that, in one battle, the Incas were very nearly being defeated at all points. But his soldiers were at last able to prevail and to conquer their enemies. Tupac Inca, by his clemency, pardoned them, ordering that those who remained alive should continue the sowing of their lands, and should not again take up arms. The Inca's delegate remained in Chimu, and the rest of the valley sent their tribute to Caxamalca. As the natives were expert in the working of metals, many were sent to Cuzco, and to the capitals of provinces, where they worked gold and silver ornaments and vases, and any other things that were ordered.",
+     "who": "Pedro de Cieza de León, a Spanish soldier and chronicler in Peru, retelling what he was told ('They say'); Second Part of the Chronicle of Peru, chapter LVIII, pp. 185–186, in Clements R. Markham's English translation (Hakluyt Society, 1883). Cieza was on the Spanish side. Markham's introduction (p. xxv) says that in Cuzco in 1550 he studied Inca history with Cayu Tupac, a descendant of the Inca Huayna Ccapac",
+     "date": "written about 1550 (English 1883)",
+     "url": "https://archive.org/stream/partofchronicleperu00ciez/partofchronicleperu00ciez_djvu.txt"
+    },
+    {
+     "text": "He was treated as a king, and was feared by all the tribes who dwelt on the confines of his dominions, that is to say on the east, north and south, for to the westward the ocean was his boundary. The great and powerful Chimu having heard the demands of the Ynca, replied that he was prepared to die, with his weapons in his hands, for the defence of his home, his laws and customs; that he wanted no new gods, and that the Ynca must be satisfied with that answer, for that he would receive no other.",
+     "who": "The reply of the Chimú ruler to the Inca demand to submit, as told by Garcilaso de la Vega, 'El Inca' (son of an Inca princess and a Spanish captain), who wrote down the Inca royal tradition in Spain more than a century after the event; Royal Commentaries of the Yncas, book VI, chapter XXXII, vol. 2, p. 195, in Clements R. Markham's translation (Hakluyt Society, 1871). The words are Garcilaso's report of an answer, not a record made by the Chimú",
+     "date": "published 1609 (English 1871)",
+     "url": "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt"
+    },
+    {
+     "text": "Chimu was rejoiced at the kindness and urbanity shown by the Prince, and at the merciful words he spoke. He replied that the only sorrow he now felt was at not having obeyed the word of such a Lord as soon as he heard it, and that although the Prince had pardoned this evil deed, he should mourn it in his heart for the rest of his life. For the rest he promised to obey all the Ynca’s commands respecting his religion and customs with good will.",
+     "who": "The Chimú ruler's submission as Garcilaso de la Vega, 'El Inca', tells it from the Inca side; Royal Commentaries of the Yncas, book VI, chapter XXXIII, vol. 2, p. 200, Markham's translation (Hakluyt Society, 1871). It is the victor's tradition of how the defeated lord spoke",
+     "date": "published 1609 (English 1871)",
+     "url": "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "Having heard his prayer, the Ynca replied that all the past was forgiven; that he had not come to that land to deprive its chief of estate and lordship, but to improve his condition by introducing better laws and customs. In proof of what he said, and lest the Chimu should fear that he had lost his estate, the Ynca freely granted it to him, to hold in perfect security, on condition that he would throw his idols to the ground, being the figures of beasts and fish, adoring the Sun, and acknowledging the Ynca as his sovereign.",
+     "who": "The Inca prince's terms to the defeated Chimú ruler, as the Inca royal tradition is told by Garcilaso de la Vega, 'El Inca'; Royal Commentaries of the Yncas, book VI, chapter XXXIII, vol. 2, p. 200, Markham's translation (Hakluyt Society, 1871). Garcilaso wrote to show Inca rule as civilising; this is the conquerors' own stated justification",
+     "date": "published 1609 (English 1871)",
+     "url": "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt"
+    },
+    {
+     "text": "That chief summoned his people, and called upon another Sinchi, his tributary, named Chimu Ccapac, chief of the territory where now stands the city of Truxillo on the coast of Peru. Their combined forces marched against Ccapac Yupanqui, who by a certain ambush, and other stratagems, defeated, routed and captured the two Sinchis Gusmanco Ccapac and Chimu Ccapac, taking vast treasure of gold, silver and other precious things, such as gems, and coloured shells, which these natives value more than silver or gold.",
+     "who": "Pedro Sarmiento de Gamboa, cosmographer to the Spanish viceroy Francisco de Toledo, History of the Incas, chapter XXXVIII, p. 118, in Clements R. Markham's translation (Hakluyt Society, 1907). Here the campaign is led by Pachacuti's brother, the captain Ccapac Yupanqui; 'Sinchi' is a war chief. In his dedication to King Philip II (p. 9) Sarmiento calls the Incas 'the tyrants who ruled in these kingdoms of Peru'; Markham's introduction says the book was read chapter by chapter to Inca witnesses in Cuzco, who suggested corrections",
+     "date": "1572 (English 1907)",
+     "url": "https://archive.org/stream/historyofincas00sarm/historyofincas00sarm_djvu.txt"
+    }
+   ],
+   "disputed": [
+    [
+     "When, and under whom? Britannica gives 1465–70, under Pachacuti Inca Yupanqui and his son Topa Inca Yupanqui. The chroniclers disagree: Cieza credits Tupac Inca; Sarmiento has Pachacuti's brother, the captain Ccapac Yupanqui, defeat and capture Chimu Ccapac in the Cajamarca campaign, and later has Topa Inca take the valleys of Pacasmayu and Chimu and, in Sarmiento's words, destroy it (ch. XLIV); Garcilaso has the prince Ynca Yupanqui lead the war. The year about 1470 rests on these chroniclers' reign lists. Radiocarbon studies have questioned that chronology: Marsh, Kidd, Ogburn and Durán (2017), dating Inca sites in Ecuador and Argentina (not Chimú sites), concluded that the ethnohistoric dates are incorrect and that it is time to abandon the traditional chronology. No study redating the Chimú conquest itself was found.",
+     [
+      "https://www.britannica.com/topic/Chimu",
+      "https://archive.org/stream/partofchronicleperu00ciez/partofchronicleperu00ciez_djvu.txt",
+      "https://archive.org/stream/historyofincas00sarm/historyofincas00sarm_djvu.txt",
+      "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt",
+      "https://www.cambridge.org/core/journals/radiocarbon/article/abs/dating-the-expansion-of-the-inca-empire-bayesian-models-from-ecuador-and-argentina/0BBB00F5551A6C9506DC30D5204BD656"
+     ]
+    ],
+    [
+     "Was Chan Chan taken by cutting off its water? Wikipedia's Chan Chan article says the Incas cut off the Chimú irrigation system, leaving their crops to die, but gives no source for the sentence. The early accounts read for this card do not tell it: Cieza describes a hard-fought battle the Incas nearly lost; Garcilaso a field war ending in the ruler's submission, with irrigation channels mentioned only as built afterwards; Sarmiento an ambush and stratagems. Britannica says the Chimú came under Inca rule apparently persuaded that Inca arms were invincible. The origin of the water story was not traced.",
+     [
+      "https://en.wikipedia.org/wiki/Chan_Chan",
+      "https://archive.org/stream/partofchronicleperu00ciez/partofchronicleperu00ciez_djvu.txt",
+      "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt",
+      "https://archive.org/stream/historyofincas00sarm/historyofincas00sarm_djvu.txt",
+      "https://www.britannica.com/place/Chan-Chan"
+     ]
+    ],
+    [
+     "How many Chimú were removed, and who? Cieza (about 1550), the Australian Museum and Smarthistory agree that Chimú artisans, especially metalworkers, were taken to Cuzco to work for the Inca; none of these gives a number. Smarthistory adds that the ciudadelas were sacked and plundered. Wikipedia says, in an uncited sentence, that the last Chimú ruler, Minchançaman, was moved to Cuzco. The sources read do not say how many people were moved or whether they were resettled as mitmaq (Inca colonists) or kept as craft workers.",
+     [
+      "https://archive.org/stream/partofchronicleperu00ciez/partofchronicleperu00ciez_djvu.txt",
+      "https://australian.museum/learn/cultures/international-collection/chimu-state/",
+      "https://smarthistory.org/?p=22706",
+      "https://en.wikipedia.org/wiki/Chimor"
+     ]
+    ],
+    [
+     "What language did the Chimú speak? Britannica says the language, called Yunca, Mochica or Moche, is extinct and was distinct from the Inca language. Wikipedia's article on Quingnam reports that the Augustinian chronicler Antonio de la Calancha named Quingnam as the official language of the Chimú kingdom, that Quingnam is unrelated to Mochica though often confused with it, and that it was reported dead by 1763; it survives only as a numeral list, names and a few words, so it has not been firmly classified.",
+     [
+      "https://www.britannica.com/topic/Chimu",
+      "https://en.wikipedia.org/wiki/Quingnam_language"
+     ]
+    ]
+   ],
+   "blind": "No Chimú voice survives. The Chimú left no writing that has been read, and their language is extinct. Everything quoted here comes from the conquerors' side: Inca tradition as told to a Spanish soldier (Cieza, about 1550), to the Spanish viceroy's historian (Sarmiento, 1572), and by the son of an Inca princess writing in Spain (Garcilaso, 1609). The Chimú ruler's words in Garcilaso are the victors' story of the vanquished. A Chimú dynastic tradition does survive in an anonymous history of Trujillo written in 1604, but it was found and printed only in the twentieth century and is not quoted. The artisans taken to Cuzco, the people who rebelled and were disarmed, and the children killed at Huanchaquito appear only as archaeology or as a line in a chronicle.",
+   "reading": [
+    [
+     "Pedro de Cieza de León, The Second Part of the Chronicle of Peru, translated by Clements R. Markham (Hakluyt Society, 1883; archive.org)",
+     "https://archive.org/stream/partofchronicleperu00ciez/partofchronicleperu00ciez_djvu.txt"
+    ],
+    [
+     "Garcilaso de la Vega, First Part of the Royal Commentaries of the Yncas, vol. 2, translated by Clements R. Markham (Hakluyt Society, 1871; archive.org)",
+     "https://archive.org/stream/firstpartofroyal02vega/firstpartofroyal02vega_djvu.txt"
+    ],
+    [
+     "Pedro Sarmiento de Gamboa, History of the Incas, translated by Clements R. Markham (Hakluyt Society, 1907; archive.org)",
+     "https://archive.org/stream/historyofincas00sarm/historyofincas00sarm_djvu.txt"
+    ],
+    [
+     "Chan Chan Archaeological Zone (UNESCO World Heritage Centre)",
+     "https://whc.unesco.org/en/list/366/"
+    ],
+    [
+     "Gabriel Prieto, John W. Verano, Nicolas Goepfert and others, 'A mass sacrifice of children and camelids at the Huanchaquito-Las Llamas site, Moche Valley, Peru' (PLoS ONE, 2019)",
+     "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211691"
+    ],
+    [
+     "John Howland Rowe, 'On Absolute Dating and North Coast History' (Memoirs of the Society for American Archaeology, 1948; Cambridge Core), presenting the anonymous history of Trujillo of 1604",
+     "https://www.cambridge.org/core/journals/memoirs-of-the-society-for-american-archaeology/article/on-absolute-dating-and-north-coast-history/A63EB65C4228035FFC8673CEA9CDA896"
+    ]
+   ],
+   "warn": "All quotations are English translations by Clements R. Markham (1871, 1883, 1907), with his spellings: Chimu, Ynca, Truxillo (Trujillo), Caxamalca and Caxamarca (Cajamarca). The speeches in Garcilaso are his own narrative of the Inca royal tradition, written in Spain about 140 years after the conquest; his reign list differs from Cieza's and Sarmiento's, and his account is written to show the Incas as merciful civilisers. Sarmiento wrote for the viceroy Toledo and calls the Incas tyrants in his dedication. Cieza repeats what he was told. None of these writers saw the war. Chimú sources' own date for it is not known.",
+   "note": "Research in progress: no Chimú voice was found, and voices is left empty. Bernabé Cobo's Historia del Nuevo Mundo (Seville printing, 1890–95) was not reached in full text and is not quoted. Antonio de la Calancha's Corónica moralizada (1638), which records north-coast traditions and the Quingnam language, was not searched. The anonymous history of Trujillo (1604), the main source for the Chimú dynasty and the ruler Minchançaman, was printed only after 1931 and is described, not quoted. The water-supply story of the conquest was not traced to any early source."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
