@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-29",
+ "built": "2026-11-30",
  "stories": [
   {
    "id": "cherokee",
@@ -9925,7 +9925,16 @@
      "https://jp.china-embassy.gov.cn/zrdtx/202405/t20240507_11296414.htm"
     ]
    ],
-   "voices": [],
+   "voices": [
+    {
+     "text": "We were ordered to stand up before they did the shooting. I slumped to the ground just before firing started, and immediately I was covered with corpses and fainted. After approximately 9 p.m., I climbed out from the piles of corpses and managed to escape and go back to my house.",
+     "who": "Shang Teh-yi (尚德義), 32, a retail trader of Nanking, describing the shooting of more than a thousand civilian men on the Yangtze bank at Shiakwan (Xiaguan) on 16 December 1937, as his statement gives it. His oral statement in Chinese was recorded and put into English for the prosecution of the Tokyo tribunal by Tu Yung-kwang of the War Area Service Corps",
+     "date": "7 April 1946 (events of 16 December 1937)",
+     "doc": "International Prosecution Section, Pros. Doc. No. 1735, statement of Shang Teh-yi, English copy (image 7 of 12); National Diet Library, GHQ/SCAP records (RG 331), IPS",
+     "url": "https://dl.ndl.go.jp/pid/12921662/1/7",
+     "lic": "Tribunal prosecution document; the National Diet Library marks this item Public Domain Mark (https://jpsearch.go.jp/en/item/dignl-12921662)"
+    }
+   ],
    "witness": [
     {
      "text": "It can be said, however, that such facts as reported in Tokyo’s telegram under reference have been fully authenticated here and that this office has on file written statements from responsible American citizens testifying to the absolutely barbarous action of Japanese troops, whose officers made no apparent effort to control them, after the occupation of Nanking. While conditions have improved, discipline has not yet been completely restored and we continue to receive from American residents a daily average of three or four reports of rape or attempted rape within the refugee zone.",
@@ -9998,7 +10007,7 @@
      ]
     ]
    ],
-   "blind": "The quotations here come from a US diplomat, a Japanese general as summarised by that diplomat, the Tokyo tribunal and two governments. The people of Nanjing who were killed, raped, robbed or burned out do not speak here. Their words do survive: survivors such as Hsu Chuan-ying, Shang Teh-yi and Wu Chang-teh gave statements to the prosecution at the Tokyo tribunal in 1946, and the Safety Zone's Western volunteers recorded residents' complaints. Those 1946 statements are tribunal documents in English that this site could quote, but online they survive only as page scans that could not be read for this card; other records are in modern editions or translations that this site may not quote. So their voices appear here only as the tribunal's counts. The Chinese soldiers who were executed, and the women and girls who were raped, are almost entirely unnamed. Japanese soldiers' own diaries are also largely in modern, copyrighted editions.",
+   "blind": "Most quotations here come from a US diplomat, a Japanese general as summarised by that diplomat, the Tokyo tribunal and two governments. One survivor speaks: Shang Teh-yi, in a statement taken down in English for the prosecution in 1946, eight years after the events. Others gave statements too (Hsu Chuan-ying, Wu Chang-teh), and the Safety Zone's Western volunteers recorded residents' complaints, but these have not yet been read for this card or are in modern editions this site may not quote. The Chinese soldiers who were executed, and the women and girls who were raped, are almost entirely unnamed. Japanese soldiers' own diaries are also largely in modern, copyrighted editions.",
    "reading": [
     [
      "International Military Tribunal for the Far East, Judgment (1948), Chapter VIII, 'The Rape of Nanking' (HyperWar transcription)",
@@ -10025,8 +10034,8 @@
      "https://www.mofa.go.jp/policy/q_a/faq16.html"
     ]
    ],
-   "warn": "The Tokyo judgment is quoted from the HyperWar transcription, which keeps its own typing slips elsewhere in the chapter ('tow or three days', 'Solders'); the passage quoted has none. Its two death figures (over 200,000 in the chapter on Nanjing, upwards of 100,000 in the verdict on Matsui) are both the tribunal's. General Amaya's words reach us only in the summary of a US diplomat. The Chinese decision is quoted in the original, with full-width digits as printed; the gloss in 'who' is the site's plain summary, not a translation. Spellings vary: Nanking and Nanjing are the same city, and Chinese names are given in the older Wade–Giles spelling where the record uses it.",
-   "note": "Research in progress: no words of Nanjing's people were found in a source this site may quote and could read, so the card has no 'In their own words' section; the card will be completed when one is found. What is missing is the survivors' own evidence to the Tokyo tribunal: the transcripts of the Nanking phase (late July 1946) holding Shang Teh-yi's and Hsu Chuan-ying's testimony are not online as text, and their 1946 statements to the prosecution (and Wu Chang-teh's affidavit, Exhibit 207) are listed by the University of Virginia and the National Diet Library only as catalogue records or page scans that could not be read; the ICC Legal Tools Database scan that appears to hold the relevant day (https://www.legal-tools.org/doc/a4c38a/pdf/) could not be fetched. The 'Documents of the Nanking Safety Zone' (Shanghai, 1939) were not found online and their copyright status is unclear, and the Nanjing Memorial Hall's survivor testimony (e.g. Wu Changde) is in modern English renderings with no stated source, so neither is quoted."
+   "warn": "The Tokyo judgment is quoted from the HyperWar transcription, which keeps its own typing slips elsewhere in the chapter ('tow or three days', 'Solders'); the passage quoted has none. Its two death figures (over 200,000 in the chapter on Nanjing, upwards of 100,000 in the verdict on Matsui) are both the tribunal's. General Amaya's words reach us only in the summary of a US diplomat. The Chinese decision is quoted in the original, with full-width digits as printed; the gloss in 'who' is the site's plain summary, not a translation. Spellings vary: Nanking and Nanjing are the same city, and Chinese names are given in the older Wade–Giles spelling where the record uses it. Shang Teh-yi's words are an English version, made for the prosecution, of an oral statement he gave in Chinese; his signed Chinese statement is on the first image of the same file. The typed copy names his brother and cousin, who were taken with him; the card does not quote that part.",
+   "note": "Research in progress: the card now has one survivor's words, Shang Teh-yi's 1946 statement to the Tokyo tribunal's prosecutors, read from the National Diet Library's scan. Still missing: the tribunal transcripts of the Nanking phase (late July 1946), which hold the survivors' testimony in court, are not online as text; Hsu Chuan-ying's statement and Wu Chang-teh's affidavit (Exhibit 207) have not yet been read from their scans. The 'Documents of the Nanking Safety Zone' (Shanghai, 1939) were not found online and their copyright status is unclear, and the Nanjing Memorial Hall's survivor testimony is in modern English renderings with no stated source, so neither is quoted."
   },
   {
    "id": "sefarad1492",
@@ -10335,6 +10344,664 @@
    ],
    "warn": "All quotations are English translations by Clements R. Markham (1871, 1883, 1907), with his spellings: Chimu, Ynca, Truxillo (Trujillo), Caxamalca and Caxamarca (Cajamarca). The speeches in Garcilaso are his own narrative of the Inca royal tradition, written in Spain about 140 years after the conquest; his reign list differs from Cieza's and Sarmiento's, and his account is written to show the Incas as merciful civilisers. Sarmiento wrote for the viceroy Toledo and calls the Incas tyrants in his dedication. Cieza repeats what he was told. None of these writers saw the war. Chimú sources' own date for it is not known.",
    "note": "Research in progress: no Chimú voice was found, and voices is left empty. Bernabé Cobo's Historia del Nuevo Mundo (Seville printing, 1890–95) was not reached in full text and is not quoted. Antonio de la Calancha's Corónica moralizada (1638), which records north-coast traditions and the Quingnam language, was not searched. The anonymous history of Trujillo (1604), the main source for the Chimú dynasty and the ruler Minchançaman, was printed only after 1931 and is described, not quoted. The water-supply story of the conquest was not traced to any early source."
+  },
+  {
+   "id": "dihya698",
+   "title": "Dihya, the Kahina, and the Arab conquest of North Africa",
+   "region": "Africa",
+   "where": "The Aurès mountains of eastern Algeria; the pin marks Baghaï (Bagai), near Khenchela, the fortress the Arab historians say she pulled down before Hassan's advance",
+   "lat": 35.52,
+   "lon": 7.11,
+   "from": 688,
+   "to": 703,
+   "themes": [
+    "War",
+    "Massacre",
+    "Slavery"
+   ],
+   "facts": [
+    [
+     "Ibn Khaldun names the Kahena ('the soothsayer') as Dihya, daughter of Tabeta, of the Djeraoua, a Zenata Berber people of the Aurès; he cites an earlier writer who said she ruled sixty-five years and lived to 127, and he says she pushed the Berbers of Tehouda to kill the Arab commander Uqba ibn Nafi.",
+     "https://archive.org/stream/histoiredesberb00khalgoog/histoiredesberb00khalgoog_djvu.txt"
+    ],
+    [
+     "Ibn 'Abd al-Hakam's Futuh Misr says that Hassan ibn al-Nu'man was made governor of North Africa by the caliph 'Abd al-Malik in the year 73 of the Hijra, marched on Carthage, and then attacked el-Kahina, 'the queen of the Berbers', who routed his army, killed many and took eighty prisoners; Hassan fell back to castles in the territory of Barca.",
+     "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt"
+    ],
+    [
+     "The same account says she freed her prisoners except Khalid ibn Yazid, whom she kept as one of her sons, and that Khalid secretly sent Hassan letters about her army, one hidden in a loaf of bread and one in a saddle bow.",
+     "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt"
+    ],
+    [
+     "Ibn Khaldun writes that when Hassan returned with reinforcements she had the towns and farms of the country destroyed, and that the Berbers, angered at losing their property, abandoned her and submitted to Hassan; al-Nuwayri adds that the Rum (Byzantine Christians) came out to ask Hassan for help against her. Al-Nuwayri also says that, once mistress of all Ifriqiya, she tyrannised its inhabitants.",
+     "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt"
+    ],
+    [
+     "In his chapter on the Djeraoua, Ibn Khaldun writes that in the year 74 (693–4) Hassan overthrew the Berbers, killed the Kahena, entered the Aurès and massacred a hundred thousand people, and that two of her sons had gone over to him before the battle on her advice.",
+     "https://archive.org/stream/histoiredesberb00khalgoog/histoiredesberb00khalgoog_djvu.txt"
+    ],
+    [
+     "Ibn Khaldun says she was killed in the Aurès at a place still called Bir el-Kahena, 'the Kahena's well'; an offer of general amnesty led the defeated to embrace Islam, accept Arab rule and give Hassan twelve thousand warriors (al-Nuwayri makes the twelve thousand the condition of their pardon), and the Kahena's eldest son was given command of the Djeraoua and of the Aurès.",
+     "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt"
+    ],
+    [
+     "Ibn 'Abd al-Hakam says Hassan then settled at Qairawan, built its mosque, drew up the official registers and imposed the land-tax on the natives and on the Berbers who remained Christian. He also reports a tradition that when Hassan reached Egypt the governor 'Abd al-'Aziz took all his captives from him, Berber slave girls among them, and that the poet Nusaib said he had seen among them two hundred girls worth a thousand dinars each.",
+     "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt"
+    ],
+    [
+     "Ibn Khaldun writes in another chapter that part of the Berbers professed Judaism and lists the Djeraoua, 'the tribe to which the Kahena belonged', among the Jewish Berber tribes.",
+     "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "As they drew near, el-Kâhina came forth with her loosened hair streaming, and cried, \"Look, my children! What do ye see yonder above the horizon?\" \"We see,\" they said, \"something like a reddish cloud.\" \"Not so, by my God!\" she answered; \"It is the dust of the Arab horsemen!\"",
+     "who": "Dihya, the Kahena, to her sons as Hassan's army approached, as recorded by Ibn 'Abd al-Hakam, an Egyptian Muslim scholar (died 871) writing about 170 years later from the conquerors' own tradition; the story is told to show her powers of foresight; a speech handed down by the conquerors' historians, not a record of her words",
+     "date": "c. 690s (recorded mid-9th century)",
+     "doc": "Ibn 'Abd al-Hakam, Futuh Misr, the section on Hassan ibn en-No'man, in C. C. Torrey, 'The Mohammedan Conquest of Egypt and North Africa (643–705 A.D.)', Biblical and Semitic Studies (Yale, 1901), p. 326",
+     "url": "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt",
+     "lic": "Public domain (English translation by Charles C. Torrey, published 1901)"
+    },
+    {
+     "text": "Then she said to Khâlid: \"It was in preparation for such a day as this that I made thee my son. My death is now at hand, and I charge thee to take good care of these two brothers of thine.\" Khâlid said: \"I fear, if what thou sayest is true, that they will not be left alive.\" \"They will survive,\" she answered, \"and one of them will stand in a higher place among the Arabs than he occupies now. Go, therefore, and obtain protection for them both.\"",
+     "who": "Dihya, the Kahena, to Khalid ibn Yazid, the Arab captive she had adopted, before her last battle, as recorded by Ibn 'Abd al-Hakam (Egyptian Muslim scholar, died 871, conquerors' tradition); a speech handed down by the conquerors' historians, not a record of her words",
+     "date": "c. 690s (recorded mid-9th century)",
+     "doc": "Ibn 'Abd al-Hakam, Futuh Misr, section on Hassan ibn en-No'man, in Torrey, Biblical and Semitic Studies (1901), p. 326",
+     "url": "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt",
+     "lic": "Public domain (English translation by Charles C. Torrey, published 1901)"
+    },
+    {
+     "text": "Les Arabes veulent s'emparer des villes, de l'or et de l'argent, tansdis que nous, nous ne désirons posséder que des champs pour la culture et le pâturage. Je pense donc qu'il n'y a qu'un plan à suivre : c'est de ruiner le pays afin de les décourager.",
+     "who": "Dihya, the Kahena, to her people as Hassan returned, as recorded by al-Nuwayri, an Egyptian official and encyclopedist of the Mamluk state (died 1333) writing six centuries later in the Arab-Muslim tradition; a speech handed down by the conquerors' historians, not a record of her words. Plain gloss: the Arabs want to seize the towns, the gold and the silver, while we want only fields to farm and graze; so I think there is only one plan: to ruin the country so as to discourage them",
+     "date": "c. 690s (recorded early 14th century)",
+     "doc": "Al-Nuwayri, history of Ifriqiya, § XI 'Guerre de Hassan avec la Kahena', in de Slane, Histoire des Berbères, tome 1 (Alger, 1852), Appendice, p. 341",
+     "url": "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt",
+     "lic": "Public domain (French translation by William MacGuckin de Slane, published 1852)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "A son approche, la Kahena fit détruire toutes les villes et fermes du pays; aussi, cette vaste région qui, depuis Tripoli jusqu'à Tanger, avait offert l'aspect d'un immense bocage, à l'ombre duquel s'élevait une foule de villages touchant les uns aux autres, ne montra plus que des ruines. Les Berbères virent avec un déplaisir extrême la destruction de leurs propriétés, et abandonnèrent la Kahena pour faire leur soumission à Hassan.",
+     "who": "Ibn Khaldun, North African historian born in Tunis (1332–1406), writing some seven centuries later, Histoire des Berbères, trans. de Slane, tome 1 (Alger, 1852), p. 214. Plain gloss: as Hassan approached, the Kahena had all the towns and farms destroyed, and the land from Tripoli to Tangier, once like one great grove shading villages that touched one another, showed only ruins; the Berbers, extremely displeased at the loss of their property, left her and submitted to Hassan",
+     "date": "written c. 1377–1400 (French 1852)",
+     "url": "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt"
+    },
+    {
+     "text": "Hassan s'arrêta à Barca pour y attendre les renforts qu'Abd-el-Mélek devait lui envoyer. En l'an 74 (693-4), il culbuta les Berbères, tua la Kahena, pénétra dans l'Auras et y massacra cent mille individus. Avant la bataille, deux fils de la Kahena étaient passés du côté de Hassan, conformément aux recommandations de leur mère, laquelle avait appris de son démon familier ce qui allait arriver.",
+     "who": "Ibn Khaldun, chapter on the Djeraoua and the Kahena, Histoire des Berbères, trans. de Slane, tome 3 (Alger, 1856), p. 194. Plain gloss: Hassan waited at Barca for the caliph's reinforcements; in the year 74 (693–4) he overthrew the Berbers, killed the Kahena, entered the Aurès and massacred a hundred thousand people; before the battle two of her sons had gone over to Hassan on their mother's advice, for her familiar spirit had told her what would happen",
+     "date": "written c. 1377–1400 (French 1856)",
+     "url": "https://archive.org/stream/histoiredesberb00khalgoog/histoiredesberb00khalgoog_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "On lui parla encore de la puissance qu'elle exerçait, en l'assurant que la mort d'une personne aussi redoutable pourrait seule mettre un terme aux révoltes des Berbères. La Kahena, avertie que Hassan s'était mis en marche pour l'attaquer, fit démolir la forteresse de Baghaïa, dans la pensée que c'était à la possession des places fortes que visait le général musulman.",
+     "who": "Al-Nuwayri (died 1333), a Mamluk official writing six centuries later in the Arab-Muslim tradition, narrating the advice given to the Arab commander Hassan ibn al-Nu'man by his informants (first sentence) and the Kahena's response (second); no words of Hassan or the caliph survive in these sources. In de Slane, Histoire des Berbères, tome 1 (1852), Appendice, p. 340. Plain gloss: they told him of her power and assured him that only the death of so formidable a person could end the Berber revolts; warned that Hassan was marching on her, the Kahena pulled down the fortress of Baghaï, thinking it was the strongholds the Muslim general wanted",
+     "date": "c. 690s (recorded early 14th century; French 1852)",
+     "url": "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt"
+    },
+    {
+     "text": "Then Ḥassân returned, and settled in the place where Qairawân of Africa now stands. He built there the public mosque, and prepared the official registers, and imposed the land-tax upon the natives of the country, as well as upon those of the Berbers who continued with them as adherents of the Christian faith. Nearly all of these were from the tribe Berânis, but there were a few from Butr.",
+     "who": "Ibn 'Abd al-Hakam (died 871), recording in the conquerors' tradition how the victorious governor organised the province, trans. C. C. Torrey, Biblical and Semitic Studies (1901), p. 327",
+     "date": "after the Kahena's death (recorded mid-9th century; English 1901)",
+     "url": "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt"
+    }
+   ],
+   "disputed": [
+    [
+     "When did the war happen? Ibn Khaldun dates Hassan's march to the year 69 of the Hijra (688–9) and his victory and the Kahena's death to 74 (693–4). Ibn 'Abd al-Hakam has Hassan appointed in 73 and taking his booty to the caliph in 76, and de Slane's note on al-Nuwayri cites the author of the Bayan for the year 78 and for the admission that the true dates of Hassan's expedition and of the Kahena's death are unknown. The sources also place her victory at different rivers: the Nahr el-Bala (Ibn 'Abd al-Hakam), the Miskiana (Ibn Khaldun) and the Nini (al-Nuwayri). The Wikipedia article, drawing on modern work, dates her defeat of Hassan at the Meskiana to 698 and her death to 703, and the Women in World History entry gives a reign of 695–703. There is no single agreed chronology; the Arab sources were written between 150 and 700 years after the events.",
+     [
+      "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt",
+      "https://archive.org/stream/histoiredesberb00khalgoog/histoiredesberb00khalgoog_djvu.txt",
+      "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt",
+      "https://en.wikipedia.org/wiki/Dihya",
+      "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/kahina-r-695-703-ce"
+     ]
+    ],
+    [
+     "Was she Jewish? The claim rests on Ibn Khaldun's list of Judaised Berber tribes, which names the Djeraoua as the tribe to which the Kahena belonged; de Slane, in a note to al-Nuwayri, reads Ibn Khaldun as saying that she professed Judaism. Nahum Slouschz built a 'Judeo-Berber' theory on it and Norman Roth accepts a Jewish origin; Alexander Beider argues the title Kahina is wholly Arabic (Torrey's note glosses kāhina as 'priestess', de Slane's as 'devineresse', soothsayer), Benjamin Hendrickx argues she was Christian, and Talbi and Camps read the idol she is said to have carried as a Christian icon. Keuter's 2019 review concludes the evidence is not enough to say she was Jewish; H. Z. Hirschberg, as Wikipedia reports, called the conversions of Berber tribes to Judaism the least authenticated part of the record.",
+     [
+      "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt",
+      "https://escholarship.org/content/qt1h26v3q3/qt1h26v3q3_noSplash_2455bf1aaabdb14103b8e1ce93c97108.pdf",
+      "https://en.wikipedia.org/wiki/Dihya"
+     ]
+    ],
+    [
+     "Whose heroine is she? The Arab chroniclers present her as a soothsayer with a familiar spirit whose death opened the way to Islam. Abdelmajid Hannoum and Bruce Maddy-Weitzman (as summarised by Keuter) show French colonial writers turning her into a heroine to suit their colonial agenda and the 'Kabyle myth'; Wikipedia notes that French colonial writers and Algerian nationalists both used her story as a founding myth, the first to tie Algeria to a Roman past, the second to the East. Amazigh (Berber) movements use her image in murals, and Fatima Sadiqi presents her as a feminist symbol of female leadership. Keuter reports that the statue at Baghaï was put up in 2003 by a local association with the national government's permission; Wikipedia says instead that it was condemned by the government for blasphemy, and quotes Othman Saadi, of an association for the defence of the Arabic language, saying she represented resistance to Islam.",
+     [
+      "https://escholarship.org/content/qt1h26v3q3/qt1h26v3q3_noSplash_2455bf1aaabdb14103b8e1ce93c97108.pdf",
+      "https://en.wikipedia.org/wiki/Dihya"
+     ]
+    ],
+    [
+     "Did the scorched earth turn her people against her? Ibn Khaldun and al-Nuwayri say she destroyed towns, castles and orchards and that Berbers and Rum went over to Hassan. Wikipedia, summarising modern authors, says the strategy had little effect on mountain and desert tribes but cost her the oasis dwellers. The picture of a land 'one great grove from Tripoli to Tangier' is attributed by al-Nuwayri to an earlier informant, 'Abd al-Rahman ibn Ziyad ibn An'am, and is repeated by Ibn Khaldun.",
+     [
+      "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt",
+      "https://en.wikipedia.org/wiki/Dihya"
+     ]
+    ]
+   ],
+   "blind": "Every word attributed to Dihya reaches us through Arab-Muslim writers on the winning side: Ibn 'Abd al-Hakam about 170 years later, al-Nuwayri and Ibn Khaldun six and seven centuries later. Their speeches for her serve their own story (prophecy, a familiar spirit, a foretold death and her sons' conversion), and no Berber, Byzantine or Latin text of the war survives in these sources. The settled farmers whose towns and orchards were burnt, the people of the Aurès whom Ibn Khaldun says Hassan massacred, and the women of her tribe, including the Berber girls taken captive, are present only as numbers and as the reason for her fall.",
+   "reading": [
+    [
+     "C. C. Torrey, 'The Mohammedan Conquest of Egypt and North Africa (643–705 A.D.)', translated from Ibn 'Abd al-Hakam, in Biblical and Semitic Studies (Yale, 1901), archive.org",
+     "https://archive.org/stream/biblicalandsemit00unknuoft/biblicalandsemit00unknuoft_djvu.txt"
+    ],
+    [
+     "Ibn Khaldun, Histoire des Berbères, trans. de Slane, tome 1, with al-Nuwayri in the appendix (Alger, 1852), archive.org",
+     "https://archive.org/stream/ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-1/Ibn%20Khaldun%20Histoire%20des%20Berberes%20et%20des%20dynasties%20musulmanes%20de%20lAfrique%20Septentrionale%20v%201_djvu.txt"
+    ],
+    [
+     "Ibn Khaldun, Histoire des Berbères, trans. de Slane, tome 3 (Alger, 1856), archive.org",
+     "https://archive.org/stream/histoiredesberb00khalgoog/histoiredesberb00khalgoog_djvu.txt"
+    ],
+    [
+     "Jessica Leigh Keuter, 'The Contested Legend of al-Kâhina: Prophetess or Propaganda?' (MA thesis, UCLA, 2019), eScholarship",
+     "https://escholarship.org/content/qt1h26v3q3/qt1h26v3q3_noSplash_2455bf1aaabdb14103b8e1ce93c97108.pdf"
+    ],
+    [
+     "Abdelmajid Hannoum, 'Historiography, Mythology and Memory in Modern North Africa: The Story of the Kahina', Studia Islamica 85 (1997), catalogue record",
+     "https://relbib.de/Record/1688580476"
+    ],
+    [
+     "Dihya (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Dihya"
+    ]
+   ],
+   "warn": "The French quotations are de Slane's translations of 1852 and 1856, given with a plain English gloss (the glosses are the site's summaries, not translations); the English is Torrey's of 1901. Names are spelled as each translator spelled them (Kahena, Kâhina; Hassan, Ḥassân; Auras for Aurès; Djeraoua for Jarawa). The speeches given to the Kahena are literary: the Arab writers use them to show her foresight and to explain her defeat, and they cannot be taken as a record of what she said. Ibn Khaldun's 'hundred thousand' and the 'one great grove' from Tripoli to Tangier are round figures from much later writers. The archive.org text is machine-read (OCR); the quotations have been checked against the page images. In al-Nuwayri's passage the printed 'tansdis que' is a printer's error for 'tandis que' and is kept as printed.",
+   "note": "Research in progress: no Berber-language or Byzantine source for the war was found, and no Algerian government page about the Khenchela or Baghaï statues was found that could be quoted, so 'today' is left out. No words of Hassan or of the caliph 'Abd al-Malik were found; the official account is that of the conquerors' later historians. Ibn 'Idhari's al-Bayan al-Mughrib (Fagnan's French, 1901) and al-Maliki were not checked, except as de Slane cites the Bayan."
+  },
+  {
+   "id": "kilwa1505",
+   "title": "The Portuguese sack of Kilwa and Mombasa, 1505",
+   "region": "Africa",
+   "where": "Kilwa Kisiwani island, southern Tanzania (the pin marks the old town of Kilwa; Mombasa, the second town sacked, lies about 550 km to the north on the Kenyan coast)",
+   "lat": -8.957,
+   "lon": 39.512,
+   "from": 1502,
+   "to": 1512,
+   "themes": [
+    "War",
+    "Massacre",
+    "Slavery",
+    "Colonial rule"
+   ],
+   "facts": [
+    [
+     "Kilwa took over the gold trade with Sofala, exchanging cloth, much of it made at Kilwa, and glass beads for gold; with the wealth that resulted, imports of Chinese porcelain rose and stone houses became common. Kilwa declined in the late 14th century, revived in the first half of the 15th, and declined again, partly because of internal dynastic conflict and falling profits from gold.",
+     "https://www.britannica.com/place/eastern-Africa/The-Shirazi-migration"
+    ],
+    [
+     "In the Swahili towns the ruling classes were Muslims of mixed Arab and African descent, mostly traders; beneath them were African labourers who were often slaves. Portuguese ships under Vasco da Gama arrived in 1498, and as early as 1502 the sheikh at Kilwa was obliged to agree to pay tribute to the Portuguese.",
+     "https://www.britannica.com/place/eastern-Africa/The-Shirazi-migration"
+    ],
+    [
+     "Soon after that, the Portuguese sacked both Kilwa and Mombasa and forced Lamu and Pate to submit.",
+     "https://www.britannica.com/place/eastern-Africa/The-Shirazi-migration"
+    ],
+    [
+     "According to the royal chronicler João de Barros, when Almeida anchored off Kilwa on 22 July 1505 the town's ruler complained that a captain of the king of Portugal had taken one of his ships coming from Sofala, and Barros says Almeida accepted this as appearing to be true. Almeida landed on the eve of the feast of St James with about five hundred men, the ruler crossed to the mainland, and Almeida ordered his captains to sack the town, sparing the house of Mohamed Ancony, a Kilwa notable who had befriended the Portuguese; Barros says no Portuguese were killed and that the fighting cost the lives of many of the town's people.",
+     "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    ],
+    [
+     "Barros writes that the ruler, Mir Abraham (Ibrahim), had been governor and held the kingdom without being given the title of king, and calls him a tyrant. Almeida had Mohamed Ancony made king, though Barros says he was not of the royal line, and finished a fortress before sailing north to Mombasa.",
+     "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    ],
+    [
+     "At Mombasa in August 1505 the town refused to submit and fought; Barros counts four Portuguese dead and 1,513 Mombasa dead 'according to their own statement', and says Almeida set fire to the town on the third day and the fire destroyed the greater part of it. He says about a thousand prisoners were taken, of whom Almeida let two hundred be carried off and divided among his noblemen, freeing the rest, 'women and other weak creatures'.",
+     "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    ],
+    [
+     "An account written on board the ship Sam Rafael of Almeida's fleet, attributed to Hans Mayr, says that everyone plundered Kilwa of its merchandise and provisions, that the fortress was built out of the best house there and left under Pero Ferreira with eighty men, and that the island and town had 4,000 people. At Mombasa, a town it says had more than 10,000 people, it estimates the dead in the streets and houses at about 1,500, says each man received a twentieth of what he found, and says the town's archers were all black slaves of the 'white Moors' (the Muslim ruling class).",
+     "https://sourcebooks.web.fordham.edu/mod/1505mayr.asp"
+    ],
+    [
+     "The Portuguese held Kilwa only from 1505 to 1512; the town then gradually declined and was finally abandoned. Extensive ruins remain, including mosques, the Portuguese fort and the great Husuni Kubwa palace of the 13th–14th century.",
+     "https://www.britannica.com/place/Kilwa"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Having heard this information, and reconnoitred the entrance, as in the meantime no message had been received from the land, Dom Francisco sent João da Nova with one of the pilots whom he brought from Kilwa with a message to the king, but those on shore would not listen to him. On the contrary they said scornfully that the Moors of Mombasa were not like those of Kilwa, who surrendered at the sound of artillery.",
+     "who": "The people of Mombasa answering Almeida's summons to submit, in the indirect speech of João de Barros, Portuguese royal chronicler and Crown official, who wrote in Lisbon from Portuguese reports; Barros adds that a Portuguese renegade was among those who spoke. Da Asia, Decade I, Book VIII, in G. M. Theal's English translation, Records of South-Eastern Africa, vol. 6 (1900), chapter VII, p. 249; public domain",
+     "date": "August 1505 (Barros published 1552)",
+     "url": "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    },
+    {
+     "text": "While Dom Francisco and his men were resting and partaking of some slight refreshment, a message came to the commander in chief from the house near to the palm grove where Ruy Freire was quartered, that a Moor had come there making signs with a white flag, and he had sent Gaspar of India to ask what he wanted, who brought back word that the king said that rather than the town should suffer greater damage he would become a tributary of the king of Portugal, and for this reason he desired an interview with the commander in chief.",
+     "who": "The king of Mombasa's offer of tribute after the town was stormed, in the indirect speech of João de Barros, Portuguese royal chronicler and Crown official; Barros doubts in the next sentence whether the message came from the king at all. Gaspar of India was the fleet's interpreter. Da Asia, Decade I, Book VIII, in G. M. Theal's English translation, Records of South-Eastern Africa, vol. 6 (1900), chapter VIII, p. 254; public domain",
+     "date": "August 1505 (Barros published 1552)",
+     "url": "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    },
+    {
+     "text": "The king of this city refused to obey the commands of the King our Lord, and through this arrogance he lost it, and our Portuguese took it from him by force. He fled away, and they slew many of his people and also took captive many, both men and women, in such sort that it was left ruined and plundered and burnt. Of gold and silver great booty was taken here, bangles, bracelets, ear-rings and gold beads, also great store of copper with other rich wares in great quantity, and the town was left in ruins.",
+     "who": "Duarte Barbosa, a Portuguese official in India, on Mombasa, in his description of the Indian Ocean coasts written about 1516 (he was not present in 1505 and writes from the Portuguese side), The Book of Duarte Barbosa, vol. 1, § 11 'Mombaça', translated by M. Longworth Dames (Hakluyt Society, 1918; public domain)",
+     "date": "about 1516 (English 1918)",
+     "url": "https://archive.org/stream/in.ernet.dli.2015.189298/2015.189298.The-Book-Of-Duarte-Barbosa--Vol-1_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "Nevertheless, that they might have something besides the work and glory of entering the town, Dom Francisco commanded the captains to go each one with his men to sack the town, recommending to all the safety of the person, houses, and property of Mohamed Ancony, and he commanded João da Nova to go to his house to defend him from attack by anyone. Several captains having set out for this purpose, he sent his son Dom Lourenço after them with a corps of noblemen, fearing some disaster on account of the abuses committed during the sacking of a place, who having reached the town found the common men already so greedy of booty that he had great trouble in making them return.",
+     "who": "João de Barros, Portuguese royal chronicler, on the sack of Kilwa, João de Barros, Da Asia, Decade I, Book VIII, in G. M. Theal's English translation, Records of South-Eastern Africa, vol. 6 (1900), chapter V, pp. 238–239",
+     "date": "July 1505 (published 1552)",
+     "url": "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    },
+    {
+     "text": "When they had assembled to elect a king Dom Francisco put before them what the king had commanded in his instructions and what had taken place with this tyrant, and with unanimous accord they agreed that the sovereignty of the town should be given to Mohamed Ancony, because he deserved it on account of what he had suffered for the friendship he bore to us and because, besides this, he was of goodly mien, was sixty years of age, and had prudence for governing, although he was not of the royal line ; as nothing else could be done for the reformation of the land.",
+     "who": "João de Barros, Portuguese royal chronicler, giving the Portuguese justification for replacing Kilwa's ruler ('this tyrant' is Mir Abraham), João de Barros, Da Asia, Decade I, Book VIII, in G. M. Theal's English translation, Records of South-Eastern Africa, vol. 6 (1900), chapter VI, p. 244",
+     "date": "July 1505 (published 1552)",
+     "url": "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    },
+    {
+     "text": "The death of these four was avenged by that of one thousand five hundred and thirteen Moors, according to their own statement, two hundred being taken captives from the thousand and more who were afterwards made prisoners at the sacking of the town.",
+     "who": "João de Barros, Portuguese royal chronicler, on the storming of Mombasa ('these four' are the Portuguese dead), João de Barros, Da Asia, Decade I, Book VIII, in G. M. Theal's English translation, Records of South-Eastern Africa, vol. 6 (1900), chapter VIII, p. 254",
+     "date": "August 1505 (published 1552)",
+     "url": "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    }
+   ],
+   "today": {
+    "text": "In the 16th century, the Portuguese established a fort on Kilwa Kisiwani and the decline of the two islands began.",
+    "who": "UNESCO World Heritage Centre, 'Ruins of Kilwa Kisiwani and Ruins of Songo Mnara', site description. © UNESCO; description licensed under CC BY-SA 3.0 IGO",
+    "date": "current page, read 2026-11-29",
+    "url": "https://whc.unesco.org/en/list/144/"
+   },
+   "disputed": [
+    [
+     "How many died at Mombasa? Barros gives 1,513 dead 'according to their own statement' (apparently the townspeople's own count; the Portuguese original was not checked) and four Portuguese dead; the account attributed to Hans Mayr, written aboard a ship of the fleet, estimates about 1,500 dead in the streets and houses and five Portuguese dead; Wikipedia's article on the battle gives two Portuguese dead. The two contemporary-based figures for the town's losses agree closely, but both come from the attacking side, and no Mombasa count survives independently.",
+     [
+      "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt",
+      "https://sourcebooks.web.fordham.edu/mod/1505mayr.asp",
+      "https://en.wikipedia.org/wiki/Battle_of_Mombasa_(1505)"
+     ]
+    ],
+    [
+     "Was the ruler of Kilwa a usurper? Barros calls Mir Abraham a 'tyrant' and a governor who held the kingdom without the royal title, though he also says Abraham meant to keep it for a son of the late king Soleiman; the proclamation at Mohamed Ancony's coronation accused him of taking up arms against the king of Portugal, Kilwa's overlord under the 1502 tribute. This was the Portuguese case for deposing him. Barbosa's 1918 editor Dames also calls him a usurper. The Arabic Kilwa chronicle, known from a copy dated 1877 and edited by S. Arthur Strong (1895), calls him the Amir Ibrahim, ends in 1502–3, and in Strong's summary leaves open whether he took power by fair means or foul; it portrays Muhammad b. Rukn ad-Din, who lodged a Portuguese spy, as 'peculiarly fitted to act as informer, seeing that he had long been meditating treachery on his own account', and Strong supposes him to be the man the Portuguese call Mohamed Ancony. Elias Saad (1979) argues that the Arabic and Portuguese king-lists differ because they take different perspectives on Kilwa's succession disputes, and that the Portuguese version may have been composed for the Portuguese during their occupation of 1505–12.",
+     [
+      "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt",
+      "https://archive.org/stream/in.ernet.dli.2015.189298/2015.189298.The-Book-Of-Duarte-Barbosa--Vol-1_djvu.txt",
+      "https://archive.org/download/journaloftheroyalasiaticsociety1895/Journal%20of%20the%20Royal%20Asiatic%20Society%20of%20Great%20Britain_djvu.txt",
+      "https://www.cambridge.org/core/journals/history-in-africa/article/abs/kilwa-dynastic-historiography-a-critical-study/6378AC68CFD88648D91BA961D185C401"
+     ]
+    ],
+    [
+     "When was Mombasa stormed? Wikipedia gives 15 August 1505; the English translation of Mayr on the Fordham sourcebook reads 'Friday 25 August, the feast of the Assumption of Our Lady', but the Assumption falls on 15 August, so the '25' is probably a slip in that rendering.",
+     [
+      "https://en.wikipedia.org/wiki/Battle_of_Mombasa_(1505)",
+      "https://sourcebooks.web.fordham.edu/mod/1505mayr.asp"
+     ]
+    ],
+    [
+     "Did the Portuguese cause Kilwa's decline? UNESCO's description dates the decline of Kilwa and Songo Mnara from the Portuguese fort of the 16th century; Britannica says Kilwa had already declined in the late 14th century and again in the 15th, partly because of dynastic conflict and falling gold profits, before the Portuguese came. Barbosa's editor Dames (1918) says Portuguese efforts to regulate the trade ruined it, and dates the dismantling of the fort to 1507, against Britannica's 1512 for the end of Portuguese rule.",
+     [
+      "https://whc.unesco.org/en/list/144/",
+      "https://www.britannica.com/place/eastern-Africa/The-Shirazi-migration",
+      "https://archive.org/stream/in.ernet.dli.2015.189298/2015.189298.The-Book-Of-Duarte-Barbosa--Vol-1_djvu.txt"
+     ]
+    ]
+   ],
+   "blind": "Every account of the attack comes from the Portuguese side: Barros, a royal chronicler writing in Lisbon decades later; Barbosa, a Portuguese clerk in India; and the account attributed to Hans Mayr, written aboard one of the fleet's ships. The words of Mombasa's people and king reach us only as Barros chose to report them, in indirect speech, so this card has no quotations in their own words. Kilwa's own Arabic chronicle stops in 1502–3, before the attack, and survives in a 19th-century copy; it gives a different picture of the man the Portuguese made king, if Strong is right that he is the same person. The deposed ruler Ibrahim, the townspeople who fled to the palm groves and the mainland, the hundreds taken captive, and the enslaved archers who defended Mombasa left no record of their own that was found in print.",
+   "reading": [
+    [
+     "João de Barros, Da Asia, Decade I, Book VIII, chs. III–VIII, in G. M. Theal, Records of South-Eastern Africa, vol. 6 (1900, archive.org)",
+     "https://archive.org/stream/recordsofsouthea06theaiala/recordsofsouthea06theaiala_djvu.txt"
+    ],
+    [
+     "The Book of Duarte Barbosa, vol. 1, trans. M. Longworth Dames (Hakluyt Society, 1918, archive.org)",
+     "https://archive.org/stream/in.ernet.dli.2015.189298/2015.189298.The-Book-Of-Duarte-Barbosa--Vol-1_djvu.txt"
+    ],
+    [
+     "S. Arthur Strong, 'The History of Kilwa, edited from an Arabic MS.', Journal of the Royal Asiatic Society (1895), pp. 385–430 (archive.org)",
+     "https://archive.org/download/journaloftheroyalasiaticsociety1895/Journal%20of%20the%20Royal%20Asiatic%20Society%20of%20Great%20Britain_djvu.txt"
+    ],
+    [
+     "Elias Saad, 'Kilwa Dynastic Historiography: A Critical Study', History in Africa 6 (1979) (Cambridge Core)",
+     "https://www.cambridge.org/core/journals/history-in-africa/article/abs/kilwa-dynastic-historiography-a-critical-study/6378AC68CFD88648D91BA961D185C401"
+    ],
+    [
+     "Hans Mayr, 'The Voyage and Acts of Dom Francisco, 1505' (Internet Modern History Sourcebook, Fordham University)",
+     "https://sourcebooks.web.fordham.edu/mod/1505mayr.asp"
+    ],
+    [
+     "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara (UNESCO World Heritage Centre)",
+     "https://whc.unesco.org/en/list/144/"
+    ]
+   ],
+   "warn": "Theal's English is a translation of a Portuguese chronicle written for the Portuguese crown; Barros calls the townspeople 'Moors' and Mombasa a 'city of abomination', and his reports of what the people of Mombasa said are indirect speech, his own wording. The quotations have been checked against the page images of Theal's volume. Strong's identification of Muhammad b. Rukn ad-Din with Mohamed Ancony is his supposition. The Mayr account is available on Fordham only in a modern copyrighted English translation (from E. Axelson, South East Africa, 1940, reprinted by Freeman-Grenville), so it is described, not quoted, and its dates contain at least one slip. Spellings vary: Kilwa/Quiloa, Mombasa/Mombaça, Ibrahim/Abraham/Habraemo, Mohamed Ancony/Anconij.",
+   "note": "Research in progress: no words of Kilwa's or Mombasa's own people about 1505 were found in a quotable source, so 'In their own words' is empty; what they said reaches us only in Barros's indirect speech, now under outside witnesses. Missing: the letter said to have been sent by the king of Mombasa to the king of Malindi describing the attack (not in Theal's Barros, which only reports that he urged Malindi to an alliance, and not traced to a public-domain printing), and any Swahili-side source on the attack, such as oral tradition or Swahili chronicles. Not yet read: Mayr's German original (in Strandes, 1899), Gaspar Correia's Lendas da India and Damião de Góis's chronicle (in Theal, vols. 2 and 3), and the Flemish narrative translated by C. H. Coote (1894). Unresolved: Dames dates the dismantling of the Kilwa fort to 1507, Britannica the end of Portuguese rule to 1512."
+  },
+  {
+   "id": "merv1221",
+   "title": "The Mongol destruction of Merv and Nishapur",
+   "region": "Asia",
+   "where": "Khorasan, the eastern province of the Khwarazmian empire (today Turkmenistan, northeastern Iran and northern Afghanistan); pin: the ruins of Merv near Mary, Turkmenistan. Nishapur (Neyshabur) lies in northeastern Iran, west of Mashhad",
+   "lat": 37.66,
+   "lon": 62.17,
+   "from": 1218,
+   "to": 1221,
+   "themes": [
+    "War",
+    "Massacre",
+    "Forced labour",
+    "Slavery"
+   ],
+   "facts": [
+    [
+     "Merv, near the modern town of Mary in Turkmenistan, was rebuilt by the Arabs as the capital of Khorasan, was a major centre of Islamic learning under the Abbasid caliphs and reached its peak as the capital of the Seljuq sultan Sanjar (1118–57). It was destroyed by the Mongols in 1221, and though rebuilt in the 15th century it never regained its former prosperity.",
+     "https://www.britannica.com/place/Merv"
+    ],
+    [
+     "The war was provoked in 615 AH (1218) when the Khwarazmian governor of Otrar plundered and massacred several hundred merchants who had come peaceably from Chinggis Khan's lands. Encyclopaedia Iranica states that Sultan Mohammad of Khwarazm then had three of Chinggis's envoys put to death, and calls this a senseless act of provocation.",
+     "https://www.iranicaonline.org/articles/ala-al-din-abul-fath-mohammad-b"
+    ],
+    [
+     "After the Mongols overran Transoxania in 1220, sacking Bukhara and Samarkand, Sultan Mohammad abandoned its defence and retreated westward through Iran; he died in wretched circumstances at the end of 617 AH (1220), probably on an island in the Caspian Sea.",
+     "https://www.iranicaonline.org/articles/ala-al-din-abul-fath-mohammad-b"
+    ],
+    [
+     "Britannica writes that massacres of defeated populations, with the terror that followed, were weapons Chinggis Khan regularly used: city after city was stormed and its inhabitants massacred or forced to serve as advance troops, and while terror was a policy to sap resistance, massacre was also used for its own sake.",
+     "https://www.britannica.com/biography/Genghis-Khan"
+    ],
+    [
+     "According to d'Ohsson's history (1852), built on Juvaini and Ibn al-Athir, killing came from Merv's side too: sixty Mongols captured in a fight near the city were paraded through it and put to death, and Merv's commander Mujir al-Mulk had the qadi of Sarakhs, who had accepted office from the Mongols, handed over to be killed, and the city's mufti put to death when a letter showed him to be secretly loyal to the Mongols. When Tolui arrived, Mujir al-Mulk surrendered after a short siege; the captured soldiers were beheaded and the men, women and children were shared out among the Mongol troops and killed, militia from Sarakhs serving with the Mongols outdoing them in cruelty to avenge their qadi; about 400 artisans and some children were spared to be enslaved, two hundred rich men were tortured to reveal their wealth, the tomb of Sultan Sanjar was burned and the walls and citadel were razed.",
+     "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt"
+    ],
+    [
+     "Toghachar, Chinggis Khan's son-in-law, was killed at Nishapur in November 1220. Tolui reached the city on 7 April 1221, its walls were breached on 9 April and it was taken the next day.",
+     "https://en.wikipedia.org/wiki/Mongol_invasion_of_Khorasan"
+    ],
+    [
+     "D'Ohsson writes that at Nishapur Toghachar's widow entered the city with 10,000 men, that the massacre lasted four days and spared neither dogs nor cats, that the heads were piled in separate heaps by sex and age, that the city was levelled and sown with barley, and that only 400 artisans were carried off to the north.",
+     "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt"
+    ],
+    [
+     "Al-Nasawi, the author of two of the voices below, was born at the fortress of Khorendez near Nesa in Khorasan; he later became secretary to Sultan Jalal al-Din, Mohammad's son, who granted him the fief of Nesa, and he wrote the sultan's life about ten years after the sultan's death (the work is dated 639 AH, about 1241).",
+     "https://archive.org/stream/histoiredusultan00nasa/histoiredusultan00nasa_djvu.txt"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "The people of infidelity and impiety roamed through those abodes ; that erring and contumacious race dominated over the inhabitants; so that those palaces were effaced off the earth as lines of writing are effaced from paper, and those abodes became a dwelling for the owl and the raven : in those places, the screech-owls answer each other's cry, and in those halls, the winds moan responsive to the simoom.",
+     "who": "Yaqut al-Hamawi, the geographer and bookseller, who had been reading in the libraries of Merv (Marw ash-Shahjan) before moving on to Nasa and Khwarazm, where he met the Mongol ('Tartar') invasion in 616 AH and fled west. He wrote at Mosul in 617 AH, before Merv and Nishapur fell, lamenting the ruin of Khorasan as a whole. From his letter to the vizier of Aleppo, al-Qifti, which Ibn Khallikan quotes from al-Qifti's own book, in de Slane's English",
+     "date": "617 AH (1220–21)",
+     "doc": "Ibn Khallikan's Biographical Dictionary, trans. Baron Mac Guckin de Slane, vol. IV (Paris, Oriental Translation Fund), life of Yakut al-Hamawi, p. 19",
+     "url": "https://archive.org/stream/WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan/Vol4Of4WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan_djvu.txt",
+     "lic": "Public domain (de Slane's English translation, 19th century; vol. IV is catalogued as 1871)"
+    },
+    {
+     "text": "It was with difficulty that he accomplished his purpose and arrived at Mosul, where he stopped, after encountering dangers, undergoing sufferings, supporting misfortunes with resignation, diminishing his baggage and, more than once, running the risk of his life. For he passed through drawn swords, troops flying in disorder, ranks broken, blood spilt with impunity.",
+     "who": "Yaqut al-Hamawi, writing of himself in the third person ('your humble servant') about his flight from Khwarazm to Mosul, in the same letter, as preserved by Ibn Khallikan, in de Slane's English",
+     "date": "617 AH (1220–21)",
+     "doc": "Ibn Khallikan's Biographical Dictionary, trans. de Slane, vol. IV, life of Yakut al-Hamawi, p. 20",
+     "url": "https://archive.org/stream/WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan/Vol4Of4WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan_djvu.txt",
+     "lic": "Public domain (de Slane's English translation, 19th century; vol. IV is catalogued as 1871)"
+    },
+    {
+     "text": "Quand toute cette masse fut ainsi rassemblée, y compris les femmes et les enfants dont les cris et les gémissements déchiraient les voiles du ciel et remplissaient les vastes espaces de l'air, ils ordonnèrent à tous ces individus de s'attacher les uns aux autres. Le désarroi était tel que chacun se mit en devoir d'exécuter cet ordre, alors qu'il eût été facile à la plupart des habitants, s'ils s'étaient dispersés, de trouver leur salut dans la fuite sans chercher à combattre et en se réfugiant dans la montagne qui était voisine. Dès que tous ces gens se furent garrottés, les Tatars leur décochèrent des flèches et les étendirent morts sur place, laissant leurs corps en pâture aux fauves de la terre et aux oiseaux du ciel.",
+     "who": "Muhammad al-Nasawi (en-Nesawi), a Khorasani landholder from Khorendez near Nesa, on the Mongol taking of Nesa (Nasa), his home district, in 1220: this passage is about Nesa, not Merv or Nishapur. He was then at his fortress of Khorendez nearby. He says the Mongols besieged Nesa to avenge the emir Il-Kouch, killed by its defenders, and drove captives ahead of them under siege engines; the siege was led by Chinggis Khan's son-in-law (Houdas's 'Tifdjâr', the Toghachar later killed at Nishapur). Houdas's French translation; he gives some 70,000 dead. Plain gloss: when the whole crowd, women and children too, whose cries tore the veils of heaven, had been gathered on the plain, the Tatars ordered them to tie themselves to one another; in their confusion all obeyed, though most could have fled to the nearby mountain had they scattered; once they were bound, the Tatars shot them with arrows and left them dead where they lay, for the beasts and the birds",
+     "date": "events of 1220; written about 1241",
+     "doc": "Mohammed en-Nesawi, Histoire du sultan Djelal ed-Din Mankobirti, trans. O. Houdas (Paris: Leroux, 1895), p. 88",
+     "url": "https://archive.org/stream/histoiredusultan00nasa/histoiredusultan00nasa_djvu.txt",
+     "lic": "Public domain (French translation by O. Houdas, 1895)"
+    },
+    {
+     "text": "En ce moment où de violentes perturbations agitaient le monde, Khorendez était resté un lieu de refuge pour ceux qui voulaient échapper à la captivité et un asile pour tous ceux que la crainte affolait, car cette place se trouvait située au centre du pays et au milieu de sa partie la plus florissante. A tout instant d'éminents personnages, des gens riches et célèbres arrivaient pieds-nus et sans vêtements me demander asile. Je les habillais du mieux que je pouvais et venais à leur aide pour les tirer d'embarras, puis je leur faisais rejoindre ceux de leurs parents que le fer avait épargnés.",
+     "who": "Muhammad al-Nasawi, on his own fortress of Khorendez in Khorasan during the Mongol invasion, in Houdas's French translation. Plain gloss: in that time of upheaval Khorendez remained a refuge for those escaping captivity and for all who were mad with fear, since it lay in the heart of the most prosperous part of the country; eminent, rich and famous people kept arriving barefoot and without clothes to ask me for shelter; I clothed them as best I could, helped them, and then sent them on to those of their relatives whom the sword had spared",
+     "date": "1220–21; written about 1241",
+     "doc": "Mohammed en-Nesawi, Histoire du sultan Djelal ed-Din Mankobirti, trans. O. Houdas (1895), p. 90",
+     "url": "https://archive.org/stream/histoiredusultan00nasa/histoiredusultan00nasa_djvu.txt",
+     "lic": "Public domain (French translation by O. Houdas, 1895)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "Nay, it is unlikely that mankind will see the like of this calamity, until the world comes to an end and perishes, except the final outbreak of Gog and Magog. For even Antichrist will spare such as follow him, though he destroy those who oppose him; but these [Tartars] spared none, slaying women and men and children, ripping open pregnant women and killing unborn babes.",
+     "who": "Ibn al-Athir, Arab chronicler in Mosul, beyond the Mongols' reach in 1220–21, in his chronicle al-Kamil under the year 617 AH, his opening lament on the invasion as a whole ('Account of the Outbreak of the Tartars into the Lands of Islam'), in E. G. Browne's English translation (A Literary History of Persia, vol. II, New York: Scribner, 1906, p. 428; the bracketed word and its footnote are Browne's)",
+     "date": "written in the 1220s, on 617 AH (1220–21)",
+     "url": "https://archive.org/stream/aliteraryhistor00browgoog/aliteraryhistor00browgoog_djvu.txt"
+    },
+    {
+     "text": "Le prince, assis dans la plaine, sur un siège doré, se fit amener les militaires captifs. On leur trancha la tête à la vue des habitants éplorés, qui n'étaient pas réservés à un meilleur sort. Les hommes, les femmes, les enfants furent séparés; l'air retentissait de leurs sanglots et de leurs gémissements. Ces malheureux, qui ne connaissaient pas encore toute la rigueur de leur destinée, furent distribués parmi les troupes et tous égorgés.",
+     "who": "Baron d'Ohsson, 19th-century historian, retelling the fall of Merv from Juvaini and Ibn al-Athir, Histoire des Mongols, vol. I (Amsterdam, 1852), p. 286. Plain gloss: the prince (Tolui), seated on a golden chair on the plain, had the captured soldiers brought to him; they were beheaded in sight of the weeping townspeople, who were kept for no better fate; men, women and children were separated, and the air rang with their sobs; these unfortunates, not yet knowing how hard their fate would be, were shared out among the troops and all had their throats cut",
+     "date": "1852, on early 1221",
+     "url": "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "Commandants, grands et peuple, sachez que Dieu m'a donné l'empire de la terre, de l'orient à l'occident. Quiconque se soumettra sera épargné; malheur à ceux qui feront de la résistance, ils seront égorgés avec leurs femmes, leurs enfants et leurs clients.",
+     "who": "Chinggis Khan, proclamation in Uighur script handed by the general Jebe, one of the commanders pursuing Sultan Mohammad, to men sent from Nishapur to his camp in 1220, before the city's fall in 1221; as given in d'Ohsson's French, whose footnote to the proclamation cites Rashid al-Din's Jami' al-tawarikh (a history written for the Mongol rulers of Iran; the narrative just before it is footnoted to Juvaini), Histoire des Mongols, vol. I (1852), pp. 247–248. Plain gloss: commanders, nobles and people, know that God has given me the empire of the earth from east to west; whoever submits will be spared; woe to those who resist: they will be slaughtered with their wives, their children and their dependants",
+     "date": "1220",
+     "url": "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? The figures come from chroniclers, not counts that can be checked. D'Ohsson reports from Ibn al-Athir about 700,000 dead at Merv, and from Juvaini that a sayyid spent thirteen days counting the dead and reached more than 1,300,000, not counting those in hiding; Juvaini gives 1,747,000 for Nishapur. Modern historians, as summarised on Wikipedia, consider these figures exaggerated, noting that the cities could have supported only fractions of such populations. That the killing was very large is not in dispute; the numbers are.",
+     [
+      "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt",
+      "https://en.wikipedia.org/wiki/Mongol_invasion_of_Khorasan"
+     ]
+    ],
+    [
+     "Who started it? Iranica and Britannica agree that the war was provoked from the Khwarazmian side: the governor of Otrar massacred a Mongol-sent caravan of merchants in 1218, and Iranica says Sultan Mohammad had Chinggis's envoys put to death. Iranica adds that the governor's act may be partly excused by the sultan's weak control over his subordinate. Neither provocation explains the scale of what followed in Khorasan: Britannica writes that massacre of defeated populations was a regular Mongol weapon, used for terror and also for its own sake.",
+     [
+      "https://www.iranicaonline.org/articles/ala-al-din-abul-fath-mohammad-b",
+      "https://www.britannica.com/biography/Genghis-Khan"
+     ]
+    ],
+    [
+     "Revenge or policy at Nishapur? D'Ohsson, following the Persian chroniclers, ties the total destruction of Nishapur to the killing there of Toghachar, Chinggis Khan's son-in-law, in November 1220, and has his widow lead the massacre. Chinggis's own proclamation to the city, as given by d'Ohsson, had already promised death to wives and children of any who resisted, and Britannica describes massacre as a routine weapon; the two explanations are not exclusive.",
+     [
+      "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt",
+      "https://www.britannica.com/biography/Genghis-Khan",
+      "https://en.wikipedia.org/wiki/Mongol_invasion_of_Khorasan"
+     ]
+    ],
+    [
+     "When did Merv fall? Britannica gives only 1221. Wikipedia's article on the siege dates it to April 1221 in its text and February 1221 in a note, while its article on the Khorasan campaign has Tolui arriving on 25 February 1221 and assaulting on the seventh day. The card uses 'early 1221'.",
+     [
+      "https://www.britannica.com/place/Merv",
+      "https://en.wikipedia.org/wiki/Siege_of_Merv_(1221)",
+      "https://en.wikipedia.org/wiki/Mongol_invasion_of_Khorasan"
+     ]
+    ]
+   ],
+   "blind": "The voices that survive are those of educated Muslim men: Yaqut, a scholar who had studied at Merv and fled from Khwarazm; al-Nasawi, a landholder who served the Khwarazmian court; Ibn al-Athir, who wrote at Mosul from refugees' reports. None of them was in Merv or Nishapur when they fell: no first-person voice from inside either city is quoted, and the voices here come from Nesa, Khorendez and a refugee writing in Mosul. The townspeople, women, children, peasants and the artisans and children carried off as slaves have no words of their own in these sources; they are counted, and the counts are doubtful. The Mongol side is heard mainly through Persian officials who served it later, Juvaini and Rashid al-Din, and a proclamation passed on in their histories; the Mongols' own Secret History has no public-domain English, and de Rachewiltz's translation is available only under a non-commercial licence (CC BY-NC-ND 4.0), so it is not quoted here. Merv's Turkman and Khwarazmian soldiers, who also fought and killed, are heard only through others.",
+   "reading": [
+    [
+     "Ibn Khallikan's Biographical Dictionary, trans. de Slane, vol. IV, life of Yakut al-Hamawi (archive.org)",
+     "https://archive.org/stream/WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan/Vol4Of4WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan_djvu.txt"
+    ],
+    [
+     "Mohammed en-Nesawi, Histoire du sultan Djelal ed-Din Mankobirti, trans. O. Houdas (1895, archive.org)",
+     "https://archive.org/stream/histoiredusultan00nasa/histoiredusultan00nasa_djvu.txt"
+    ],
+    [
+     "E. G. Browne, A Literary History of Persia, vol. II: From Firdawsi to Sa'di (1906, archive.org), pp. 427–431",
+     "https://archive.org/stream/aliteraryhistor00browgoog/aliteraryhistor00browgoog_djvu.txt"
+    ],
+    [
+     "Baron d'Ohsson, Histoire des Mongols, vol. I (1852, archive.org), book I, ch. VII",
+     "https://archive.org/stream/histoiredesmong01ohssgoog/histoiredesmong01ohssgoog_djvu.txt"
+    ],
+    [
+     "'Ala'-al-Din Mohammad, Khwarazmshah (Encyclopaedia Iranica)",
+     "https://www.iranicaonline.org/articles/ala-al-din-abul-fath-mohammad-b"
+    ],
+    [
+     "Genghis Khan (Britannica)",
+     "https://www.britannica.com/biography/Genghis-Khan"
+    ]
+   ],
+   "warn": "The medieval sources were written by Muslim chroniclers on the losing side or by later officials of the Mongol state, and their numbers are not reliable; the 19th-century historians quoted (d'Ohsson, Browne) rely on them. Yaqut's letter reaches us inside Ibn Khallikan's biographical dictionary, in de Slane's 19th-century English, which keeps his ornate rhymed style and the period word 'Tartars'. Al-Nasawi was secretary to Sultan Jalal al-Din and writes as a partisan of the Khwarazmian dynasty. The French quotations are 19th-century public-domain translations (Houdas) or history (d'Ohsson); the English glosses in 'who' are the site's plain summaries, not translations. Chinggis Khan's proclamation is d'Ohsson's French rendering of a Persian history, itself reporting a Mongol document; its exact original wording is not known. The printed letter and proclamation repeat an opening quotation mark at the start of each line, an old printing convention; these marks are omitted here. The quotations describe mass killing, including of pregnant women.",
+   "note": "Research in progress: Juvaini's Persian account of Merv and Nishapur (Qazwini's edition, vol. 1, 1912) was not seen, and J. A. Boyle's English (1958) is in copyright; Juzjani's Tabaqat-i Nasiri (Raverty's English, 1881) was not consulted; de Rachewiltz's Secret History (2015, CC BY-NC-ND 4.0) was not quoted because its licence is non-commercial; d'Ohsson's marginal dates for Merv and Nishapur (pp. 285, 289–290) were not checked on the page images; no Turkmen or Iranian government statement on the events was found."
+  },
+  {
+   "id": "qin213bc",
+   "title": "The burning of the books and the killing of the scholars",
+   "region": "Asia",
+   "where": "Xianyang, Shaanxi, China: the pin marks the area of the Qin capital, where the banquet of 213 BC was held and where Sima Qian places the killing of the scholars in 212 BC",
+   "lat": 34.38,
+   "lon": 108.8,
+   "from": -213,
+   "to": -206,
+   "themes": [
+    "Protest and dissent",
+    "Massacre",
+    "Forced labour"
+   ],
+   "facts": [
+    [
+     "Britannica summarises the order of 213 BC as follows: on the suggestion of the minister Li Si, the Qin ruler Shihuangdi had all books burned that did not deal with agriculture, medicine or prognostication; the historical records of Qin and books in the imperial library were exempted.",
+     "https://www.britannica.com/topic/burning-of-the-books"
+    ],
+    [
+     "Sima Qian's Basic Annals of the First Emperor place the proposal at a banquet in the palace at Xianyang in the emperor's 34th year (213 BC), after the scholar Chunyu Yue of Qi argued that the emperor should, like the Yin and Zhou kings, give fiefs to his sons and brothers; the emperor put the question to deliberation.",
+     "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    ],
+    [
+     "In the decree as Sima Qian records it, people who discussed the Odes and the Documents together were to be put to death and their bodies exposed in the market place, those who used antiquity to criticise the present were to be put to death with their kin, and anyone who had not burned their books thirty days after the edict was to be branded and sent to forced labour.",
+     "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    ],
+    [
+     "Sima Qian writes that in the next year (212 BC) the emperor, angered when the magicians Hou and Lu fled after criticising him, had the scholars at Xianyang interrogated; they accused one another, and the emperor himself picked out about 460 who had broken his prohibitions and had them all put to death at Xianyang, and he deported still more convicts to the frontier.",
+     "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    ],
+    [
+     "In the same account the emperor complained that the magicians he had employed to find a drug of immortality, among them Xu Fu (Siu Che), had spent sums counted in tens of thousands of coins without finding it; his eldest son Fusu objected to the punishment of the scholars and was sent north to watch over the general Meng Tian.",
+     "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    ],
+    [
+     "Britannica's history of the Qin says that hundreds of intellectuals were massacred for criticising the emperor's policies, and also that some of the accusations made against him by historians, such as the burning of books and the indiscriminate massacre of intellectuals, are perhaps exaggerated.",
+     "https://www.britannica.com/place/China/The-Qin-empire-221-207-bce"
+    ],
+    [
+     "Sima Qian records that when Xiang Yu entered Xianyang at the end of the Qin he put its inhabitants to the sword, killed Ziying, the Qin king who had surrendered, and set fire to the Qin palaces, which burned for three months.",
+     "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    ],
+    [
+     "Li Si's ban on teaching history and the burning of the books earned him lasting condemnation from later Confucian scholars; after the emperor's death in 210 BC he joined the eunuch Zhao Gao's plot over the succession, and Zhao Gao later had him executed (208 BC).",
+     "https://www.britannica.com/biography/Li-Si"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "Votre sujet a entendu dire que les règnes des Yn et des Tcheou avaient duré plus de mille années; (ces souverains) avaient donné des fiefs à leurs fils, à leurs frères cadets et à leurs sujets de distinction pour s'en faire des branches et des appuis; maintenant Votre Majesté possède tout l'intérieur des mers tandis que ses fils et ses frères cadets sont de simples particuliers; s'il y avait tout à coup des sujets qui fissent comme T'ien Tch'ang ou les six hauts dignitaires, vous n'auriez aucun aide qui pût vous porter secours.",
+     "who": "Chunyu Yue (Choen-yu Yue), a scholar 'of vast learning' from Qi, speaking at the emperor's banquet, as recorded by Sima Qian, a Han court historian writing about a century later under the dynasty that replaced Qin, whose account is hostile to Qin; quoted in Édouard Chavannes's French translation of 1897. Plain gloss: your servant has heard that the Yin and Zhou reigned for more than a thousand years and gave fiefs to their sons, younger brothers and distinguished subjects to be their branches and supports; now Your Majesty holds everything within the seas while your sons and brothers are private men; if ministers suddenly acted as Tian Chang did [in Qi] or the six high dignitaries [of Jin], you would have no helper to come to your rescue",
+     "date": "213 BC (written about 100–90 BC)",
+     "doc": "Sima Qian, Shiji ch. 6, Basic Annals of Qin Shihuang, 34th year; Chavannes, Les Mémoires historiques de Se-ma Ts'ien, vol. 2 (1897), p. 170",
+     "url": "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt",
+     "lic": "Public domain (Chavannes's French translation, Paris: Ernest Leroux, 1897). Wording from the archive.org OCR text, OCR errors corrected to the printed reading as listed in the log"
+    },
+    {
+     "text": "Che-hoang est un homme qui a reçu du Ciel un naturel violent, cruel et despotique; il a supprimé les seigneurs et réuni tout l'empire ; ses desseins ont réussi, ses désirs ont été suivis ; il estime que depuis l'antiquité personne ne l'a jamais égalé.",
+     "who": "Master Hou and Master Lu (Hou Sheng and Lu Sheng), magicians employed at court to seek the drug of immortality, plotting together before they fled, as recorded by Sima Qian, a Han court historian writing about a century later under the dynasty that replaced Qin, whose account is hostile to Qin; quoted in Édouard Chavannes's French translation of 1897. Their flight is what Sima Qian says set off the killing of the scholars; he does not say what became of them. Plain gloss: Shihuang is a man to whom Heaven gave a violent, cruel and despotic nature; he has suppressed the feudal lords and united the whole empire; his plans have succeeded and his wishes been obeyed; he thinks no one since antiquity has ever equalled him",
+     "date": "212 BC (written about 100–90 BC)",
+     "doc": "Shiji ch. 6, 35th year; Chavannes, vol. 2 (1897), p. 179",
+     "url": "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt",
+     "lic": "Public domain (Chavannes's French translation, Paris: Ernest Leroux, 1897). Wording from the archive.org OCR text, OCR errors corrected to the printed reading as listed in the log"
+    }
+   ],
+   "witness": [
+    {
+     "text": "L'empire vient à peine d'être pacifié; les Têtes-noires des régions éloignées ne sont pas encore réunies à nous. Les lettrés parlent tous de K'ong-tse et le prennent pour règle; or maintenant Votre Majesté les enchaîne tous par des lois sévères. Votre sujet craint que l'empire ne soit pas calme; que Votre Majesté y fasse attention.",
+     "who": "Fusu (Fou-sou), the emperor's eldest son, objecting at court to the punishment of the scholars, as recorded by Sima Qian, a Han court historian writing about a century later under the dynasty that replaced Qin, whose account is hostile to Qin; quoted in Édouard Chavannes's French translation of 1897, vol. 2, p. 182; he was sent north to the frontier for it. Plain gloss: the empire has only just been pacified and the black-haired people of distant regions are not yet won over; the scholars all speak of Confucius and take him as their rule, and now Your Majesty binds them all with harsh laws; your servant fears the empire will not be at peace; may Your Majesty take heed",
+     "date": "212 BC (written about 100–90 BC)",
+     "url": "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    },
+    {
+     "text": "The calamity inflicted on the ancient Books of China by the House of Ch‘in could not have approached to anything like a complete destruction of them. There would be no occasion for the scholars of the Han dynasty, in regard to the bulk of their ancient literature, to undertake more than the work of recension and editing.",
+     "who": "James Legge, Scottish missionary and translator of the Confucian classics, The Chinese Classics, vol. 1, 2nd ed. (Oxford: Clarendon Press, 1893), Prolegomena, ch. I, section II, paragraph 8 (p. 10)",
+     "date": "1893",
+     "url": "https://archive.org/stream/chineseclassics01legg/chineseclassics01legg_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "Dans leurs propos, (les lettrés) parlent tous de l'antiquité afin de dénigrer le temps présent; ils colorent des faussetés afin de mettre la confusion dans ce qui est réel : ces hommes font valoir l'excellence de ce qu'ils ont appris dans leur études privées afin de dénigrer ce qu'a institué Votre Majesté.",
+     "who": "Li Si, chief minister (conseiller) of Qin, giving his reasons to the emperor, as recorded by Sima Qian (Shiji ch. 6), Chavannes's French translation of 1897, vol. 2, p. 172. Plain gloss: in their talk the scholars all speak of antiquity in order to disparage the present; they dress up falsehoods to confuse what is real; they extol what they have learned in their private studies in order to disparage what Your Majesty has instituted",
+     "date": "213 BC",
+     "url": "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    },
+    {
+     "text": "Votre sujet propose que les histoires officielles, à l'exception des Mémoires de Ts'in, soient toutes brûlées; sauf les personnes qui ont la charge de lettrés au vaste savoir, ceux qui dans l'empire se permettent de cacher le Che (king), le Chou (king), ou les discours des Cent écoles, devront tous aller auprès des autorités locales civiles et militaires pour qu'elles les brûlent.",
+     "who": "Li Si's proposal, approved by the emperor ('Approuvé'), as recorded by Sima Qian (Shiji ch. 6), Chavannes's French translation of 1897, vol. 2, pp. 172–173. Plain gloss: your servant proposes that the official histories, except the records of Qin, all be burned; that, apart from those holding office as scholars of vast learning, everyone in the empire who keeps the Odes, the Documents or the sayings of the Hundred Schools must take them to the local civil and military authorities to be burned [the decree goes on to set the death penalty for discussing the Odes and Documents and for using antiquity to criticise the present]",
+     "date": "213 BC",
+     "url": "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    },
+    {
+     "text": "Auparavant, j'ai recueilli les livres de l'empire et, ceux qui étaient inutiles, je les ai tous supprimés. J'ai appelé de partout une grande multitude de lettrés, de magiciens et de savants ; je me proposais par là de faire fleurir une grande paix ; les magiciens, j'ai voulu les choisir afin qu'ils recherchassent la drogue merveilleuse.",
+     "who": "Qin Shihuang, the First Emperor, angered at the flight of Hou and Lu, just before he ordered the scholars of Xianyang interrogated, as recorded by Sima Qian (Shiji ch. 6), Chavannes's French translation of 1897, vol. 2, p. 180. Plain gloss: earlier I gathered the books of the empire and suppressed all those that were useless; I summoned a great crowd of scholars, magicians and learned men from everywhere, meaning by this to make a great peace flourish; the magicians I chose so that they would seek the wonderful drug",
+     "date": "212 BC",
+     "url": "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    }
+   ],
+   "disputed": [
+    [
+     "Buried alive, or killed? The traditional phrase 'burning the books and burying the scholars' reads the verb keng (坑, 'pit') in Sima Qian's sentence as burying alive, and Herbert Giles's English rendering, quoted in Chavannes's note, said the scholars were 'all buried alive at Hsien-yang' (vol. 2, p. 181 n. 2). Ulrich Neininger (1983) points out that Sima Qian uses the same word elsewhere to mean 'to kill', and that the sense 'bury alive' became common only later. Chavannes (1897) had already rendered it simply as 'il les fit tous périr' (he had them all put to death), and in a footnote he states that no text he knows of allows 坑 to be translated as 'bury alive' (vol. 2, p. 182 n. 1, referring back to p. 119 n. 3, where he rejects Legge's 'buried alive in pits').",
+     [
+      "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars",
+      "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt",
+      "https://archive.org/details/lesmmoireshisto01chgoog/page/n197/mode/1up"
+     ]
+    ],
+    [
+     "Did it happen as told? Sima Qian, writing a century later for the Han, is the first source for the killing of the scholars; no earlier text mentions it, and later writers added to it (Wei Hong in the 2nd century AD added another 700 victims). Legge (1893) observed that Chinese critics and historians had made no attempt to discredit the record, though some questioned how much literature was lost. Neininger reads the story as the origin of a Confucian martyrs' legend, and Li Kaiyuan (2010) calls it a pseudo-history built from a real book-burning and invented executions. Britannica both states that hundreds of intellectuals were massacred and calls the burning of books and the indiscriminate massacre of intellectuals perhaps exaggerated. Modern historians doubt the details of the story; that Qin gathered and destroyed many works is agreed.",
+     [
+      "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars",
+      "https://archive.org/stream/chineseclassics01legg/chineseclassics01legg_djvu.txt",
+      "https://www.britannica.com/place/China/The-Qin-empire-221-207-bce"
+     ]
+    ],
+    [
+     "How much was lost? The decree itself exempted the books held by the official scholars, the Qin records, and books on medicine, divination and agriculture. Legge (1893) judged that the destruction was far from complete, and Martin Kern (2010) notes that Qin and early Han writings often cite the Classics, which would not have been possible if they had all been burned. Legge also argued that when Xiang Yu sacked the Qin capital in 206 BC and the palaces burned for three months, as Sima Qian records, the fire must have destroyed the official scholars' copies as surely as the edict had destroyed the people's; Michael Nylan (2001), as summarised on Wikipedia, likewise notes that many books were undoubtedly lost when the Qin palace was razed. Britannica, by contrast, says most copies of the Confucian classics were destroyed under the Qin and had to be replaced from memory under the Han.",
+     [
+      "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars",
+      "https://archive.org/stream/chineseclassics01legg/chineseclassics01legg_djvu.txt",
+      "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt",
+      "https://www.britannica.com/topic/burning-of-the-books"
+     ]
+    ],
+    [
+     "Which books, and whose? The decree names the Odes, the Documents, the histories of other states and 'the Hundred Schools'. Later tradition called it an attack on Confucians; Nylan notes that these texts were labelled 'Confucian' only after the Han founding, and Jens Østergård Petersen (1995) has studied what 'the Hundred Schools' meant in early sources. Chavannes (1897) noted that the 'scholars' put to death in 212 BC were not only disciples of Confucius but more particularly adepts of the magical arts (vol. 2, p. 181 n. 1).",
+     [
+      "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars",
+      "https://www.monumenta-serica.de/monumenta-serica/publications/journal/Catolog/Volume-XLIII-1995.php",
+      "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+     ]
+    ]
+   ],
+   "blind": "Every voice in this card reaches us through one man: Sima Qian, a Han court historian who wrote about a century after the events, for the dynasty that overthrew Qin. The scholars and magicians speak only in the speeches he gives them, the minister and emperor only in the words he records for them, and the roughly 460 people put to death are a number, not names. No Qin document about the decree or the killings has been found. The people who handed in their books, or were branded and sent to forced labour for keeping them, left no record at all.",
+   "reading": [
+    [
+     "Sima Qian, Les Mémoires historiques de Se-ma Ts'ien, tr. Édouard Chavannes, vol. 2 (Paris, 1897), ch. 6, archive.org",
+     "https://archive.org/stream/lesmmoireshisto01chgoog/lesmmoireshisto01chgoog_djvu.txt"
+    ],
+    [
+     "James Legge, The Chinese Classics, vol. 1, 2nd ed. (Oxford, 1893), Prolegomena ch. I, archive.org",
+     "https://archive.org/stream/chineseclassics01legg/chineseclassics01legg_djvu.txt"
+    ],
+    [
+     "'Burning of the books', Encyclopaedia Britannica",
+     "https://www.britannica.com/topic/burning-of-the-books"
+    ],
+    [
+     "'The Qin empire (221–207 BCE)', in 'China', Encyclopaedia Britannica",
+     "https://www.britannica.com/place/China/The-Qin-empire-221-207-bce"
+    ],
+    [
+     "Jens Østergård Petersen, 'Which Books Did the First Emperor of Ch'in Burn? On the Meaning of Pai Chia in Early Chinese Sources', Monumenta Serica 43 (1995), pp. 1–52 (contents page)",
+     "https://www.monumenta-serica.de/monumenta-serica/publications/journal/Catolog/Volume-XLIII-1995.php"
+    ],
+    [
+     "'Burning of books and burying of scholars', Wikipedia (summary of the modern debate, with references to Neininger, Nylan and Kern)",
+     "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars"
+    ]
+   ],
+   "warn": "All quotations except Legge's are Chavannes's French of 1897, and the glosses in 'who' are the site's plain summaries, not translations. Chavannes uses the French transliteration of his day (Che-hoang = Shihuang, Li Se = Li Si, Choen-yu Yue = Chunyu Yue, Hien-yang = Xianyang, Che (king) and Chou (king) = the Odes and the Documents). The wording comes from the scanned OCR text of the archive.org copy and has been corrected to what the printed page reads; it has been checked against the page images of the printed edition. The speeches are Sima Qian's, not transcripts: he wrote them a century later, under the dynasty that overthrew Qin.",
+   "note": "Research in progress: the Chinese original (史記 卷六) on zh.wikisource could not be reached during research, so the Chinese text is not quoted; Li Si's biography (Shiji ch. 87), which repeats the memorial, was not checked. Neininger (1983), Nylan (2001), Kern (2010) and Li Kaiyuan (2010) are described from the Wikipedia summary, not read directly; Neininger's 'Confucian martyrs' legend' reading rests on the title of his chapter as listed there. Sima Qian's remark on the surviving Qin records (Shiji ch. 15) was not checked, so the card says nothing about their fate."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
