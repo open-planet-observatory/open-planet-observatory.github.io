@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-30",
+ "built": "2026-12-04",
  "stories": [
   {
    "id": "cherokee",
@@ -10673,7 +10673,7 @@
   },
   {
    "id": "merv1221",
-   "title": "The Mongol destruction of Merv and Nishapur",
+   "title": "The Mongol conquest of Khorasan: Merv, Nishapur and Nesa",
    "region": "Asia",
    "where": "Khorasan, the eastern province of the Khwarazmian empire (today Turkmenistan, northeastern Iran and northern Afghanistan); pin: the ruins of Merv near Mary, Turkmenistan. Nishapur (Neyshabur) lies in northeastern Iran, west of Mashhad",
    "lat": 37.66,
@@ -11002,6 +11002,602 @@
    ],
    "warn": "All quotations except Legge's are Chavannes's French of 1897, and the glosses in 'who' are the site's plain summaries, not translations. Chavannes uses the French transliteration of his day (Che-hoang = Shihuang, Li Se = Li Si, Choen-yu Yue = Chunyu Yue, Hien-yang = Xianyang, Che (king) and Chou (king) = the Odes and the Documents). The wording comes from the scanned OCR text of the archive.org copy and has been corrected to what the printed page reads; it has been checked against the page images of the printed edition. The speeches are Sima Qian's, not transcripts: he wrote them a century later, under the dynasty that overthrew Qin.",
    "note": "Research in progress: the Chinese original (史記 卷六) on zh.wikisource could not be reached during research, so the Chinese text is not quoted; Li Si's biography (Shiji ch. 87), which repeats the memorial, was not checked. Neininger (1983), Nylan (2001), Kern (2010) and Li Kaiyuan (2010) are described from the Wikipedia summary, not read directly; Neininger's 'Confucian martyrs' legend' reading rests on the title of his chapter as listed there. Sima Qian's remark on the surviving Qin records (Shiji ch. 15) was not checked, so the card says nothing about their fate."
+  },
+  {
+   "id": "dersim1937",
+   "title": "Dersim 1937–38: the Tunceli campaign",
+   "region": "Middle East",
+   "where": "Dersim, renamed Tunceli province in eastern Turkey; the pin marks the town of Tunceli (Kalan), the provincial centre",
+   "lat": 39.108,
+   "lon": 39.548,
+   "from": 1935,
+   "to": 1938,
+   "themes": [
+    "Massacre",
+    "Removal and dispossession",
+    "Uprising"
+   ],
+   "facts": [
+    [
+     "Law No. 2884 of 25 December 1935, printed in the Resmî Gazete of 2 January 1936, placed the new Tunceli province under a governor who was also a military commander; it let him move the province's inhabitants and their families from one place to another inside the province, bar them from living in certain places, and order death sentences carried out if he saw no need to defer them (articles 31 and 33).",
+     "https://www.resmigazete.gov.tr/arsiv/3195.pdf"
+    ],
+    [
+     "The historian Hans-Lukas Kieser writes that official estimates of the 1930s put Dersim's population near 80,000; its people were Alevis who venerated Ali and rejected Sharia law, and their first languages were Zaza or Kurmanji, not Turkish. The 1935 law gave the governor-commander, Abdullah Alpdoğan, power to carry out death sentences without a vote of parliament; it was repealed in 1947 and the state of emergency was lifted in 1948.",
+     "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html"
+    ],
+    [
+     "Kieser writes that the campaign followed tribal attacks on new infrastructure at Pah and on a police station at Sin on the nights of 20/21 and 26/27 March 1937, that the Council of Ministers secretly decided on the attack on 4 May 1937, and that Atatürk stood personally behind it. He also records violence from within Dersim: in July 1937 the rebel leader Alişer and his wife were killed by their own people, and in early 1938 Dersimi groups resumed attacks on the security forces.",
+     "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html"
+    ],
+    [
+     "The Dersim leader Seyid Rıza, born about 1863, was hanged at Elazığ on 15 November 1937 after a trial of two weeks; he was buried in secret and his grave is unknown.",
+     "https://en.wikipedia.org/wiki/Seyid_Riza"
+    ],
+    [
+     "Kieser writes that the 1938 operation, from 10 August to early September, killed many thousands of men, women and children, including members of tribes that had cooperated with the government, and that on 6 August 1938 the Council of Ministers ordered 5,000 to 7,000 Dersimis removed from the prohibited zones to the west; an unpublished report of Alpdoğan's Inspectorate gives 13,160 civilian dead and 11,818 deportees.",
+     "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html"
+    ],
+    [
+     "Kieser cites the account of İhsan Sabri Çağlayangil, then a Turkish official, that the army used poison gas to kill people who hid in caves, and writes that an intent of forcibly transferring children of the group to another group, an act named in the UN Genocide Convention, is manifest and well documented.",
+     "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html"
+    ],
+    [
+     "On 23 November 2011 Prime Minister Recep Tayyip Erdoğan, speaking to members of his party in televised remarks, said that if it was necessary to apologise on behalf of the state he was apologising, called Dersim one of the most tragic events of Turkey's recent history and, citing documents of the time, said 13,800 people were killed and about 11,600 exiled; he blamed the Republican People's Party (CHP), which ruled the one-party state then.",
+     "https://www.aljazeera.com/news/2011/11/24/erdogan-apologises-to-kurds-for-mass-killing"
+    ],
+    [
+     "In March 2026 the European Court of Human Rights declared inadmissible, as falling before Turkey accepted the Convention, a complaint by the half-brother and cousin of two girls aged about four and six who disappeared in 1938 during the Tunceli operations; the family said the children had been taken to a military base and given for adoption to an officer's family, and their fate was never clarified.",
+     "https://hudoc.echr.coe.int/eng?i=001-249992"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "The applicant alleges that in 1939 his father learned that the children had been taken to a military base in the Ovacık Region during the military operations in question, had subsequently been sent out of the region, and had been placed for adoption with the family of a military officer.",
+     "who": "European Court of Human Rights, decision of 24 March 2026, application no. 21470/13, paragraph 3, summarising a family's account of two girls who disappeared in 1938 (the Court declared the case inadmissible because the events came before Turkey accepted the Convention, and made no finding on the facts)",
+     "date": "24 March 2026",
+     "url": "https://hudoc.echr.coe.int/eng?i=001-249992"
+    },
+    {
+     "text": "Benim memleketim, yani eski ismi Dersim, yeni ismi Tunceli olan, burada ciddi olaylar olmuştur. Yani benim, işte, eşimin dedesi de maalesef, hareket bittikten sonra, oradaki bir komutan getirmiş, kesmiştir. Yani bunları biliyoruz, ama burada çok da aşiretler arası kavga var. Getirmiş, para vermişlerdir oradaki komutanlara, onlara, birtakım insanları haksız öldürmüşlerdir. Yani çok büyük vahşet olmuş.",
+     "who": "Kamer Genç (1940–2016), member of parliament for Tunceli (Dersim), speaking in the Turkish Grand National Assembly on a motion to investigate 1937–38 (TBMM Genel Kurul, Yasama Yılı 2, Birleşim 25; official record of the Turkish parliament, quoted briefly with credit). He was born after the events and speaks of his wife's family and of what is known locally, not of events he saw. Plain gloss: my homeland, the old name Dersim, the new name Tunceli, serious events took place there; my wife's grandfather, unfortunately, after the operation was over, a commander there had him brought and killed him; we know these things, but there was also much fighting between the tribes there; [some] brought [them], paid the commanders there, and had some people killed unjustly; it was a very great savagery",
+     "date": "29 November 2011",
+     "url": "https://tbmm.gov.tr/Milletvekili/UyeGenelKurulKonusmalariDetay?eid=20431"
+    }
+   ],
+   "official": [
+    {
+     "text": "Vali ve kumandan emniyet ve asayiş noktasından lüzumlu görürse vilâyet halkından olan ferdleri ve aileleri vilâyet içinde bir yerden diğer yere nakletmeğe ve bu gibilerin vilâyet içinde oturmalarını menetmeğe salâhiyetlidir.",
+     "who": "Law No. 2884 on the administration of Tunceli province, article 31 (Resmî Gazete no. 3195, p. 5893). Plain gloss: if the governor and commander finds it necessary for security and public order, he is empowered to move individuals of the province's population and their families from one place to another within the province and to forbid such persons from living in [places] within the province",
+     "date": "25 December 1935 (published 2 January 1936)",
+     "url": "https://www.resmigazete.gov.tr/arsiv/3195.pdf"
+    },
+    {
+     "text": "Milletimizin lâyik olduğu yüksek medeniyet ve refah seviyesine varmasını alıkoyabilecek hiç bir engel düşünmeğe yer bırakılmadığını ve bırakılmayacağını huzurunuzda söylemekle bahtiyarım (Bravo sesleri, alkışlar). Tuncelindeki icraatımız neticeleri, bu hakikatin yakin ifadesidir.",
+     "who": "President Kemal Atatürk, speech opening the new session of the Grand National Assembly, two weeks before Seyid Rıza was hanged (TBMM Zabıt Ceridesi, Devre V, İçtima 3, Birinci inikad, p. 3). Plain gloss: I am happy to say before you that no room has been left, nor will be left, for thinking of any obstacle that could hold our nation back from the high level of civilisation and prosperity it deserves (cries of bravo, applause); the results of our actions in Tunceli are a sure expression of this truth ('yakin' as printed; read either as yakîn, 'certain', or yakın, 'close')",
+     "date": "1 November 1937",
+     "url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d05/c020/tbmm05020001.pdf"
+    }
+   ],
+   "today": {
+    "text": "Değerli milletvekilleri, Dersim yakın tarihimizdeki en acı, en trajik olaylardan biridir. Dersim aydınlatılmayı, cesaretle sorgulanmayı bekleyen bir faciadır.",
+    "who": "Not a government statement: Yılmaz Tunç, member for Bartın of the governing AK Party, speaking in the Turkish Grand National Assembly against the motion to set up a separate parliamentary inquiry into Dersim; he spoke as a party member of parliament, not for the government; the record notes applause from the AK Party benches. Plain gloss: Dear members, Dersim is one of the most painful, most tragic events of our recent history. Dersim is a disaster waiting to be brought to light and courageously questioned",
+    "date": "29 November 2011",
+    "url": "https://www.tbmm.gov.tr/milletvekili/UyeGenelKurulKonusmalariDetay?eid=20430"
+   },
+   "disputed": [
+    [
+     "Massacre, ethnocide or genocide? The sociologist İsmail Beşikçi called it genocide in 1990; Martin van Bruinessen proposed 'ethnocide', because the aim was resettlement and suppression rather than extermination; Kieser writes that the intent described in the UN Genocide Convention is manifest and that Beşikçi's position may be supported, while noting a restrictive usage that keeps the word for other cases. In February 2011 the Hozat public prosecutor dropped a complaint brought by an elderly survivor who said he had lost both parents and five siblings in 1938, ruling that genocide had not been committed because it requires planned, systematic action, that the suppression was limited to armed insurgents, and that any killings were time-barred. Erdoğan used the word 'massacre' in 2009 and apologised in 2011; CHP figures condemned the apology. There is no scholarly consensus on the word genocide.",
+     [
+      "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html",
+      "https://en.wikipedia.org/wiki/Dersim_massacre",
+      "https://bianet.org/english/minorities/128575-trial-on-dersim-massacre-closed-by-prescription",
+      "https://hurriyetdailynews.com/first-official-apology-for-killings-in-dersim-7663"
+     ]
+    ],
+    [
+     "How many died? The Inspectorate's unpublished report gives 13,160 civilian dead and Erdoğan in 2011 cited about 13,800 for 1936–39 from a document of the time; Kieser thinks deaths were likely considerably higher than 10,000 and calls a figure of 40,000 implausibly high. Wikipedia reports a contemporary British estimate of 40,000 (which David McDowall thought possibly exaggerated), about 30,000 from Christian Gerlach, 46,000–63,000 from Dilşa Deniz and 32,000–70,000 from Annika Törne, and 7,594 suggested by Lundgren.",
+     [
+      "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html",
+      "https://www.aljazeera.com/news/2011/11/24/erdogan-apologises-to-kurds-for-mass-killing",
+      "https://en.wikipedia.org/wiki/Dersim_massacre"
+     ]
+    ],
+    [
+     "Rebellion or planned operation, and who ordered it? The Turkish army's official history (Reşat Halli, 1972) counts the dead of August 1938 as 'bandits', and the Hozat prosecutor in 2011 said force was used only against armed insurgents. Erdoğan said in 2011 that the killings were planned in advance with pretexts tailored to them, and Mehmet Metiner, member for Adıyaman, applauded from the AK Party benches, told parliament on 29 November 2011 that there was no rebellion in Dersim but a terrible savagery. Kieser records real attacks by Dersim tribes in 1937 and 1938, and writes that the Council of Ministers decided the operation in secret with Atatürk personally behind it; Erdoğan placed the responsibility on the one-party CHP government.",
+     [
+      "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html",
+      "https://hurriyetdailynews.com/first-official-apology-for-killings-in-dersim-7663",
+      "https://tbmm.gov.tr/milletvekili/UyeGenelKurulKonusmalariDetay?eid=20432",
+      "https://bianet.org/english/minorities/128575-trial-on-dersim-massacre-closed-by-prescription"
+     ]
+    ],
+    [
+     "Did Seyid Rıza write the 1937 appeal abroad? Kieser writes that Seyid Rıza sent a despairing letter to the League of Nations and to the British, French and US foreign ministries, and that none replied. İbrahim Bozkurt (2023) argues from archival documents that the letters were written and sent by Nuri Dersimi without Seyid Rıza's knowledge; Wikipedia cites an Interior Ministry document of 18 October 1937 saying a man named Yusuf wrote and signed it in Syria. The question is open.",
+     [
+      "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html",
+      "https://doaj.org/article/314c35ca4d9547bba23a2efcdbba65a3",
+      "https://en.wikipedia.org/wiki/Seyid_Riza"
+     ]
+    ]
+   ],
+   "blind": "The law, the president, the army's history, the prosecutor and the parliament of 2011 all speak in this record. No one who lived through 1937–38 speaks here in their own words. The people of Dersim reach the record only late and at second hand: a member of parliament speaking of his wife's grandfather seventy years on, and a family's account summarised by a European court in 2026. Seyid Rıza's own words survive only through a Turkish official's later memoir and a letter whose authorship is disputed; the testimony of survivors recorded since the 1980s, and the Zaza and Kurmanji oral laments of Dersim, are in copyrighted books and films, and the army's own archive remains closed. Women and children, who the sources say were among the dead and the deported, do not speak here at all.",
+   "reading": [
+    [
+     "Hans-Lukas Kieser, 'Dersim Massacre, 1937–1938' (Mass Violence and Resistance, Sciences Po, 2011)",
+     "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html"
+    ],
+    [
+     "Resmî Gazete, 2 January 1936, no. 3195: Law No. 2884 on the administration of Tunceli province (Turkish government)",
+     "https://www.resmigazete.gov.tr/arsiv/3195.pdf"
+    ],
+    [
+     "TBMM plenary debate on a Dersim inquiry, 29 November 2011: speech of Kamer Genç (Turkish Grand National Assembly)",
+     "https://tbmm.gov.tr/Milletvekili/UyeGenelKurulKonusmalariDetay?eid=20431"
+    ],
+    [
+     "European Court of Human Rights, decision of 24 March 2026, application no. 21470/13 (HUDOC)",
+     "https://hudoc.echr.coe.int/eng?i=001-249992"
+    ],
+    [
+     "İbrahim Bozkurt, on whether Seyit Rıza asked the League of Nations and the United Kingdom for help (Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi, 2023)",
+     "https://doaj.org/article/314c35ca4d9547bba23a2efcdbba65a3"
+    ],
+    [
+     "'Trial on Dersim Massacre Closed by Prescription' (bianet, 15 March 2011)",
+     "https://bianet.org/english/minorities/128575-trial-on-dersim-massacre-closed-by-prescription"
+    ]
+   ],
+   "warn": "All quotations are in Turkish, quoted as printed; the glosses in 'who' are the site's plain summaries, not translations. Atatürk's 1937 words were checked against the page image of the parliamentary record (printed p. 3); the text layer of the scan loses Turkish letters (it reads 'Tuncelindeki icraatnniz'), and the quotation follows the printed page, including its spellings 'lâyik' and 'yakin'. The theme 'Genocide' is not used: whether Dersim was genocide is a live scholarly and legal dispute (Beşikçi, Törne and Deniz say yes; van Bruinessen says ethnocide; a Turkish prosecutor said no), so the card uses 'Massacre', the word Prime Minister Erdoğan himself used in a November 2009 speech, as Kieser records. Kamer Genç, placed among the outside witnesses because he was born after the events, speaks of his wife's family and of tribal feuds that, he says, led some people to pay commanders to kill others; his account is family memory, not first-hand. Kieser's narrative leans on memoirs such as Çağlayangil's (a Turkish official later foreign minister) and on soldiers' testimony gathered decades later. Sources differ on Seyid Rıza's end: Kieser says he surrendered at Erzincan on 10 September 1937 and was executed with his son; Wikipedia says he was arrested on 12 September on his way to talks and does not confirm his son's execution.",
+   "note": "Research in progress: no words of a 1937–38 survivor were found in a source this site may quote, so 'In their own words' is empty. Missing: Seyid Rıza's own words (his reported last words come only from the copyrighted memoir of İhsan Sabri Çağlayangil, and the text of the 1937 appeal sent abroad in his name, UK National Archives FO 371, was not found in any public-domain or government printing); and survivors' testimony in a government or court record (the oral histories gathered since the 1990s are in copyright; the Hozat prosecutor's 2011 decision on a survivor's complaint and the 4 May 1937 Council of Ministers decision were not found as official online texts). Erdoğan's 23 November 2011 speech was given at a party meeting and no government-hosted transcript was found, so 'Today' quotes a member of parliament. The famous line attributed to Atatürk's 1 November 1936 speech calling Dersim the most important internal problem was not found in the parliament's record of that speech."
+  },
+  {
+   "id": "anfal1988",
+   "title": "The Anfal campaign",
+   "region": "Middle East",
+   "where": "Iraqi Kurdistan (northern Iraq); pin: Halabja, gassed on 16 March 1988 during, but apart from, the Anfal stages. The Anfal operations themselves covered Germian, Qara Dagh, the Lesser Zab valley, Badinan and other rural areas",
+   "lat": 35.18,
+   "lon": 45.99,
+   "from": 1987,
+   "to": 1988,
+   "themes": [
+    "Genocide",
+    "Massacre",
+    "Removal and dispossession",
+    "Detention and torture",
+    "War"
+   ],
+   "facts": [
+    [
+     "From 29 March 1987 to 23 April 1989 Ali Hassan al-Majid, Saddam Hussein's cousin and secretary general of the Ba'ath Party's Northern Bureau, held powers in northern Iraq that Human Rights Watch describes as equivalent to those of the President himself.",
+     "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm"
+    ],
+    [
+     "On 20 June 1987 al-Majid issued directive 4008 on the 'prohibited' rural areas: according to the Iraqi High Tribunal's trial judgment (in an English translation published by Equipo Nizkor, translator not named), it banned movement in and out of the villages and farming and herding there, allowed unrestricted shooting and strikes by artillery, helicopters and aircraft, and ordered that people aged 15 to 70 who were captured be executed after interrogation.",
+     "https://derechos.org/intlaw/doc/irqmajid1.html"
+    ],
+    [
+     "The Anfal campaign proper ran from 23 February to 6 September 1988 in eight stages, seven against areas held by the Patriotic Union of Kurdistan (PUK) and the last against areas of the Kurdistan Democratic Party (KDP); Human Rights Watch counts some 2,000 villages destroyed in the campaigns of 1987-89. Kurdish pro-government militias, the National Defence Battalions (jash), assisted in important auxiliary tasks, though some of their members saved lives.",
+     "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm"
+    ],
+    [
+     "Captured people were taken to holding sites such as Topzawa; men were sent in large groups to firing squads and none were released, women and children were moved to Dibs and elderly people to Nugra Salman, where hundreds died. Most of the women, children and elderly were released after the general amnesty for Kurds announced on 6 September 1988.",
+     "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm"
+    ],
+    [
+     "The Kurdish parties were armed opponents of the government allied with its wartime enemy: in October 1986 the PUK concluded a cooperation accord with Iran, which then brokered a unity agreement between the PUK and the KDP.",
+     "https://www.hrw.org/reports/1993/iraqanfal/ANFAL1.htm"
+    ],
+    [
+     "On 16 March 1988, after Iranian forces and PUK peshmerga had taken Halabja, Iraq attacked the town with chemical weapons; Human Rights Watch put the dead at more than 3,200 named victims, while Kurdish and Iranian sources gave 4,000 to 7,000.",
+     "https://www.hrw.org/reports/1993/iraqanfal/ANFAL3.htm"
+    ],
+    [
+     "Chemical attacks on villages in Badinan from 25 August 1988 drove tens of thousands of Kurds across the border into Turkey; a US Senate staff mission that interviewed them in September 1988 reported overwhelming evidence that Iraq had used chemical weapons on Kurdish civilians.",
+     "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf"
+    ],
+    [
+     "On 24 June 2007 the Iraqi High Tribunal, Second Criminal Court, sentenced al-Majid to death by hanging on counts of genocide and crimes against humanity in the Anfal case, and to prison terms on other counts, including ten years each for torture and for forced displacement as crimes against humanity (English translation published by Equipo Nizkor; translator not named).",
+     "https://derechos.org/intlaw/doc/irqmajid1.html"
+    ],
+    [
+     "On 4 September 2007 the tribunal's Appellate Chamber rejected the appeals and affirmed the trial decision. In the English translation on the same site, credited to the Regime Crimes Liaison Office (a US government office), it records that al-Majid denied using chemical weapons and said his recorded words about striking with chemical weapons were psychological warfare.",
+     "https://derechos.org/intlaw/doc/irqmajid2.html"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "My eyes do not work. I have trouble with my legs, and itching. At 6:20 in the morning, I was up. We had just woke up to have our breakfast. Six planes flew over our village and dropped 18 bombs. I saw 24 people die in front of my eyes. When I recovered a little, I got a scarf and put it over my nose and face. From my family, eight people died. From the village, 80 died, in open spaces. I wish you could provide a plane so I could show you the dead bodies.",
+     "who": "A Kurdish villager from Bergini, in the border area of Badinan, describing a gas attack of late August 1988, as recorded in English through an interpreter (a US consulate employee from Adana) by staff of the Senate Foreign Relations Committee (the speaker is named in the report; not named here). The Senate had just passed the committee's bill to sanction Iraq for chemical-weapons use, which the Reagan administration called premature; the United States was not a party to the Iran-Iraq war",
+     "date": "interviewed in Turkey, 12-15 September 1988 (attack of late August 1988; date not given)",
+     "doc": "US Senate Committee on Foreign Relations, staff report 'Chemical Weapons Use in Kurdistan: Iraq's Final Offensive' (Committee Print 100-148, October 1988), by Peter W. Galbraith and Christopher Van Hollen, Jr., who were in Turkey on 11-17 September 1988 and interviewed refugees in camps on 12-15 September with a translator from the US consulate in Adana, chapter III.B.1 'Accounts from Kurdish Refugees', entry 2, p. 15",
+     "url": "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf",
+     "lic": "Public domain (US Government work, Senate committee print, 1988). The words were spoken in Kurdish and are the interpreters' and staff's English"
+    },
+    {
+     "text": "On the 25th of August, at 6 a.m., Iraqi warplanes came to Amadiyah valley in the region of Zakho and dropped chemical weapons on four of our villages. They killed everything: animals, ladies, children. Young and old died from the weapons. We couldn't even bury them. The planes dropped bombs. They did not produce a big noise. A yellowish cloud was created and there was a smell of rotten parsley or onions. There were no wounds. People would breathe the smoke, then fall down and blood would come from their mouths.",
+     "who": "A Kurdish Pesh Merga (guerrilla) fighter from Dihok who said he had fought for 27 years, as recorded through an interpreter by US Senate committee staff (the speaker is named in the report; not named here)",
+     "date": "interviewed in Turkey, 12-15 September 1988 (on 25 August 1988)",
+     "doc": "US Senate Committee on Foreign Relations, staff report 'Chemical Weapons Use in Kurdistan: Iraq's Final Offensive' (Committee Print 100-148, October 1988), by Peter W. Galbraith and Christopher Van Hollen, Jr., who were in Turkey on 11-17 September 1988 and interviewed refugees in camps on 12-15 September with a translator from the US consulate in Adana, chapter III.B.1, entry 1, pp. 14-15",
+     "url": "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf",
+     "lic": "Public domain (US Government work, Senate committee print, 1988). English of the interpreters and staff"
+    },
+    {
+     "text": "On the 28th of August, around 1 or 2 p.m., I was standing on the mountain above Baze with the Pesh Merga. I saw soldiers machinegunning the women and children in the village. Bulldozers then pushed them into mass graves. I stayed until night and then escaped.",
+     "who": "A Kurdish refugee who was with Pesh Merga fighters above the village of Baze, as recorded through an interpreter by US Senate committee staff, who interviewed refugees in camps in Turkey (the speaker is named in the report; not named here). The report notes 'some minor discrepancies in the refugee accounts'",
+     "date": "interviewed in Turkey, 12-15 September 1988 (on 28 August 1988)",
+     "doc": "US Senate Committee on Foreign Relations, staff report 'Chemical Weapons Use in Kurdistan: Iraq's Final Offensive' (Committee Print 100-148, October 1988), by Peter W. Galbraith and Christopher Van Hollen, Jr., who were in Turkey on 11-17 September 1988 and interviewed refugees in camps on 12-15 September with a translator from the US consulate in Adana, chapter III.B.1, entry 6, p. 16",
+     "url": "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf",
+     "lic": "Public domain (US Government work, Senate committee print, 1988). English of the interpreters and staff"
+    }
+   ],
+   "witness": [
+    {
+     "text": "The Iraqis have not only used gas to ferret out fighters hiding in caves, they have used it indiscriminately against Kurdish villagers. The chemical massacre of Kurdish villagers in Halabja last March demonstrated the Iraqi's willingness to use chemical weapons not just as instruments of war, but as tools for mass murder. Indeed, the late August attacks were directed primarily against Kurdish villages, not the Pesh Merga camps.",
+     "who": "Peter W. Galbraith and Christopher Van Hollen, Jr., staff of the US Senate Committee on Foreign Relations, in the conclusion of their report 'Chemical Weapons Use in Kurdistan: Iraq's Final Offensive' (Committee Print 100-148, p. 33). The same report records that the offensive was 'intended to break the Kurdish insurgency'",
+     "date": "October 1988 (transmitted 21 September 1988)",
+     "url": "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf"
+    }
+   ],
+   "official": [
+    {
+     "text": "Condemns resolutely the use of chemical weapons in the conflict between the Islamic Republic of Iran and Iraq, in violation of obligations under the Protocol for the Prohibition of the Use in War of Asphyxiating, Poisonous or Other Gases, and of Bacteriological Methods of Warfare, signed at Geneva on 17 June 1925, and in defiance of its resolution 612 (1988);",
+     "who": "The UN Security Council, resolution 620 (1988), operative paragraph 1, adopted unanimously the day after the Badinan gas attacks began. It names neither state as the user and does not mention the Kurds; its preamble notes the experts' finding that use 'against Iranians' had become more intense and frequent. On the UN page a footnote number follows '1925'",
+     "date": "26 August 1988",
+     "url": "https://docs.un.org/en/S/RES/620(1988)"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? Human Rights Watch (Middle East Watch), working from survivor interviews and several tons of captured Iraqi documents, gave 50,000 'by the most conservative estimate, and possibly twice that number' for 1988. The Kurdistan Regional Government gives 182,000 civilian dead, noting the HRW estimate and saying later sources put the figure at 182,000 or more. No full count exists: most of the men taken were never found, and mass graves were still being opened after 2003.",
+     [
+      "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm",
+      "https://us.gov.krd/en/issues/anfal-campaign-and-kurdish-genocide"
+     ]
+    ],
+    [
+     "Who gassed Halabja? At the time Iraq's Foreign Minister Tariq Aziz called the loss of the town 'a regrettable thing' and said the Kurdish fighters there were 'traitors' who collaborated with 'the Iranian enemy', and a US Senate staff report of 1988 noted that 'subsequent reports alleged that both Iraq and Iran were responsible'. A preliminary US Defense Intelligence Agency study blamed Iran, and the former CIA analyst Stephen Pelletiere repeated the claim in 2003, arguing that the victims' blue colour pointed to a cyanide agent only Iran used. Human Rights Watch reported survivors' symptoms consistent with mustard gas and a nerve agent such as sarin, and its researcher Joost Hiltermann and the SIPRI analyst Jean Pascal Zanders answered that the colouring fit sarin, which Iraq held; an Iraqi court sentenced al-Majid to death for Halabja in January 2010. Few observers now question that Iraq gassed Halabja.",
+     [
+      "https://www.hrw.org/reports/1993/iraqanfal/ANFAL3.htm",
+      "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf",
+      "https://en.wikipedia.org/wiki/Halabja_massacre"
+     ]
+    ],
+    [
+     "Genocide or counter-insurgency? Human Rights Watch (1993) concluded that Iraq committed genocide, and the Iraqi High Tribunal convicted al-Majid of genocide in 2007, a verdict its Appellate Chamber affirmed (both judgments are known here in English translations; the trial judgment's translator is not named). Al-Majid's defence argued on appeal that this was a war along the Iran-Iraq border aimed at 'saboteurs', not at an ethnic group; in 1988 Iraq's foreign minister called the Kurdish fighters 'traitors' who collaborated with Iran, and the 1988 Senate staff report itself described the offensive as 'intended to break the Kurdish insurgency'. In the Netherlands the District Court of The Hague found in 2005, in the trial of the chemicals supplier Frans van Anraat, that the attacks had a genocidal character, but the Court of Appeal in 2007 held that there was insufficient evidence that the gas attacks were genocide, while noting 'powerful indications' of genocidal intent and upholding his conviction for complicity in war crimes.",
+     [
+      "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm",
+      "https://derechos.org/intlaw/doc/irqmajid1.html",
+      "https://derechos.org/intlaw/doc/irqmajid2.html",
+      "https://www.hrw.org/reports/1993/iraqanfal/ANFAL3.htm",
+      "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf",
+      "https://www.internationalcrimesdatabase.org/Case/178",
+      "https://opiniojuris.org/2007/05/19/dutch-court-concludes-anfal-campaign-wasnt-genocide/"
+     ]
+    ]
+   ],
+   "blind": "The voices here are those of Kurds who reached Turkey in the last days of the campaign, from the border district of Badinan, recorded in English by American officials through an interpreter in September 1988. The people of Germian, Qara Dagh and the Lesser Zab valley, where most of the disappeared came from, are not heard, nor are the men taken to the firing squads, almost none of whom survived. Women held at Dibs and old people at Nugra Salman speak in Human Rights Watch's interviews and in the Iraqi trial, but those records are under copyright or not shown to be quotable, and witnesses' names are redacted in the published English text. The Iraqi side is not quoted: the court's summaries of its orders and of al-Majid's defence are described in the site's own words, because the trial judgment's English translator is not named; the jash who served the regime and the Iranian forces at Halabja do not speak here at all. No current government text is quoted, because no stable one was found: the Kurdistan Regional Government page first chosen redirected to its home page when checked.",
+   "reading": [
+    [
+     "Middle East Watch (Human Rights Watch), Genocide in Iraq: The Anfal Campaign Against the Kurds (1993, hrw.org)",
+     "https://www.hrw.org/reports/1993/iraqanfal/"
+    ],
+    [
+     "Peter W. Galbraith and Christopher Van Hollen, Jr., Chemical Weapons Use in Kurdistan: Iraq's Final Offensive, US Senate Foreign Relations Committee staff report (1988, Kurdish Institute of Paris library)",
+     "https://bnk.institutkurde.org/images/pdf/Z1XMCF8YEB.pdf"
+    ],
+    [
+     "Iraqi High Tribunal, Anfal Campaign Case, trial judgment of 24 June 2007 (English, Equipo Nizkor)",
+     "https://derechos.org/intlaw/doc/irqmajid1.html"
+    ],
+    [
+     "Iraqi High Tribunal, Anfal Campaign Case, appeal judgment of 4 September 2007 (English, Equipo Nizkor)",
+     "https://derechos.org/intlaw/doc/irqmajid2.html"
+    ],
+    [
+     "Report of the UN Secretary-General's mission on chemical weapons in the Iran-Iraq conflict, S/19823 (14 April 1988, UN Digital Library)",
+     "https://digitallibrary.un.org/record/161012"
+    ],
+    [
+     "Kevin Jon Heller, 'Dutch Court Concludes Anfal Campaign Wasn't Genocide' (Opinio Juris, 2007)",
+     "https://opiniojuris.org/2007/05/19/dutch-court-concludes-anfal-campaign-wasnt-genocide/"
+    ]
+   ],
+   "warn": "The theme 'Genocide' is used because the Iraqi High Tribunal convicted al-Majid of genocide for Anfal (2007, affirmed on appeal) and Human Rights Watch concluded in 1993 that the regime committed genocide; a Dutch appeal court in 2007 found the evidence before it insufficient to call the gas attacks genocide, while noting 'powerful indications' of genocidal intent, so see What is disputed. The refugees' words are an English record made by American officials through an interpreter, not the speakers' own Kurdish; the printed report's scanned text has errors (it reads 'everjrthing', 'ani- mals' across a line and '1 could'), which are given here as the printed words 'everything', 'animals' and 'I could'. The refugees are named in the report but not here, since it is not known whether they are alive. The Iraqi High Tribunal was criticised by Human Rights Watch for fair-trial flaws. The 182,000 figure in What is disputed is the Kurdistan Regional Government's statement of its position.",
+   "note": "Research in progress: no survivor of the Germian or Qara Dagh operations, of the camps or of the firing squads is quoted, because the testimony read in the Anfal trial was not found in an open, checkable transcript with speakers who can be named, and Human Rights Watch's interviews are copyrighted. The Iraqi High Tribunal's judgments are not quoted: the trial judgment's English translation on Equipo Nizkor names no translator. No captured Iraqi order is quoted in its own words: directive SF/4008 is known here only through the court's summary and HRW's copyrighted translation. No stable current government text was quotable: the KRG Representation page 'Anfal Campaign and Kurdish Genocide' redirected to the site's home page when checked on 3 December 2026, though it served its text to another client the same day. Iraq's letters to the UN of 2 and 22 September 1988 (S/20169, S/20197), which may contain its denial, could not be opened. The UK House of Commons debate recognising the genocide (28 February 2013) could not be opened on hansard.parliament.uk. Al-Majid's execution date and the 2010 Halabja ruling rest on Wikipedia."
+  },
+  {
+   "id": "mendana1595",
+   "title": "Mendaña's fleet in the Marquesas, 1595",
+   "region": "Oceania",
+   "where": "Vaitahu Bay on Tahuata, French Polynesia, the anchorage the Spanish named Madre de Dios (the pin marks Vaitahu; the first encounter was off Fatu Hiva, to the south)",
+   "lat": -9.93,
+   "lon": -139.1,
+   "from": 1595,
+   "to": 1595,
+   "themes": [
+    "Massacre",
+    "Colonial rule"
+   ],
+   "facts": [
+    [
+     "On 9 April 1595 four ships left Callao in Peru under Álvaro de Mendaña with 378 men, women and children, to found a colony in the Solomon Islands; the ships were the San Gerónimo, Santa Ysabel, Santa Catalina and San Felipe.",
+     "https://en.wikipedia.org/wiki/%C3%81lvaro_de_Menda%C3%B1a_de_Neira"
+    ],
+    [
+     "The ships reached Fatu Hiva on 21 July 1595; because it was the eve of the feast of St Mary Magdalene, Mendaña called it Magdalena.",
+     "https://en.wikipedia.org/wiki/Fatu_Hiva"
+    ],
+    [
+     "Mendaña named the four islands together 'Las Marquesas de Mendoza' in memory of the viceroy of Peru, the Marquis of Cañete. On 28 July he went ashore at Madre de Dios, heard mass, took possession of all four islands in the King's name and sowed maize; on 5 August he raised three crosses and sailed (chapters V-VII, pp. 20, 22-23, 36).",
+     "https://archive.org/details/voyagesofpedrofe01queiuoft"
+    ],
+    [
+     "Off Fatu Hiva about forty islanders came aboard, were given shirts and hats, and took other things; Mendaña had a gun fired and they jumped overboard. One who stayed on the ship was wounded on the hand with a sword; the islanders tried to tow the ship ashore with a rope, threatened it with lances and slings, and wounded a soldier with a stone, and the Spanish shot dead an old man and seven or eight others (chapter IV of the expedition's narrative, pp. 17-19).",
+     "https://archive.org/details/voyagesofpedrofe01queiuoft/page/17/mode/1up"
+    ],
+    [
+     "The Spanish charted Tahuata as Santa Cristina and landed at Vaitahu, which they named Madre de Dios.",
+     "https://en.wikipedia.org/wiki/Tahuata"
+    ],
+    [
+     "At Madre de Dios, after the soldiers ashore began to quarrel among themselves, islanders threw stones and lances and wounded a soldier in the foot, then fled to the hills under fire. Later eleven islanders came near the ship in two canoes, two holding up strings of coconuts; the soldiers had been ordered not to answer, fired a volley that killed two and shot three more, and the camp master hung up three of the bodies where other islanders would see them. The narrative estimates that two hundred islanders were killed in these islands, blames 'impious and inconsiderate' soldiers, and says Mendaña gave up leaving thirty settlers there when the soldiers objected (chapters V-VI, pp. 23-26).",
+     "https://archive.org/details/voyagesofpedrofe01queiuoft/page/23/mode/1up"
+    ],
+    [
+     "The fleet left the Marquesas about two weeks after arriving; on 8 September it sighted Nendo, which it named Santa Cruz, where a settlement began, and Mendaña died there on 18 October 1595.",
+     "https://en.wikipedia.org/wiki/%C3%81lvaro_de_Menda%C3%B1a_de_Neira"
+    ],
+    [
+     "At Santa Cruz quarrels between Mendaña and his soldiers led to killings and beheadings after a generous island chief was killed. Quirós then sailed for the Philippines and anchored in Manila on 11 February 1596; of the original 378, fewer than 100 remained.",
+     "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/mendana-queiros/mendana-queiros.html"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Our people, wishing to make themselves safe, killed some of them. One, to save himself, jumped into the sea with a child in his arms. Clasped together, they were sent to the bottom by a shot from an arquebus that one of the soldiers fired off. He said afterwards, with great sorrow, that the Devil had to take those who were ordained to be taken. The Chief Pilot said to him that he regretted that he had not fired in the air, but the soldier said that he acted as he did lest he should lose his reputation as a good marksman. The Chief Pilot asked him what it would serve him to enter into hell with the fame of being a good shot?",
+     "who": "The narrative of the voyage attributed to Pedro Fernández de Quirós, the expedition's chief pilot (Markham thinks it was dictated by Quirós or written from his notes; the Spanish editor Justo Zaragoza attributed it to his secretary Luis de Belmonte Bermúdez), on the camp master's boat party off Santa Cristina (Tahuata). Quirós was an officer of the expedition, not a neutral observer; the 'Chief Pilot' is Quirós himself. The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 1, trans. and ed. Sir Clements Markham (Hakluyt Society, London, 1904), chapter V, pp. 20-21; page scan on archive.org (University of Toronto copy). Also in Project Gutenberg no. 41200 (plain text, no page numbers).",
+     "date": "July 1595 (events); manuscript early 17th century; English 1904",
+     "url": "https://archive.org/details/voyagesofpedrofe01queiuoft/page/20/mode/1up"
+    },
+    {
+     "text": "A certain person had an arquebus in his hut, and a friend of his loaded it, and pointed it to fire at the natives. The other took it out of his hands, and asked him what he was going to do with so much diligence. He replied, that his diligence was to kill, because he liked to kill. \"It is not right,\" replied his friend, \"that you should show such readiness to cause the death of men. What harm have these natives done to you that you should treat them with such cruelty? It is not valorous to show yourself a lion amongst lambs, nor to kill when it takes your fancy. If you do not know what a foul and sinful thing it is to murder a body which contains a soul, it is high time that you learned, and though it has weight it is not profitable.\"",
+     "who": "The narrative of the voyage attributed to Pedro Fernández de Quirós, the expedition's chief pilot (Markham thinks it was dictated by Quirós or written from his notes; the Spanish editor Justo Zaragoza attributed it to his secretary Luis de Belmonte Bermúdez): an exchange between two unnamed members of the expedition in the camp at Madre de Dios. The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 1, trans. and ed. Sir Clements Markham (Hakluyt Society, London, 1904), chapter VI, p. 25; page scan on archive.org (University of Toronto copy). Also in Project Gutenberg no. 41200 (plain text, no page numbers).",
+     "date": "late July 1595 (events); English 1904",
+     "url": "https://archive.org/details/voyagesofpedrofe01queiuoft/page/25/mode/1up"
+    },
+    {
+     "text": "The Adelantado wanted to colonise these four islands, to make his business with them, and to leave thirty men, some of them married. But the soldiers complained of this, and seeing their ill-will he gave up the idea. It may be held as certain that two hundred natives were killed in these islands, for the impious and inconsiderate soldiers dropped one or two or three. Their evil deeds are not things to do, nor to praise, nor to allow, nor to maintain, nor to refrain from punishing if the occasion permits.",
+     "who": "The narrative of the voyage attributed to Pedro Fernández de Quirós, the expedition's chief pilot (Markham thinks it was dictated by Quirós or written from his notes; the Spanish editor Justo Zaragoza attributed it to his secretary Luis de Belmonte Bermúdez); the Adelantado is Mendaña. The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 1, trans. and ed. Sir Clements Markham (Hakluyt Society, London, 1904), chapter VI, pp. 25-26; page scan on archive.org (University of Toronto copy). Also in Project Gutenberg no. 41200 (plain text, no page numbers).",
+     "date": "August 1595 (events); English 1904",
+     "url": "https://archive.org/details/voyagesofpedrofe01queiuoft/page/25/mode/1up"
+    }
+   ],
+   "official": [
+    {
+     "text": "Their conduct annoyed the Adelantado, who made signs to them to go; but they not only would not leave the ship, but became more free in taking things they saw. Some cut slices from our bacon and meat with knives made of cane, and wanted to take other things. At last the Adelantado ordered a gun to be fired, and when they felt and heard it, with great terror, they all jumped into the water and swam to their canoes, only one remaining in the ship.",
+     "who": "The expedition's own account of why Mendaña (the Adelantado, commander and would-be governor) first opened fire, off Fatu Hiva (Magdalena): The narrative of the voyage attributed to Pedro Fernández de Quirós, the expedition's chief pilot (Markham thinks it was dictated by Quirós or written from his notes; the Spanish editor Justo Zaragoza attributed it to his secretary Luis de Belmonte Bermúdez). The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 1, trans. and ed. Sir Clements Markham (Hakluyt Society, London, 1904), chapter IV, p. 18; page scan on archive.org (University of Toronto copy). Also in Project Gutenberg no. 41200 (plain text, no page numbers).",
+     "date": "21 July 1595 (events); English 1904",
+     "url": "https://archive.org/details/voyagesofpedrofe01queiuoft/page/18/mode/1up"
+    },
+    {
+     "text": "In order that the natives might see, it was ordered that the bodies should be taken on shore, that the Camp Master might hang them up where they would be seen by the natives. It was said that this was done in order that the natives, if they came with false intent in their canoes, might know what the Spaniards could do. But it seemed to me that four armed ships had little to fear from unarmed natives in canoes.",
+     "who": "The order to display three dead islanders at Madre de Dios and the reason given for it, as reported by the expedition's narrator (the three dead had been shot in a volley at eleven islanders who approached the ship holding up coconuts, p. 24), who adds his own objection in the last sentence: The narrative of the voyage attributed to Pedro Fernández de Quirós, the expedition's chief pilot (Markham thinks it was dictated by Quirós or written from his notes; the Spanish editor Justo Zaragoza attributed it to his secretary Luis de Belmonte Bermúdez). The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 1, trans. and ed. Sir Clements Markham (Hakluyt Society, London, 1904), chapter VI, p. 24; page scan on archive.org (University of Toronto copy). Also in Project Gutenberg no. 41200 (plain text, no page numbers).",
+     "date": "late July 1595 (events); English 1904",
+     "url": "https://archive.org/details/voyagesofpedrofe01queiuoft/page/24/mode/1up"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? The only count is the expedition narrative's own estimate that 'two hundred natives were killed in these islands'. Later accounts repeat it: Greg Dening's Islands and Beaches (as excerpted on the Hōkūleʻa site) says Mendaña 'killed two hundred islanders', and the Princeton University Library page says about two hundred were killed, often shot down for sport. No Marquesan count or independent Spanish count was found, so the figure rests on one partisan source and cannot be checked.",
+     [
+      "https://archive.org/details/voyagesofpedrofe01queiuoft/page/26/mode/1up",
+      "https://archive.hokulea.com/hivawestern.html",
+      "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/mendana-queiros/mendana-queiros.html"
+     ]
+    ],
+    [
+     "Who began the violence? The narrative records islanders taking things from the ship, threatening with lances and slings, throwing stones and lances and wounding soldiers, and presents some killings as self-defence ('wishing to make themselves safe'). The same narrative says soldiers killed for sport or to keep a reputation as marksmen, that bodies were displayed to frighten others, and that 'four armed ships had little to fear from unarmed natives in canoes'. Both readings come from the Spanish side; there is no Marquesan account of the same days.",
+     [
+      "https://archive.org/details/voyagesofpedrofe01queiuoft"
+     ]
+    ],
+    [
+     "Whose judgement is this? Markham writes that the narratives were evidently dictated by Quirós or written from his notes, while the Spanish editor Justo Zaragoza attributed the History to Quirós's secretary Luis de Belmonte Bermúdez. Markham's introduction also says Belmonte Bermúdez was born about 1585 and became Quirós's secretary for the 1606 voyage, so he was about ten years old in 1595. The text condemns the soldiers and the camp master, Pedro Merino Manrique, whom Mendaña later had killed, and is generous to Quirós himself (the 'Chief Pilot' who rebukes the marksman); readers should weigh its moral comments as those of an interested officer, not an outside observer.",
+     [
+      "https://archive.org/details/voyagesofpedrofe01queiuoft",
+      "https://en.wikipedia.org/wiki/%C3%81lvaro_de_Menda%C3%B1a_de_Neira"
+     ]
+    ],
+    [
+     "What happened to the population afterwards? Wikipedia's history of the Marquesas gives an estimated 16th-century population of over 100,000, reduced to about 20,000 by the mid-19th century and just over 2,000 by the early 1900s; the Hōkūleʻa page, citing Dening, gives an estimate of 90,000 in 1798 and attributes the collapse mainly to introduced diseases and later slave raiding (1863), not to the 1595 visit. The early figures are estimates, and neither source attributes the later decline to the 1595 visit.",
+     [
+      "https://en.wikipedia.org/wiki/History_of_the_Marquesas",
+      "https://archive.hokulea.com/hivawestern.html"
+     ]
+    ]
+   ],
+   "blind": "Every word on this card comes from the Spanish expedition: a narrative written by or for its chief pilot, who had reasons to blame the soldiers and the camp master and to present himself well. The Marquesans of Fatu Hiva and Tahuata left no written record; the islanders reach us only as the Spanish saw them, offering coconuts, water and plantains, raising a green branch, throwing stones, and calling words the Spaniards wrote down as 'atalut' and 'analut' or 'Friend! Friend!'. Their own names for the dead, their chiefs' decisions, and any memory of the visit kept in Marquesan oral tradition were not found in a printed, checkable source.",
+   "reading": [
+    [
+     "The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 1, trans. Clements Markham (Hakluyt Society, 1904; Project Gutenberg)",
+     "https://www.gutenberg.org/ebooks/41200"
+    ],
+    [
+     "The same volume, scanned (University of Toronto copy, archive.org)",
+     "https://archive.org/stream/voyagesofpedrofe01queiuoft/voyagesofpedrofe01queiuoft_djvu.txt"
+    ],
+    [
+     "Mendaña and Queirós, Pacific Islands exhibition (Princeton University Library)",
+     "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/mendana-queiros/mendana-queiros.html"
+    ],
+    [
+     "Isles of Hiva: Western Contacts and Colonization, after Greg Dening's Islands and Beaches (1980) (Polynesian Voyaging Society, Hōkūleʻa archive)",
+     "https://archive.hokulea.com/hivawestern.html"
+    ],
+    [
+     "Marquesas Islands (Encyclopaedia Britannica)",
+     "https://www.britannica.com/place/Marquesas-Islands"
+    ]
+   ],
+   "warn": "All quotations are Clements Markham's 1904 English translation of a Spanish manuscript history; the Spanish original was not compared. The narrative is partisan: it condemns soldiers it disliked and praises its own chief pilot. 'The Adelantado' is Mendaña; 'the Camp Master' is the expedition's military commander, Pedro Merino Manrique (named in Markham's note, p. 5, from Suárez de Figueroa). Spellings vary: Mendaña/Mendana, Quirós/Queirós/Quiros, Tahuata/Santa Cristina, Fatu Hiva/Fatu Iva/Magdalena. Page numbers are from the printed volume as read through the archive.org OCR text; quotations link to the archive.org page scan, with Project Gutenberg (no page numbers) as a second reading copy.",
+   "note": "Research in progress: no Marquesan words about the 1595 visit were found in a quotable source, so 'In their own words' is empty; what islanders said or did reaches us only through the Spanish narrative. Not yet read: the Spanish original (Zaragoza's 1876-82 edition of the Historia del descubrimiento de las regiones austriales), the other surviving accounts of the voyage, and Greg Dening's Islands and Beaches (1980, copyrighted). No statement by France, French Polynesia or the Marquesas community on the 1595 killings was found."
+  },
+  {
+   "id": "samoa1929",
+   "title": "Black Saturday, Apia",
+   "region": "Oceania",
+   "where": "Apia, Samoa: the pin marks Beach Road on the Apia waterfront, near where the 1929 central police station stood (approximate)",
+   "lat": -13.8317,
+   "lon": -171.7637,
+   "from": 1927,
+   "to": 1930,
+   "themes": [
+    "Colonial rule",
+    "Protest and dissent"
+   ],
+   "facts": [
+    [
+     "After New Zealand, which governed Samoa, allowed a ship carrying influenza to dock in 1918, 8500 Samoans died, including whole families buried in mass graves.",
+     "https://archives.govt.nz/discover-our-stories/the-rise-of-the-mau-and-the-fall-of-colonial-rule-in-samoa"
+    ],
+    [
+     "In March 1927 a Citizens' Committee confirmed the principles of the 'League of Samoa', which became known as O le Mau a Samoa, or the Mau; its slogan 'Samoa Mo Samoa' meant 'Samoa for Samoans'. The administration estimated that about two-thirds of Samoans supported it, the Mau put the figure closer to 90%, and villages ignored officials, kept children from government schools and raised money for the Mau instead of paying taxes.",
+     "https://nzhistory.govt.nz/politics/samoa/rise-of-mau"
+    ],
+    [
+     "A Royal Commission appointed by New Zealand in September 1927 reported three months later in support of Administrator George Richardson; Olaf Nelson and other leaders were deported to New Zealand in early 1928, and Tupua Tamasese Lealofi III was jailed in New Zealand for six months.",
+     "https://nzhistory.govt.nz/politics/samoa/stepping-up-mau-campaign"
+    ],
+    [
+     "On Saturday 28 December 1929 police in Apia tried to arrest the Mau's secretary, who was marching in a Mau procession. The marchers resisted, some police fired revolvers at the crowd, and as the police retreated towards the police station Constable Abraham was caught and clubbed to death. A police sergeant fired a Lewis machine gun over the crowd's heads from the police-station balcony, and three other policemen fired rifles at the crowd. Tamasese, who was apparently trying to restrain the crowd, was shot and died.",
+     "https://nzhistory.govt.nz/politics/samoa/black-saturday"
+    ],
+    [
+     "At the inquest the coroner, J. H. Luxford, found the police's use of firearms justified, but found that Tamasese, Tuia and Migao were killed by rifle fire from three policemen on the police-station balcony and that the evidence did not show this rifle fire was necessary.",
+     "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300206.2.18"
+    ],
+    [
+     "After the shooting the Mau was declared seditious and wearing its uniform made illegal; as many as 1500 Mau men took to the bush, pursued by 150 marines and seamen from HMS Dunedin supported by a seaplane, until Mau leaders agreed in March 1930 to disperse.",
+     "https://nzhistory.govt.nz/politics/samoa/black-saturday"
+    ],
+    [
+     "New Zealand's Labour Party recognised the Mau as a legitimate political organisation in 1935; a formal apology from Prime Minister Helen Clark came 67 years later.",
+     "https://archives.govt.nz/discover-our-stories/the-rise-of-the-mau-and-the-fall-of-colonial-rule-in-samoa"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "Instead of hunting the Samoans in the thick jungle, and inciting further trouble, a Board of Inquiry should be set up immediately, with representatives upon it, elected by the Samoans, to investigate into the recent disturbances and the root causes of New Zealand’s failure in Samoa. Public opinion in New Zealand and elsewhere demands this.",
+     "who": "Olaf Frederick Nelson, Mau leader (his mother was Samoan), deported from Samoa to New Zealand in 1928, replying to the official accounts released by Prime Minister Sir Joseph Ward",
+     "date": "published 21 January 1930",
+     "doc": "Sun (Auckland), vol. III, issue 876, 21 January 1930, p. 9, 'Samoan Shooting: Mr. O. F. Nelson Replies', closing paragraph of Nelson's comment",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300121.2.76",
+     "lic": "Public domain (published 1930, before 1931). Read from the Papers Past OCR text; one OCR slip repaired ('-vith' = with)"
+    },
+    {
+     "text": "Samoans say ‘They will never break the Mau now, except by killing us all.’ They will never forget Black Saturday. If the Colonial Office refuses to take over the Government, they will cede to America.",
+     "who": "Samoans in Apia, as recorded by A. Hall Skelton, the New Zealand solicitor acting for Nelson and the Mau (the Mau's side), in a radio message from Samoa to Nelson; the quoted sentence is theirs, the rest is Skelton's report of what they said",
+     "date": "sent early January 1930; published 11 January 1930",
+     "doc": "Sun (Auckland), 11 January 1930, p. 11, 'No Move in Samoa', closing lines of the radio message",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300111.2.103",
+     "lic": "Public domain (published 1930, before 1931). Read from the Papers Past OCR text; the closing quotation mark after 'all.' is printed as '*' in the OCR"
+    }
+   ],
+   "witness": [
+    {
+     "text": "Hon. Mr. Cobbe: I heard, of course, what he said with respect to those who are wanted, but may I assume that the law generally will be obeyed ? Faumuina: We will not break any law if we are satisfied with it, but we will break laws if we are not satisfied with them. Hon. Mr. Cobbe: There are many laws with which I do not agree, but I have to obey them.",
+     "who": "Faumuina, Mau leader, speaking to New Zealand's Minister of Defence, the Hon. J. G. Cobbe, at the meetings that ended the Mau's time in the bush; his words reach us through the New Zealand administration's own notes, printed for Parliament (AJHR 1930, A-4, Appendix C, p. 62)",
+     "date": "5 March 1930",
+     "url": "https://paperspast.natlib.govt.nz/parliamentary/AJHR1930-I.2.1.2.4"
+    }
+   ],
+   "official": [
+    {
+     "text": "This took the form of a procession along the Beach Road, in which a number of men for whom warrants of arrest had been issued for some time past were prominent. Such open defiance could not be tolerated, and an attempt was made to effect the arrest of one of these criminals. The attempted arrest was violently resisted, police reinforcements were called out, and a riot ensued which resulted in the deaths of one white policeman and of eleven Samoans, including those who died later from wounds. Among the latter was Tamasese, one of the prominent leaders of the Mau.",
+     "who": "The Administrator of Western Samoa (then Colonel S. S. Allen), annual report in the Tenth Report of the Government of New Zealand on the Administration of Western Samoa, year ended 31 March 1930, laid before Parliament (AJHR 1930, A-4, p. 4, section V, Native Affairs). 'This' refers to the Mau's welcome on 28 December 1929 for A. G. Smyth, one of the three men deported in 1927, whose banishment had expired",
+     "date": "1930",
+     "url": "https://paperspast.natlib.govt.nz/parliamentary/AJHR1930-I.2.1.2.4"
+    },
+    {
+     "text": "The deaths of High Chief Tamasese and of Tuia and Migao were the result of injuries inflicted by rifle fire delivered immediately before and during the time the Lewis gun was in action by three members of the police force from the northern balcony of the police station. The evidence does not show the rifle fire was necessary. However, in the circumstances as then prevailing, it is inevitable that some action will be taken which may appear at the time to be justified but when inquired into subsequently, will be found to have been unnecessary.",
+     "who": "J. H. Luxford, coroner at the Apia inquest, in his findings as released by the New Zealand Government and printed by the Press Association (Sun, Auckland, 6 February 1930, p. 1, 'Not Hit by Lewis Gun'); the same findings held the police's use of firearms justified",
+     "date": "findings released 5 February 1930",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300206.2.18"
+    }
+   ],
+   "today": {
+    "text": "In 2002, New Zealand Prime Minister Helen Clark offered a ‘formal apology’ at Samoa’s 40th anniversary of independence celebrations for “injustices arising from New Zealand’s administration of Samoa … and to express sorrow and regret for those injustices”. In response, Samoa gifted the Le Ageagea o Tumua fine mat, which symbolizes “love, death, remorse and forgiveness between kin”.",
+    "who": "New Zealand Ministry of Foreign Affairs and Trade, 'Apia – Our Story' (MFAT75 history pages)",
+    "date": "undated (2018 or later)",
+    "url": "https://www.mfat.govt.nz/en/about-us/mfat75/75-our-story/apia"
+   },
+   "disputed": [
+    [
+     "How many died? The Administrator's report to Parliament in 1930 counts one white policeman and eleven Samoans, including those who died later of wounds, and Archives New Zealand (which says 30 Samoans were wounded) and NZHistory's date page also give 11 Samoans. NZHistory's main Black Saturday page says 'at least eight dead' and another of its pages says eight Samoans died; Te Ara says Tamasese and 'at least seven other Samoans' were shot dead; and New Zealand's Ministry of Foreign Affairs and Trade says at least nine people were killed, including a New Zealand policeman and Tamasese. The difference partly turns on whether those who died later of wounds are counted.",
+     [
+      "https://paperspast.natlib.govt.nz/parliamentary/AJHR1930-I.2.1.2.4",
+      "https://archives.govt.nz/discover-our-stories/the-rise-of-the-mau-and-the-fall-of-colonial-rule-in-samoa",
+      "https://nzhistory.govt.nz/politics/samoa/black-saturday",
+      "https://nzhistory.govt.nz/node/13319",
+      "https://teara.govt.nz/node/22246",
+      "https://www.mfat.govt.nz/en/about-us/mfat75/75-our-story/apia"
+     ]
+    ],
+    [
+     "Who started it, and was the shooting necessary? The administration said an arrest was 'violently resisted' and a riot followed, and the coroner held the police's use of firearms justified, while finding that the rifle fire which killed Tamasese, Tuia and Migao was not shown to be necessary. The Mau's solicitor, A. Hall Skelton, said on returning from Apia in January 1930 that the shooting was prearranged, that the police fired indiscriminately, that Tamasese had his hands up and called in English to cease fire, and that witnesses and Mau members said no stones were thrown until many people had been shot. NZHistory's present account records both the killing of Constable Abraham and that Tamasese was apparently trying to restrain the crowd when he was shot.",
+     [
+      "https://paperspast.natlib.govt.nz/parliamentary/AJHR1930-I.2.1.2.4",
+      "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300206.2.18",
+      "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300120.2.10",
+      "https://nzhistory.govt.nz/politics/samoa/black-saturday"
+     ]
+    ],
+    [
+     "The Lewis gun. The first official report (relayed by Sir Joseph Ward, 30 December 1929) said the Lewis gun was fired over the crowd's heads into the sea, and the coroner found the three named dead were killed by rifle fire, not the machine gun; NZHistory says the sergeant was an experienced machine gunner who aimed over the heads of the crowd. Nelson asked publicly why the gun had been fired over Apia village at all.",
+     [
+      "https://paperspast.natlib.govt.nz/newspapers/SUNAK19291230.2.2",
+      "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300206.2.18",
+      "https://nzhistory.govt.nz/node/13319",
+      "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300121.2.76"
+     ]
+    ],
+    [
+     "Tamasese's last words. Archives New Zealand quotes him as saying 'My blood has been spilt for Sāmoa. I am proud to give it' and that peace must be kept at any price, crediting the English wording to RNZ; Wikipedia cites a 2019 Samoa Observer article for the same words. The reports printed in January 1930 that were read for this card say only that he called out to cease fire (the Mau's solicitor, Skelton); the earliest printing of the famous words was not found.",
+     [
+      "https://archives.govt.nz/discover-our-stories/the-rise-of-the-mau-and-the-fall-of-colonial-rule-in-samoa",
+      "https://en.wikipedia.org/wiki/Tupua_Tamasese_Lealofi_III",
+      "https://paperspast.natlib.govt.nz/newspapers/SUNAK19300120.2.10"
+     ]
+    ]
+   ],
+   "blind": "Almost everything printed in 1930 reached readers through New Zealand: the Administrator's report, the coroner's findings as released by the Government, Press Association cables from a censored Apia, and the words of Mau leaders as taken down in the administration's meeting notes. The Mau's own side is heard mainly through Nelson, deported to New Zealand in 1928, and through the Mau's New Zealand solicitor Hall Skelton. No account in Samoan by the people in the procession, by the families of the dead, or by the women's Mau that kept the movement going while the men were in the bush was found in a printing that could be quoted; the Mau's own newspaper, the Samoa Guardian, was not reached.",
+   "reading": [
+    [
+     "Black Saturday, in 'New Zealand in Samoa' (NZHistory, Ministry for Culture and Heritage)",
+     "https://nzhistory.govt.nz/politics/samoa/black-saturday"
+    ],
+    [
+     "The rise of the Mau and the fall of colonial rule in Sāmoa (Archives New Zealand)",
+     "https://archives.govt.nz/discover-our-stories/the-rise-of-the-mau-and-the-fall-of-colonial-rule-in-samoa"
+    ],
+    [
+     "Mandated Territory of Western Samoa: Tenth Report of the Government of New Zealand, AJHR 1930 A-4, with notes of the March 1930 meetings with the Mau (Papers Past)",
+     "https://paperspast.natlib.govt.nz/parliamentary/AJHR1930-I.2.1.2.4"
+    ],
+    [
+     "Lupematasila Melani Anae, 'Samoans: history and migration' (Te Ara, the Encyclopedia of New Zealand)",
+     "https://teara.govt.nz/node/22246"
+    ],
+    [
+     "Full text: Helen Clark's apology to Samoa, 2002 (New Zealand Herald)",
+     "https://nzherald.co.nz/nz/full-text-helen-clarks-apology-to-samoa/65TV2LDV6S7HHIYRDCFSC5YOZI"
+    ]
+   ],
+   "warn": "The 1930 newspaper texts were read from Papers Past's machine-read (OCR) text, not the page images; obvious OCR slips are repaired and listed in the research log, and a letter-by-letter check against the page images is still needed. Faumuina's words were taken down by the administration, probably through an interpreter (none is named). The 1930 papers use 'native', 'mob' and 'criminals' for Samoans; these are the sources' words. 'Massacre' and 'Genocide' are not used as themes: the number killed and whether the shooting was justified are disputed (see below), and no source read calls the events genocide.",
+   "note": "Research in progress: Tamasese's famous dying words were not found in any 1930 or earlier printing (Papers Past's article pages, including a New Zealand Truth article of 22 December 1930 that a search engine linked to the words, could not be opened), so they are not quoted. The League of Nations Permanent Mandates Commission minutes of 1930 and the Mau's petitions to the League were not read. Helen Clark's own full sentence of apology (4 June 2002) is on NZHistory (nzhistory.govt.nz/politics/samoa/towards-independence) but could not be checked from here, and the New Zealand Herald's full text is paywalled; 'today' therefore quotes the Ministry of Foreign Affairs and Trade's account of the apology, which gives Clark's words only in part. An eyewitness passage from the Apia barrister Isi Kronfeld was dropped because its printing could not be verified; other printings of the same story (January to March 1930) were not checked."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
