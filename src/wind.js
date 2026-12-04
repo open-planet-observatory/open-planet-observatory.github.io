@@ -53,10 +53,12 @@ function particles(viewer,C){const scene=viewer.scene,host=viewer.container;cons
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  // SPEED: degrees moved per frame for 1 m/s at full-globe height (16 Nov: slowed from .012 to .005 at the maintainer's request);
  // a trail point is kept every EVERY frames, so trail length is SPEED x EVERY x HL: keep that product when changing one of them
+ // 4 Dec: halved again (.005 to .0025) at the maintainer's request; EVERY doubled (5 to 10) so the trail length and the
+ // spacing of its points on the globe are unchanged, and a streak lives twice as many frames so it still grows a full trail.
  // Smoother trails (17 Nov): a point every 5 frames (was 10) with twice as many points, so the length is unchanged; each
  // streak keeps its own rhythm (p.ph), its oldest piece shrinks gradually instead of dropping off at once, and the trail
  // fades in five steps from tail to head (FADE) instead of two.
- const SPEED=.005,HL=24,EVERY=5,FADE=[.12,.3,.5,.75,1],RAD=Math.PI/180,A=6378137,E2=0.00669437999014;
+ const SPEED=.0025,HL=24,EVERY=10,FADE=[.12,.3,.5,.75,1],RAD=Math.PI/180,A=6378137,E2=0.00669437999014;
  let on=false,field=null,P=[],dpr=1,tick=0;const VP=new C.Matrix4();let m=VP,cx=0,cy=0,cz=0;
  const count=()=>innerWidth<700?1000:3500;
  const ecef=(lon,lat,o)=>{const la=lat*RAD,lo=lon*RAD,sl=Math.sin(la),cl=Math.cos(la),n=A/Math.sqrt(1-E2*sl*sl);o[0]=n*cl*Math.cos(lo);o[1]=n*cl*Math.sin(lo);o[2]=n*(1-E2)*sl;return o};
@@ -69,7 +71,7 @@ function particles(viewer,C){const scene=viewer.scene,host=viewer.container;cons
   if(nx<-1.2||nx>1.2||ny<-1.2||ny>1.2)return null;o[0]=(nx+1)/2*cv.width;o[1]=(1-ny)/2*cv.height;return o}
  function spawn(p){let lon,lat;const r=Math.random()<.85?scene.camera.pickEllipsoid(new C.Cartesian2(Math.random()*cv.clientWidth,Math.random()*cv.clientHeight)):null;
   if(r){const g=C.Cartographic.fromCartesian(r);lon=C.Math.toDegrees(g.longitude);lat=C.Math.toDegrees(g.latitude)}else{lon=Math.random()*360-180;lat=Math.asin(2*Math.random()-1)/RAD}
-  p.lon=lon;p.lat=lat;p.age=0;p.life=(reduce?1:240+Math.random()*240);p.spd=0;p.ph=Math.floor(Math.random()*EVERY);p.h=[];push(p);return p}
+  p.lon=lon;p.lat=lat;p.age=0;p.life=(reduce?1:480+Math.random()*480);p.spd=0;p.ph=Math.floor(Math.random()*EVERY);p.h=[];push(p);return p}
  function step(p,f){const s=sample(field,p.lon,p.lat);if(!isFinite(s[0])){p.age=p.life;return}const c=Math.max(.15,Math.cos(p.lat*RAD));
   p.lon+=s[0]*f/c;p.lat+=s[1]*f;p.spd=Math.hypot(s[0],s[1]);if(p.lat>89.5||p.lat<-89.5)p.age=p.life}
  const push=p=>{ecef(p.lon,p.lat,q);p.h.push(q[0],q[1],q[2]);if(p.h.length>3*HL)p.h.splice(0,3)};
