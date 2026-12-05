@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-04",
+ "built": "2026-12-05",
  "stories": [
   {
    "id": "cherokee",
@@ -12277,6 +12277,674 @@
    ],
    "warn": "All the medieval words here are in English translations of 1886 to 1914: Munro translated Choniates, Clari and Gunther from Greek, Old French and Latin; Pears's version of Choniates is his own free rendering, not a translation, and is therefore placed among the outside witnesses as Pears's words; the Novgorod chronicle is translated from Old Russian. Choniates writes as a grieving, angry refugee and uses heavy religious rhetoric; Villehardouin and Clari write for the crusaders and pass quickly over the killing. Robert de Clari reports the bishops' sermon, including its slur on Jews, as the crusaders' own justification; it is quoted to show their reasoning, not endorsed. 'Genocide' is not used: the sack was the storming and plunder of a city, and no historian cited here describes it as an attempt to destroy a people. Innocent III's 1205 rebuke is described rather than quoted, because the only English version found is a 1962 translation still in copyright.",
    "note": "Research in progress: Innocent III's letter of 1205 (Register VIII, 126/136; Migne, Patrologia Latina 215, cols. 699–702) could be quoted in Latin, but the archive.org OCR of Migne is too corrupt to copy without the page image. No public-domain English or Greek text of Nicholas Mesarites's eyewitness account was found. Robert de Clari's own Old French (Lauer edition, 1924) was not checked."
+  },
+  {
+   "id": "benin1897",
+   "title": "The British conquest of Benin City",
+   "region": "Africa",
+   "where": "Benin City, Edo State, Nigeria; pin: the city centre near the Oba's palace (approximate)",
+   "lat": 6.34,
+   "lon": 5.62,
+   "from": 1897,
+   "to": 1914,
+   "themes": [
+    "War",
+    "Colonial rule",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "Ovonramwen was the last independent oba of Benin, a kingdom much reduced by growing British commercial and colonial pressure; he tried to keep Europeans out, was forced to sign a protection treaty with the British in 1892, and disputes over trade on the Benin River followed. He surrendered to the British in August 1897 and died in exile in Calabar in January 1914.",
+     "https://www.britannica.com/biography/Ovonramwen"
+    ],
+    [
+     "In January 1897 a British mission on its way to Benin City was attacked and seven British delegates and 230 of its African carriers were killed; the British Museum describes the mission as allegedly peaceful but clearly provocative.",
+     "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    ],
+    [
+     "A British force took Benin City in February 1897. Consul-General Ralph Moor reported to London that the city was taken at about two o'clock, after the column passed sacrificed corpses on the paths, and gave the expedition's own losses as nine killed and forty-two wounded, not counting deaths from sunstroke and exhaustion.",
+     "https://www.thegazette.co.uk/London/issue/26850/page/2531/data.pdf"
+    ],
+    [
+     "The kingdom's rulers had come to rely increasingly on large-scale human sacrifice to protect the state, a practice stamped out only after the British burned Benin City in 1897; the kingdom had also profited greatly from the slave trade.",
+     "https://www.britannica.com/place/Benin-historical-kingdom-West-Africa"
+    ],
+    [
+     "The city was burned and plundered: the royal palace was burned and its shrines and compounds looted, and thousands of objects, including brass heads of former obas, ivory tusks and more than 900 brass plaques, were taken to Britain as spoils of war or shared among the expedition by rank. No exact figure exists for the people of Benin killed in the conquest, though there were many casualties.",
+     "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    ],
+    [
+     "Of the plaques, 304 were shown at the British Museum in 1897 on loan from the Foreign Secretary and 203 were later given to it; most of the rest were sold to British and German museums and to private dealers. The British Museum now holds over 900 objects from the kingdom and received a written request for return from Nigeria's Ministry of Information and Culture in October 2021.",
+     "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    ],
+    [
+     "The Oba returned from hiding and submitted in August 1897. At a trial of the chiefs that opened on 1 September 1897, the Consul-General found Ologbosheri, not the Oba, to be the prime instigator of the killing of the Phillips party; Ologbosheri, still at large, was condemned to be shot in his absence, two chiefs who had given evidence, Usu and Obahawaie, were condemned and shot, and the Oba was sentenced to banishment for life and taken to Old Calabar.",
+     "https://archive.org/stream/greatbeninitscus00roth/greatbeninitscus00roth_djvu.txt"
+    ],
+    [
+     "In April and May 1899 a further British expedition was sent into the Benin territories; the official report of it records that Chief Ologbosheri was captured, brought to trial and hanged.",
+     "https://www.thegazette.co.uk/London/issue/27229/page/5687/data.pdf"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "We were in this town about five days before the massacre, having a big play, when we heard that white men were coming with war. The king then called the people, and told them 'the white man is bringing war—now if you go you must not fight with him—let them come, and if they like they can come and see me and say anything they have to say. Perhaps they are coming to play [to pay a friendly visit]; you do not know, you must allow them to come and if it is war, we will find out.'",
+     "who": "Obahawaie, a Benin chief held prisoner, giving evidence at the trial of the chiefs held by the British Consul-General at Benin City, as written down in letters home by a member of the service of the Niger Coast Protectorate (the conquering administration), the brother of H. Ling Roth, and printed in Roth, Great Benin (1903), Appendix III, p. xv. The 'big play' is footnoted there as the ceremony for the death of the Oba's father; the square brackets are Roth's. Obahawaie was condemned by the same court and shot the next morning (Roth, Appendix III).",
+     "date": "September 1897",
+     "url": "https://archive.org/details/greatbeninitscus00roth/page/n264/mode/1up"
+    },
+    {
+     "text": "The king called me and sent me to tell the people not to kill the white men. If they brought war to catch the king, or they came to play with him, the people must allow them to come. The king said since he was born there had not been any white men killed in Benin city, so no white man must be killed.",
+     "who": "Usu, a Benin chief held prisoner, giving evidence at the same trial, as written down by the same member of the Niger Coast Protectorate service (Roth, Great Benin, 1903, Appendix III, p. xv); the next sentence reports that Usu blamed Ologbosheri for countermanding the Oba's order. Usu was condemned by the same court and shot the next morning (Roth, Appendix III).",
+     "date": "September 1897",
+     "url": "https://archive.org/details/greatbeninitscus00roth/page/n264/mode/1up"
+    },
+    {
+     "text": "I beg to ask the Under-Secretary of State for the Colonies if the Government will now consider the case of Overiami, ex-king of Benin, who has been in banishment from his country and people for nearly ten years, with the view of permitting him to return home; and if he is aware that the British mission to Benin was the original aggressor, and also that there was no direct evidence inculpating the ex-king with the disastrous results to the said mission, for which he has suffered punishment.",
+     "who": "Mr. Cathcart Wason, MP for Orkney and Shetland, House of Commons, HC Deb 29 October 1908, vol. 195, cc. 482–483",
+     "date": "29 October 1908",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1908/oct/29/the-exiled-king-of-benin"
+    }
+   ],
+   "official": [
+    {
+     "text": "The effects of the late Mr. Phillips and his party were found in the King's palaver-house almost intact, but unfortunately they were subsequently destroyed by fire. A fire, unfortunate only in that we were unprepared for it, broke out about 4 P.M. on the 21st instant and destroyed the King's and all surrounding quarters, leaving us only open camp; but the cleansing effects of it compensated fully for the destruction of shelter and loss of baggage and provisions which occurred.",
+     "who": "Ralph Moor, Consul-General of the Niger Coast Protectorate, despatch to the Foreign Secretary, the Marquess of Salisbury, from Benin City, as printed in The London Gazette, 7 May 1897, p. 2532",
+     "date": "24 February 1897",
+     "url": "https://www.thegazette.co.uk/London/issue/26850/page/2532/data.pdf"
+    },
+    {
+     "text": "Here was this head-centre of iniquity, spared by us from its suitable end of burning for the sake of holding the new seat of justice where barbarism had held sway, given into our hands with the brand of blood soaked into every corner and relic; fire only could purge it, and here on our last day we were to see its legitimate fate overtake it, and see this, the centre of bloodshed, burn before our eyes in retribution for the millions of lives that had been wilfully sacrificed.",
+     "who": "Commander R. H. Bacon, Royal Navy, intelligence officer of the expedition, Benin: The City of Blood (London, 1897), pp. 107–108 (the word 'head-centre' is broken across the page)",
+     "date": "1897 (describing 21 February 1897)",
+     "url": "https://archive.org/details/benin-the-city-of-blood/page/n124/mode/1up"
+    },
+    {
+     "text": "The case has been considered, and I regret to say that I cannot hold out any hope of its being possible to agree to the return of Overiami. The Secretary of State is fully aware of the circumstances as described in the Papers presented to Parliament in August, 1897, but, as the mission was a pacific one and the officers taking part in it were unarmed, the term \"aggressor\" seems hardly appropriate. There can be no question as to the part played by Overiami in the matter.",
+     "who": "Colonel J. E. B. Seely, Under-Secretary of State for the Colonies, answering Mr. Cathcart Wason in the House of Commons, HC Deb 29 October 1908, vol. 195, c. 483",
+     "date": "29 October 1908",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1908/oct/29/the-exiled-king-of-benin"
+    }
+   ],
+   "today": {
+    "text": "More than 1000 pieces from the Kingdom of Benin are still in German museums – and they all belong to the people of Nigeria. It was wrong to take the Bronzes, and it was wrong to keep them – for 120 years.",
+    "who": "Annalena Baerbock, German Foreign Minister, speech at the signing of the joint declaration between Germany and Nigeria on the return of the Benin Bronzes (German Federal Foreign Office)",
+    "date": "1 July 2022",
+    "url": "https://www.auswaertiges-amt.de/en/newsroom/news/baerbock-benin-bronzes-nigeria-2540458"
+   },
+   "disputed": [
+    [
+     "Was the Phillips mission peaceful? In 1908 the British government told Parliament that the mission was pacific and its officers unarmed, so the word aggressor hardly applied; the MP who asked called it the original aggressor. The survivor Captain Alan Boisragon wrote in 1897 that the Oba had sent word that he was celebrating the custom of his father's death and hoped the visit would be put off. The British Museum today calls the mission allegedly peaceful but clearly provocative.",
+     [
+      "https://api.parliament.uk/historic-hansard/commons/1908/oct/29/the-exiled-king-of-benin",
+      "https://archive.org/stream/beninmassacre00bois/beninmassacre00bois_djvu.txt",
+      "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+     ]
+    ],
+    [
+     "Who was responsible for the killing? Imprisoned chiefs told the 1897 trial that the Oba had ordered that the white men be let through, and Roth's summary of the Oba's own statement has him insisting that he had always been a friend to the white man and that his orders were that the white men were not to be killed; the Consul-General found Ologbosheri, not the Oba, to be the prime instigator; the Oba was still banished for life, and in 1908 the government said there could be no question of his part. The historian Philip Igbafe (1970) places the root of the conflict in the Oba's policy of closing his kingdom's trade and in British economic imperialism.",
+     [
+      "https://archive.org/stream/greatbeninitscus00roth/greatbeninitscus00roth_djvu.txt",
+      "https://api.parliament.uk/historic-hansard/commons/1908/oct/29/the-exiled-king-of-benin",
+      "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/fall-of-benin-a-reassessment1/CBC806FEFB0F171B2EC28F3991A599A0"
+     ]
+    ],
+    [
+     "Was the city burned on purpose? Moor reported a fire 'unfortunate only in that we were unprepared for it', and Ling Roth (1903) wrote of a conflagration the soldiers could not stem; Bacon wrote that the city had been spared its 'suitable end of burning' and welcomed its fate. The Pitt Rivers Museum says the burning was deliberate, to increase the punishment of the nation.",
+     [
+      "https://www.thegazette.co.uk/London/issue/26850/page/2532/data.pdf",
+      "https://archive.org/stream/greatbeninitscus00roth/greatbeninitscus00roth_djvu.txt",
+      "https://archive.org/stream/benin-the-city-of-blood/Benin%2C%20the%20city%20of%20blood_djvu.txt",
+      "https://www.prm.ox.ac.uk/node/3624741"
+     ]
+    ],
+    [
+     "Humanitarian rescue or conquest? British officers presented Benin as a 'city of blood' and the expedition as ending human sacrifice, and Britannica confirms that large-scale human sacrifice was practised and ended after 1897. Igbafe argues that the conquest was prompted by economic rather than humanitarian considerations, and the Pitt Rivers Museum names extending British economic control as one reason, with the Foreign Office wanting to sell the ivory to offset the campaign's costs. On the objects, Germany (2022) and the Horniman Museum (2022) have agreed to transfer ownership to Nigeria, the Horniman's chair of trustees saying the evidence of acquisition by force very clear, and the University of Oxford has supported a Nigerian claim in principle; the British Museum, asked by Nigeria in 2021, says it is committed to engagement with Nigerian institutions, lends objects, and works with the Benin Dialogue Group toward new museums in Benin City; UK law (British Museum Act 1963, s. 5) lets its trustees dispose of objects only in narrow cases, such as duplicates or objects unfit to be kept. The Pitt Rivers Museum puts the number of people killed in the conquest at likely hundreds; no count was made, and in 1899 the Colonial Secretary told Parliament he had no information on how many people had been killed or villages burned since the first march on Benin.",
+     [
+      "https://www.britannica.com/place/Benin-historical-kingdom-West-Africa",
+      "https://archive.org/stream/benin-the-city-of-blood/Benin%2C%20the%20city%20of%20blood_djvu.txt",
+      "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/fall-of-benin-a-reassessment1/CBC806FEFB0F171B2EC28F3991A599A0",
+      "https://www.prm.ox.ac.uk/node/3624741",
+      "https://www.auswaertiges-amt.de/en/newsroom/news/baerbock-benin-bronzes-nigeria-2540458",
+      "https://www.horniman.ac.uk/story/horniman-to-return-ownership-of-benin-bronzes-to-nigeria/",
+      "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes",
+      "https://www.legislation.gov.uk/ukpga/1963/24/section/5",
+      "https://api.parliament.uk/historic-hansard/commons/1899/apr/20/benin-expedition"
+     ]
+    ]
+   ],
+   "blind": "No word of the Oba or of any person of Benin was found in a source this site may quote except as written down by the British who had just conquered the city; that is why 'In their own words' is empty. The Oba's message to Phillips reaches us through a British survivor, and the chiefs' words through a British officer at a trial run by the power that had conquered them, and which then condemned both of them to be shot; Ovonramwen's own statement there is printed only in summary. The British officers, the Consul-General and Parliament wrote at length, while the carriers killed with Phillips's party, the people of Benin killed in the conquest and the people sacrificed in the city are counted, if at all, but not heard.",
+   "reading": [
+    [
+     "H. Ling Roth, Great Benin: Its Customs, Art and Horrors (1903), including Appendix III on the surrender and trial of the King (archive.org)",
+     "https://archive.org/stream/greatbeninitscus00roth/greatbeninitscus00roth_djvu.txt"
+    ],
+    [
+     "R. H. Bacon, Benin: The City of Blood (1897, archive.org)",
+     "https://archive.org/stream/benin-the-city-of-blood/Benin%2C%20the%20city%20of%20blood_djvu.txt"
+    ],
+    [
+     "Alan Boisragon, The Benin Massacre (1897, archive.org)",
+     "https://archive.org/stream/beninmassacre00bois/beninmassacre00bois_djvu.txt"
+    ],
+    [
+     "Despatches on the Benin expedition, The London Gazette, 7 May 1897, pp. 2530–2533",
+     "https://www.thegazette.co.uk/London/issue/26850/page/2531/data.pdf"
+    ],
+    [
+     "Benin Bronzes (British Museum)",
+     "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    ],
+    [
+     "The Kingdom of Benin (Pitt Rivers Museum, Oxford)",
+     "https://www.prm.ox.ac.uk/node/3624741"
+    ]
+   ],
+   "warn": "Every Benin word on this card was written down by the British, who had just conquered the city, and the chiefs spoke as prisoners on trial for their lives; both chiefs quoted here were condemned by that court and shot; the trial notes come from private letters, not an official record. Bacon and Moor wrote to justify the expedition and describe sacrificed bodies; the archive.org texts are scanned and contain OCR errors (a footnote mark after 'play,' is left out of the first quotation). Roth prints Ologbosheri's capture and hanging as May and June 1897, which conflicts with his own account of the September 1897 trial; the London Gazette places his capture in the 1899 expedition. Spellings of names vary: Overami, Overiami and Ovonramwen are the same Oba.",
+   "note": "Research in progress: no words of the people of Benin were found in a source this site may quote other than through British officers, so 'In their own words' is empty. Missing: Ovonramwen's own statement at his trial (printed only in summary by Roth), his petitions from exile, Benin oral accounts (Jacob Egharevba's histories, from 1933–34, are not public domain), the Lagos press of 1897, and Phillips's own letter to the Foreign Office of November 1896, which was not found in a public-domain printing. 'Today' quotes the German government, a holder of the objects; no statement of the Nigerian government or the Oba's palace has yet been checked letter for letter for this card (Nigeria's Minister of Information and Culture is quoted in a Smithsonian release of October 2022)."
+  },
+  {
+   "id": "simele1933",
+   "title": "The Simele massacre",
+   "region": "Middle East",
+   "where": "Simele (Simel, Sumel), Duhok Governorate, Kurdistan Region of Iraq; the pin marks the village where the largest single killing took place on 11 August 1933. Other Assyrian villages in the Dohuk and Zakho districts were also attacked.",
+   "lat": 36.86,
+   "lon": 42.85,
+   "from": 1933,
+   "to": 1933,
+   "themes": [
+    "Massacre",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "When Iraq became independent in 1932, the League of Nations made guarantees for the safety of minorities a condition of its admission; Britain had assured the League that the new state could protect them.",
+     "http://www.aina.org/articles/contestednations.pdf"
+    ],
+    [
+     "At a meeting in Mosul on 10 July 1933, the Administrative Inspector for Mosul, Colonel Stafford, told Assyrian leaders that they must either accept that they were Iraqi subjects under the same laws as everyone else or be prepared to leave the country.",
+     "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf"
+    ],
+    [
+     "Several hundred armed Assyrians led by Yaqu crossed into Syria; the French sent them back with their arms, and Yaqu's men clashed with Iraqi army units at Dayraboun (Dirabun) in early August and killed some Iraqi soldiers; they were accused of mutilating the soldiers' bodies, an accusation the historian Sami Zubaida reports without confirming.",
+     "http://www.aina.org/articles/contestednations.pdf"
+    ],
+    [
+     "Captured Assyrian fugitives were shot, apparently on the order of the army commander Bakr Sidqi. At Simmel (Simele), a large village with a police post, Assyrians were told to surrender their guns; on 11 August troops attacked, and about 300 men and a few women and children died.",
+     "http://www.aina.org/articles/contestednations.pdf"
+    ],
+    [
+     "Iraqi soldiers did most of the killing, while Kurdish tribesmen did most of the arson and looting of Assyrian property in Simmele, Dahuk, Amadiyah and Shaikhan; the Assyrian Patriarch, Mar Eshai Shimun, was stripped of his Iraqi citizenship and exiled to Cyprus, then a British colony. Bakr Sidqi, promoted afterwards, staged a coup in 1936 and was assassinated by army officers in 1937.",
+     "https://www.ebsco.com/research-starters/religion-and-philosophy/iraqi-army-slaughters-assyrian-christians"
+    ],
+    [
+     "The army units received a tumultuous welcome from crowds in Mosul, and Bakr Sidqi and his officers were decorated by Crown Prince (later King) Ghazi and later promoted; Arab tribesmen (Shammar and Jbour) from across the Tigris and local Kurds looted Assyrian villages.",
+     "http://www.aina.org/articles/contestednations.pdf"
+    ],
+    [
+     "At the League of Nations, the Iraqi delegate Yasin al-Hashimi admitted that regular army troops had committed the excesses and said those responsible would be punished; Zubaida writes that this was not true and that Iraq did not act on British pressure for trials.",
+     "http://www.aina.org/articles/contestednations.pdf"
+    ],
+    [
+     "Assyrians mark 7 August as Assyrian Martyrs Day, declared by the Assyrian Universal Alliance in 1970 and since extended to remember the World War I genocide as well.",
+     "https://en.wikipedia.org/wiki/Simele_massacre"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "This was the signal for the massacre. Soldiers in dark-blue shirts ran to the houses and killed every male child over ten years old. All the remaining men from the Baz, eighty-one in number, were killed with revolver shots. Six women trying to cover their husbands were also killed together with six babies. All the other Assyrians were killed in their houses or while attempting to escape.",
+     "who": "Unnamed Assyrian women who survived Simele, as recorded by the Assyrian Patriarchate (the victims' own church leadership) and sent to the League of Nations by Patriarch Mar Eshai Shimun. The report says the account was 'taken from the mouths of the Assyrian women who were brought to Mosul on August 17th, 1933, as no man escaped the death to tell the story'. The Baz were one of the Assyrian tribes.",
+     "date": "11 August 1933 (events); recorded after 17 August; sent from Nicosia, 12 September 1933",
+     "doc": "'First Massacre Report of Assyrians in Simel, on Friday, August 11th, 1933', annex to the Patriarch's report of 12 September 1933, League of Nations document C.535.1933.I, pp. 32–33",
+     "url": "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf",
+     "lic": "League of Nations document C.535.1933.I (Geneva, 2 October 1933), petition annexed by the Secretary-General; quoted briefly and credited as an intergovernmental (League of Nations) document. Copy hosted by the Mar Shimun Memorial Foundation (marshimun.com), the Patriarch's family foundation; a scan of the printed League document"
+    },
+    {
+     "text": "On its return from the frontier, the Iraqi army together with that part of the force which was proceeding to Assyrian settlements shot down every non-combatant isolated Assyrian they came across. In the villages of the Qadha of Dohuk, men, women and children were turned out of their villages and shot down collectively by rifle and machine-gun fire. In Simel alone, more than three hundred and fifty persons were massacred in this barbarous manner. The Iraqi army went so far as to bayonet some of these defenceless people.",
+     "who": "Mar Eshai Shimun, Catholicos Patriarch of the Assyrians (Church of the East), writing in exile; he was not himself at Simele and relied on reports reaching him",
+     "date": "30 August 1933",
+     "doc": "Report of the Patriarch to the Secretary-General, Nicosia, 30 August 1933, League of Nations document C.535.1933.I, p. 26",
+     "url": "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf",
+     "lic": "League of Nations document C.535.1933.I (Geneva, 2 October 1933), petition annexed by the Secretary-General; quoted briefly and credited as an intergovernmental (League of Nations) document. Copy hosted by the Mar Shimun Memorial Foundation (marshimun.com), the Patriarch's family foundation; a scan of the printed League document"
+    },
+    {
+     "text": "Since writing this report so much has, and is taking place, such as massacre of the women, children and old men which were left in the villages, the robbing and burning of the latter, as revenge taken by the police and Arab army, and certain Kurdish and Arab tribes, because of their defeat and failure to subdue the spirit of the Assyrians who resisted the Government’s policy, first by leaving the country to prepare for the exit of all, according to the alternative policy which the Government officials told them (see report of meeting held in Mosul July 14th, 1933).",
+     "who": "Mar Eshai Shimun, Catholicos Patriarch of the Assyrians, then held in Baghdad by the Iraqi government, shortly before he was sent into exile in Cyprus",
+     "date": "16 August 1933",
+     "doc": "Letter of the Patriarch to the Secretary-General of the League of Nations, 'Patriarchate, Mosul, c/o Y.M.C.A., Baghdad', 16 August 1933, League of Nations document C.535.1933.I, p. 3",
+     "url": "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf",
+     "lic": "League of Nations document C.535.1933.I (Geneva, 2 October 1933), petition annexed by the Secretary-General; quoted briefly and credited as an intergovernmental (League of Nations) document. Copy hosted by the Mar Shimun Memorial Foundation (marshimun.com), the Patriarch's family foundation; a scan of the printed League document"
+    }
+   ],
+   "witness": [
+    {
+     "text": "In August, 1933, there broke out those deplorable massacres at Simel and at Mosul. I do not propose to discuss, indeed it would be a most futile proceeding, the degrees of provocation on either side. It is enough to remind ourselves that the massacres were in themselves admittedly brutal and indefensible, and they left behind them ineffaceable memories which made the continuance of the Assyrian people in Iraq quite impossible.",
+     "who": "Cosmo Gordon Lang, Archbishop of Canterbury, in the House of Lords debate 'Assyrians in Iraq' (HL Deb 11 February 1936, vol. 99, cols. 488–489). Britain had held the League mandate for Iraq until 1932.",
+     "date": "11 February 1936",
+     "url": "https://api.parliament.uk/historic-hansard/lords/1936/feb/11/assyrians-in-iraq"
+    }
+   ],
+   "official": [
+    {
+     "text": "The Iraqi Government, in August, notified the Council and Members of the League of serious events which had occurred in connection with the settlement of the Assyrian minority in Iraq. A thousand Assyrian tribesmen had crossed into Syrian mandated territory. They had subsequently returned to Iraq and there had been encounters with the Iraqi forces. The steps taken by the Government of Iraq to restore order had resulted in serious loss of life and destruction of property.",
+     "who": "League of Nations Information Section, The League from Year to Year (1933), General Summary, 'VI. Protection of Minorities: The Assyrians of Iraq', p. 29, summarising the Iraqi government's own notification.",
+     "date": "1933 (printed 1934)",
+     "url": "https://deriv.nls.uk/dcn23/1952/8760/195287604.23.pdf"
+    },
+    {
+     "text": "I want you all heads of the Assyrians present here to understand finally that this condition of affairs is unbearable and should end forthwith. Either the Assyrians should admit that they are Iraqi subjects, enjoying the same rights and subjected to the same laws as the other natives of the country, whether Kurds, Arabs, Mohammedans, Christians or Jews, or they should be prepared to leave the country. There is no other alternative.",
+     "who": "Colonel R. S. Stafford (printed 'Col. Stafford'), British Administrative Inspector for Mosul in the service of the Iraqi government, speaking at the meeting at Mosul where the Mutassarif declared government policy; as printed in an annex to the Patriarch's petition, League of Nations document C.535.1933.I, p. 21",
+     "date": "10 July 1933",
+     "url": "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf"
+    },
+    {
+     "text": "All the Assyrians will be considered as happy sons of the country, let them go back to their work together with their brothers — the Iraqi. In the meantime I should point out that this must be taken as an advice and do not miss this opportunity. Those who like to leave this line and follow their imaginations and spend their time in idleness, will move illegal movement, let them blame nobody but themselves because they have deceived the simple-minded without paying any regard to the results.",
+     "who": "Khalil Azmi Beg (printed 'Kahlil Azmi Beg'), headed in the document as Mutassarif (governor) of Mosul Liwa (Stafford's speech at the same meeting calls him the Acting Mutassarif), to nearly a hundred Assyrian chiefs; English rendering as printed in an annex to the Patriarch's petition (translator not named), League of Nations document C.535.1933.I, p. 21",
+     "date": "10 July 1933",
+     "url": "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? Zubaida reports about 300 men and a few women and children killed at Simmel itself, and about 600 victims in all according to British officials, against 'several thousand' in Assyrian sources. EBSCO's summary gives estimates from a few hundred to 3,000. The Patriarch's report of 30 August 1933 put the dead at Simel alone at more than 350; the women's account of 12 September names known dead from four villages (30 in all) and puts the unidentified dead at '200 to 250 and possibly more'. Wikipedia cites figures from 300–600 (British) to 3,000–6,000 (Assyrian). No count by an independent inquiry exists; Bet-Shlimon notes the remains at Simele have never been studied.",
+     [
+      "http://www.aina.org/articles/contestednations.pdf",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/iraqi-army-slaughters-assyrian-christians",
+      "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf",
+      "https://en.wikipedia.org/wiki/Simele_massacre",
+      "https://www.cambridge.org/core/product/47263C562C196EEEC129BCF3055E6ED0/core-reader"
+     ]
+    ],
+    [
+     "Who was responsible? R. S. Stafford and most later accounts hold the regular army responsible, and Zubaida reports that captured fugitives were shot apparently on Bakr Sidqi's order. Khaldun Husry (IJMES, 1974) exonerated Bakr Sidqi, who was in Mosul at the time, blamed a junior officer whose troops joined tribesmen already looting, and called Assyrian accounts 'propaganda of the victims'. Bet-Shlimon (2026) argues that Husry's account downplays the dead, scarcely mentions violence elsewhere, and has been widely repeated without checking Assyrian-focused scholarship. The Iraqi government first blamed tribesmen and irregular police before its delegate admitted army involvement at the League.",
+     [
+      "http://www.aina.org/articles/contestednations.pdf",
+      "https://www.cambridge.org/core/product/47263C562C196EEEC129BCF3055E6ED0/core-reader",
+      "https://doi.org/10.1017/S002074380002780X"
+     ]
+    ],
+    [
+     "Who provoked the fighting? Iraqi nationalist opinion at the time, and Husry later (citing Headlam), held that the Assyrians provoked the clash at Dayraboun and were part of a British or French 'imperialist conspiracy'; Stafford wrote that the Assyrians did not intend to fight. Zubaida reports that accounts disagree over who fired first, and argues that the tribal looting began only after the army's offensive, not spontaneously. Archbishop Lang in 1936 declined to weigh 'the degrees of provocation on either side' but called the massacres 'admittedly brutal and indefensible'.",
+     [
+      "http://www.aina.org/articles/contestednations.pdf",
+      "https://en.wikipedia.org/wiki/Simele_massacre",
+      "https://api.parliament.uk/historic-hansard/lords/1936/feb/11/assyrians-in-iraq"
+     ]
+    ],
+    [
+     "Was it genocide, and did it shape the word? Assyrian organisations and some writers call Simele a genocide and say it influenced Raphael Lemkin, who coined the word in 1944; the Wikipedia article repeats this claim. Lemkin's proposal for legal protection of groups at the Madrid conference of October 1933 is documented by the US Holocaust Memorial Museum, whose timeline does not mention the Assyrians; no statement by Lemkin linking his proposal to Simele was found for this card. Bet-Shlimon describes 1933 as a blow to a people who had already survived the genocide of World War I, without herself classing 1933 as genocide, and writes that the Iraqi government and the Kurdistan Regional Government do not fully acknowledge the 1933 massacres, though after decades of denial they have signalled movement toward recognising the massacre at Simele. The term remains disputed, so this card does not use the Genocide theme.",
+     [
+      "https://en.wikipedia.org/wiki/Simele_massacre",
+      "https://encyclopedia.ushmm.org/content/en/article/genocide-timeline?series=89",
+      "https://www.cambridge.org/core/product/47263C562C196EEEC129BCF3055E6ED0/core-reader"
+     ]
+    ]
+   ],
+   "blind": "The survivors' words reach us only through the Patriarch's petitions to the League: the women of Simele speak unnamed, at second hand, as recorded by their own church leadership, in English prepared for Geneva. No account by an Iraqi soldier, by the Kurdish or Arab tribesmen who looted, or by the Yazidi villagers nearby has been found in a free-to-quote form, and the Iraqi government's case survives here mainly in the League's summary and in its officials' words as printed by their opponent. Stafford's book The Tragedy of the Assyrians (1935), the fullest British account, and the Iraqi and Assyrian memoirs and histories written since are still in copyright and are described, not quoted. The remains at Simele have never been examined.",
+   "reading": [
+    [
+     "League of Nations, Protection of Minorities in Iraq: Petitions of the Mar Shimun (document C.535.1933.I, Geneva, 2 October 1933; copy hosted by the Mar Shimun Memorial Foundation at marshimun.com)",
+     "https://marshimun.com/wp-content/uploads/2021/04/C-535-1933-I_EN.pdf"
+    ],
+    [
+     "Sami Zubaida, 'Contested nations: Iraq and the Assyrians', Nations and Nationalism 6:3 (2000), copy at AINA",
+     "http://www.aina.org/articles/contestednations.pdf"
+    ],
+    [
+     "Arbella Bet-Shlimon, '\"Propaganda of the Victims\": Atrocity Denial, Ethnic Nationalism, and the Disparagement of Assyrians in Middle East Studies', Review of Middle East Studies 60:1 (2026, open access, Cambridge)",
+     "https://www.cambridge.org/core/product/47263C562C196EEEC129BCF3055E6ED0/core-reader"
+    ],
+    [
+     "Khaldun S. Husry, 'The Assyrian Affair of 1933 (I)', International Journal of Middle East Studies 5 (1974, Cambridge)",
+     "https://doi.org/10.1017/S002074380002780X"
+    ],
+    [
+     "House of Lords debate, 'Assyrians in Iraq', 11 February 1936 (Hansard, UK Parliament)",
+     "https://api.parliament.uk/historic-hansard/lords/1936/feb/11/assyrians-in-iraq"
+    ],
+    [
+     "League of Nations Information Section, The League from Year to Year (1933) (National Library of Scotland)",
+     "https://deriv.nls.uk/dcn23/1952/8760/195287604.23.pdf"
+    ]
+   ],
+   "warn": "The League document is linked from a copy hosted by the Mar Shimun Memorial Foundation, the Patriarch's family foundation; it is a scan of the printed League document (imprint 'S.d.N.', Geneva, 2 October 1933). The Patriarch's petitions are the pleading of one side to the League, written while he was detained and then exiled; he was not at Simele, and his figures were not checked by any inquiry. The women's account is second-hand and unnamed. The Iraqi officials' words (the Mutassarif's in particular) reach us in an English rendering printed inside the Patriarch's petition, not from an Iraqi government text, and the petition dates the Mosul meeting both 10 and 14 July 1933. The League's own summary repeats the Iraqi government's framing ('to restore order'). Place names vary: Simele, Simel, Simmel, Sumel; Dirabun, Dayraboun; Bakr Sidqi, Bekr Sidki. In the 1936 Lords debate the Archbishop speaks of massacres 'at Simel and at Mosul'; the killings were in the Mosul province (liwa), not the city. Bet-Shlimon (2026, note 29) criticises Stafford's 1935 book for bigoted language about Assyrians and for blaming Yazidi tribes for taking part in the massacres, a claim she questions.",
+   "note": "Research in progress: the Iraqi government's own written observations to the League (1933) and the Council minutes with Yasin al-Hashimi's statement (League of Nations Official Journal, 1933) were not found in a free online full text, so the Iraqi case is given through the League's summary and through officials' words printed by the petitioner. No Kurdistan Region or Iraqi government web page with a statement on Simele was found to quote (the Kurdistan Region President's 2026 message was found only in press reports of a post on X)."
+  },
+  {
+   "id": "tasmania1824",
+   "title": "The Black War and the removal to Wybalenna",
+   "region": "Oceania",
+   "where": "Van Diemen's Land (Tasmania) and the Furneaux Islands, Bass Strait; pin: the Wybalenna settlement site, Flinders Island, Tasmania, Australia (approximate)",
+   "lat": -40.016,
+   "lon": 147.879,
+   "from": 1824,
+   "to": 1847,
+   "themes": [
+    "War",
+    "Massacre",
+    "Colonial rule",
+    "Removal and dispossession",
+    "Protest and dissent"
+   ],
+   "facts": [
+    [
+     "Armed conflict between Tasmanian Aboriginal people and the British began in May 1804, when a military detachment opened fire on an Aboriginal hunting party; settlers took over hunting land for sheep and hunted kangaroos, a staple food, and kidnapping, rape and murder of Aboriginal people were common.",
+     "https://www.britannica.com/event/Black-War"
+    ],
+    [
+     "The Black War proper began in 1824; in 1828 there were 126 Aboriginal attacks, in which 33 Europeans were killed, including women and children. The Cape Grim Massacre of 10 February 1828 was the best-known example of the excesses in the north-west under Edward Curr, manager of the Van Diemen's Land Company, who encouraged his company's employees to decimate the tribes it displaced.",
+     "https://utas.edu.au/library/companion_to_tasmanian_history/F/Frontier%20Conflict.htm"
+    ],
+    [
+     "Lieutenant-Governor George Arthur declared martial law on 1 November 1828 and organised roving parties to capture Aboriginal people; many more Aboriginal people were killed than taken alive.",
+     "https://utas.edu.au/library/companion_to_tasmanian_history/F/Frontier%20Conflict.htm"
+    ],
+    [
+     "On 7 October 1830 about 2,200 free settlers, soldiers, police and convicts formed a human chain, the Black Line, to drive Aboriginal people onto the Tasman Peninsula; only two Aboriginal people were reported captured.",
+     "https://digital-classroom.nma.gov.au/defining-moments/black-line"
+    ],
+    [
+     "George Augustus Robinson's 'Friendly Mission', begun in January 1830, used persuasion and offers of protection to bring Aboriginal people in for removal to the Furneaux Islands; on 3 February 1835 he reported that the entire Aboriginal population had been removed.",
+     "https://utas.edu.au/library/companion_to_tasmanian_history/F/Frontier%20Conflict.htm"
+    ],
+    [
+     "The Wybalenna settlement on Flinders Island opened in 1833; European diseases, homesickness and the trauma of dislocation cut its population, and when it closed in 1847 the 46 survivors were moved to Oyster Cove, south of Hobart. The unmarked graves of 100 Aboriginal people were located at Wybalenna in 1986, and the site was returned to the Aboriginal community in 1999.",
+     "https://flinders.tas.gov.au/aboriginal-history"
+    ],
+    [
+     "On 17 February 1846 Walter George Arthur, his wife Mary Anne and other Aboriginal people petitioned Queen Victoria to dismiss Dr Henry Jeanneret, superintendent of the Aboriginal settlement on Flinders Island since 1842, complaining of his conduct and arbitrary use of power and demanding restitution of their land and rights; Jeanneret was reinstated, then removed again in 1847.",
+     "https://explore.moadoph.gov.au/people/henry-jeanneret.html"
+    ],
+    [
+     "At Oyster Cove, a station described as damp and unhealthy, 13 of the people brought from Wybalenna had died by 1851, and by 1859 only twelve remained.",
+     "https://utas.edu.au/library/companion_to_tasmanian_history/O/Oyster%20Cove.htm"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "to make it a little homestead for ourselves. My reasons for Troubleing you so much is that there is no distance from the water's edge, and that it is more Dryer than the other Piece of ground up the creek by Claytons, and not only that, if we put anything into the ground up the creek it either gets trodden to Pieces or otherwise rutted up by somebody, or spoiled in some way so that we can't do any good by it.",
+     "who": "Walter George Arthur ('King Walter'), a Tasmanian Aboriginal man and a leader of the 1846 petition, writing to Dr Milligan, \"the Protector\" in Bonwick's words, asking to buy an eight-acre block near the Oyster Cove station; Bonwick says the request was made in the plural because his wife Maryann was a partner in it. Bonwick, who says he had the original letter before him, printed this part with Arthur's spelling; the quotation starts mid-sentence, after Bonwick's own words 'he continues'.",
+     "date": "undated; written at Oyster Cove, after 1847",
+     "doc": "James Bonwick, The Last of the Tasmanians (London: Sampson Low, 1870), chapter XIII, pp. 366–367",
+     "url": "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians/Chapter_13",
+     "lic": "Public domain (written in the 1840s or 1850s; printed 1870)"
+    },
+    {
+     "text": "I beg respectfully to apply for permission to hire a Passholder Servant man subject to existing regulations.",
+     "who": "Walter George Arthur ('King Walter'), a Tasmanian Aboriginal man, in his written application to the colonial Government for a convict (passholder) servant, as printed by James Bonwick. Bonwick says the application was refused: the authorities did not think it \"expedient to place a Christian Englishman under the authority of a savage\"",
+     "date": "1856",
+     "doc": "James Bonwick, The Last of the Tasmanians (London: Sampson Low, 1870), chapter XIII",
+     "url": "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians/Chapter_13",
+     "lic": "Public domain (written 1856; printed 1870)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "Tom.—\"A'nt your stock-keeper bein' a kill plenty black fellow? Governor.—\"But your countrymen kill people that never did them any harm—they even kill women and children. Tom.—\"Well, a'nt that all same's white un? A'nt he kill plenty black un, a woman, and little picaninny too? Governor.—\"But you know, Tom, I want to be friendly and kind to them, yet they would spear me if they met me. Tom (laughing).—\" How he tell you make a friend along him? A'nt he all same a white un? 'Pose black un kill white fellow, a'nt you send all your soddier, all your constable after him? You say, that black a devil kill a nurra white man; go—catch it—kill it—a'nt he then kill all black fellow he see, all picaninny too? A'nt dat all same black fellow—a'nt you been a take him own kangaroo ground? How den he like?\"",
+     "who": "Black Tom, an Aboriginal man brought up by the settler E. Hodgson, questioned by Lieutenant-Governor Arthur, who wanted to use him as a negotiator, on the cause of the hostility. This is not Tom's own record: it is a colonist bystander's report of the conversation, printed in the Colonial Times, a Hobart settler newspaper whose editor, in Bonwick's words, 'well hit off the absurdity' of the Government's approach, and reprinted by the historian James Bonwick in 1870 (The Last of the Tasmanians, chapter IV). Tom's speech is the reporter's rendering; Bonwick gives no Aboriginal name for him.",
+     "date": "1828 or 1829, after martial law was proclaimed (Bonwick gives no exact date)",
+     "url": "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians/Chapter_4"
+    },
+    {
+     "text": "Some few weeks ago, Dunne, the bush-ranger, brought a native woman to our hut; he brought her by force. The same woman was with the tribe of natives when they attacked and plundered our hut, and she was with the party who threatened us with death on the following day, about which time Scott was killed.",
+     "who": "The servant of a settler, Mr Thomson, deposing at the inquest into the killing of James Scott by Aboriginal people; quoted by the colonial Aborigines Committee in its 1830 report to Governor Arthur, printed by the House of Commons in 1831 and reprinted in James Bischoff, Sketch of the History of Van Diemen's Land (London, 1832), Appendix",
+     "date": "1826",
+     "url": "https://archive.org/details/sketchofhistoryo00bisc/page/215/mode/1up"
+    },
+    {
+     "text": "Surgeon Allen officially reported, Sept. 20th, 1837: \"On my arrival I found one-fourth of the Natives on the sick list, and since then more than one-half have been ill.\" Dr. Story gives it as his opinion to me, that \"the deaths at Flinders Island and the attempt at civilizing the Natives were consequent on each other.\"",
+     "who": "The historian James Bonwick (1870), quoting the official report of Surgeon Allen at Flinders Island, and the opinion Dr Story gave Bonwick (The Last of the Tasmanians, 1870, chapter VIII)",
+     "date": "1837 (report); 1870 (book)",
+     "url": "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians/Chapter_8"
+    }
+   ],
+   "official": [
+    {
+     "text": "the government puts forth its strength on this occasion, by no means whatever with a view of seeking the destruction of the aborigines; on the contrary, it is hoped, by energetic and decisive measures and by punishing the leaders in the atrocities which have been perpetrated, that an end may be put to the lawless and cruel warfare which is now carrying on, and which must terminate in the total annihilation of the natives.",
+     "who": "Lieutenant-Governor George Arthur, letter to the police magistrates accompanying the proclamation of martial law, as quoted in the Aborigines Committee's report of 1830 (House of Commons papers, 1831; reprinted in Bischoff, Sketch of the History of Van Diemen's Land, 1832, Appendix)",
+     "date": "November 1828 (sent with the proclamation of martial law of 1 November)",
+     "url": "https://archive.org/details/sketchofhistoryo00bisc/page/218/mode/1up"
+    },
+    {
+     "text": "The opinion of the Committee is most decided, that these acts of violence on the part of the natives, are generally to be regarded, not as retaliating for any wrongs which they conceived themselves collectively or individually to have endured, but as proceeding from a wanton and a savage spirit, inherent in them, and impelling them to mischief and cruelty, when it appeared probable that they might be perpetrated with impunity: at the same time they have no hesitation in tracing to the manifold insults and injuries which these unhappy people have sustained from the dissolute and abandoned characters whom they have unfortunately encountered, the universal and permanent excitement of that spirit which now prevails, and which leads them to wreak indiscriminate vengeance, as often as they find opportunity, on the persons and property of the white population.",
+     "who": "The Aborigines Committee of Van Diemen's Land, chaired by Archdeacon W. G. Broughton, report to Lieutenant-Governor Arthur (House of Commons papers, 1831; reprinted in Bischoff, Sketch of the History of Van Diemen's Land, 1832, Appendix, p. 210)",
+     "date": "1830 (sent to London with Arthur's despatch of 15 April 1830)",
+     "url": "https://archive.org/details/sketchofhistoryo00bisc/page/210/mode/1up"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? The Companion to Tasmanian History says the Black War killed nearly 200 Europeans and an unknown number of Aboriginal people. Keith Windschuttle (2002) argued that only 118 Aboriginal people were shot and that more whites than Aboriginal people were killed; Henry Reynolds replied that he used sources selectively. Lyndall Ryan estimated four Aboriginal deaths for every colonist, and Nicholas Clements (2014) estimated that more than 600 of about 1,000 Aboriginal people in the eastern war zone were killed by colonists. No agreed figure exists. Lyndall Ryan (2009) traces a separate argument, running since 1835, over whether massacre was the war's defining feature.",
+     [
+      "https://utas.edu.au/library/companion_to_tasmanian_history/F/Frontier%20Conflict.htm",
+      "https://www.timeshighereducation.com/news/historians-row-over-tasmanian-invasion/174005.article",
+      "https://www.newcastle.edu.au/news/2014/08/noted-works-the-black-war",
+      "https://revistes.ub.edu/index.php/coolabah/article/view/15724"
+     ]
+    ],
+    [
+     "Was it genocide? Benjamin Madley (Journal of British Studies, 2008) treats the Tasmanian case as genocide and disputes Windschuttle's reading of the sources. Henry Reynolds, as summarised by the historian Alan Atkinson, found that Governor Arthur wanted the Aboriginal people to survive and treated genocide as a possible but unproven link in a chain of invasion and war; Windschuttle argues that orthodox historians exaggerated frontier violence and that more whites than Aboriginal people were killed. Because the question is still argued among historians, the card does not use the Genocide tag.",
+     [
+      "https://www.cambridge.org/core/journals/journal-of-british-studies/article/abs/from-terror-to-genocide-britains-tasmanian-penal-colony-and-australias-history-wars/34384F9FAF0A4A1A2AD37AB2AF323928",
+      "https://reviews.history.ac.uk/review/509",
+      "https://www.timeshighereducation.com/news/historians-row-over-tasmanian-invasion/174005.article"
+     ]
+    ],
+    [
+     "What caused the war? The colonial Aborigines Committee (1830) put the violence down chiefly to a 'wanton and a savage spirit' in Aboriginal people, while also tracing their anger to injuries done by 'dissolute and abandoned' whites; Black Tom told the Governor that stock-keepers killed Aboriginal people and that settlers had taken their kangaroo ground. Britannica points to the seizure of hunting land and violence against Aboriginal people, and Clements (as summarised by Ryan) to the abduction of Aboriginal women by convict shepherds and the spread of sheep over hunting grounds.",
+     [
+      "https://www.gutenberg.net.au/ebooks14/1401091h.html",
+      "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians/Chapter_4",
+      "https://www.britannica.com/event/Black-War",
+      "https://www.newcastle.edu.au/news/2014/08/noted-works-the-black-war"
+     ]
+    ],
+    [
+     "Rescue or removal? Robinson's mission is described as using persuasion and offers of protection, and he reported in 1835 that the whole population had been removed. Henry Reynolds (1995) argued that the government did not honour the spirit of the agreement made with Mannalargenna, and the 1846 petitioners demanded restitution of their land and rights. At Wybalenna itself, the surgeon reported in 1837 that more than half the people had been ill, and Dr Story told Bonwick that the deaths and the attempt at 'civilizing' them went together.",
+     [
+      "https://utas.edu.au/library/companion_to_tasmanian_history/F/Frontier%20Conflict.htm",
+      "https://www.newcastle.edu.au/news/2014/08/noted-works-the-black-war",
+      "https://explore.moadoph.gov.au/people/henry-jeanneret.html",
+      "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians/Chapter_8"
+     ]
+    ]
+   ],
+   "blind": "Almost every Aboriginal word on this card reached print through colonists: a settler bystander whose report of Black Tom a Hobart newspaper printed against the Governor, and James Bonwick, who printed what he chose of Walter George Arthur's letters. The petition of 1846, written by Aboriginal people themselves, survives in archives but was not found in a public-domain printing, and the Aboriginal newspaper on Flinders Island survives in print only in one address by Thomas Brune (1838) that Bonwick reprinted with his own corrections of spelling and punctuation. Bonwick also gives a 'cry' of the Bruny Island station with no speaker or source, which the card does not use. The people killed by roving parties and settlers are not counted in any agreed figure, the women taken by sealers and stock-keepers appear only in settlers' depositions, and the languages of the Tasmanian nations are almost absent from the record, while governors, committees, surgeons and the conciliator Robinson wrote at length.",
+   "reading": [
+    [
+     "James Bonwick, The Last of the Tasmanians; or, The Black War of Van Diemen's Land (1870, Wikisource)",
+     "https://en.wikisource.org/wiki/The_Last_of_the_Tasmanians"
+    ],
+    [
+     "James Bischoff, Sketch of the History of Van Diemen's Land (1832), with the Aborigines Committee report and Arthur's despatches in the Appendix (Project Gutenberg Australia)",
+     "https://www.gutenberg.net.au/ebooks14/1401091h.html"
+    ],
+    [
+     "Ian McFarlane, 'Frontier Conflict', Companion to Tasmanian History (University of Tasmania)",
+     "https://utas.edu.au/library/companion_to_tasmanian_history/F/Frontier%20Conflict.htm"
+    ],
+    [
+     "'Black Line', Defining Moments (National Museum of Australia)",
+     "https://digital-classroom.nma.gov.au/defining-moments/black-line"
+    ],
+    [
+     "Lyndall Ryan, review of Nicholas Clements, The Black War (2014, University of Newcastle)",
+     "https://www.newcastle.edu.au/news/2014/08/noted-works-the-black-war"
+    ],
+    [
+     "Tasmanian Aboriginal History in the Furneaux Region (Flinders Council)",
+     "https://flinders.tas.gov.au/aboriginal-history"
+    ]
+   ],
+   "warn": "Black Tom's words come through a settler bystander and a newspaper whose editor printed them to show up, in Bonwick's words, 'the absurdity' of the Government's approach; the broken English is the reporter's rendering and may be exaggerated. Bonwick (1870) printed extracts selectively and in the language of his time ('Blacks', 'savages'). The 1830 Committee's report calls Aboriginal people savage and wanton; it is quoted as the colony's own justification, not as fact. The Bonwick quotations are from the Wikisource transcription (page scans not checked); the Bischoff quotations were checked against the 1832 printing on archive.org. Spellings vary between sources (Bruny/Bruni, Mannalargenna/Manalagana, Maryann/Mary Anne), and the number moved from Wybalenna in 1847 is given as 46 by Flinders Council and 47 by the Companion to Tasmanian History.",
+   "note": "Research in progress: the text of the 1846 petition to Queen Victoria was found only in a modern documentary collection (Attwood and Markus, 1999), which is not quotable; a public-domain printing or an archive image with a transcription is still being sought. The Flinders Island newspaper survives in quotable print only in Bonwick's corrected reprint of one address, Kickerterpoller's evidence to the Aborigines Committee was not found in a quotable printing, the House of Commons paper of 1831 was read only through Bischoff's reprint, and no current Tasmanian government statement on the Black War was found in quotable form."
+  },
+  {
+   "id": "glencoe1692",
+   "title": "The massacre of Glencoe",
+   "region": "Europe",
+   "where": "Glen Coe, Lochaber, Highland, Scotland; pin: Glencoe village, near the memorial to the MacDonald dead (approximate). The killings took place at several settlements along the glen, including Inverrigan (Innerriggin in the 1695 report) and Auchnaion.",
+   "lat": 56.683,
+   "lon": -5.102,
+   "from": 1692,
+   "to": 1695,
+   "themes": [
+    "Massacre",
+    "War"
+   ],
+   "facts": [
+    [
+     "After William III replaced James II, the government offered a pardon to Highland chiefs who swore allegiance before 1 January 1692. Alexander MacDonald of Glencoe came late, on 31 December 1691, and could not take the oath until 6 January because no magistrate was available at Fort William.",
+     "https://www.britannica.com/event/Massacre-of-Glencoe"
+    ],
+    [
+     "The Glencoe MacDonalds were not bystanders to the war: their chief had joined Graham of Claverhouse's Jacobite army in 1689 and took part in General Buchan's rising, and the Earl of Breadalbane expected reparation for the clan's raids; the Dictionary of National Biography (1893) calls them probably the most inveterate robbers in the Highlands, adding that those they robbed were for the most part Campbells or Lowlanders.",
+     "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Macdonald,_Alexander_(d.1692)"
+    ],
+    [
+     "According to the 1695 commission of inquiry, Captain Robert Campbell of Glenlyon of the Earl of Argyll's regiment came to Glencoe with about six score soldiers around 1 February 1692, showed orders for quartering, and lived on free quarters among the people until before dawn on 13 February, when the soldiers shot the chief in his house and killed people at Innerriggin (Inverrigan), Auchnaion and other places.",
+     "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt"
+    ],
+    [
+     "The order of 12 February 1692 from Major Robert Duncanson to Captain Campbell of Glenlyon, now in the National Library of Scotland, told him to attack at 5 a.m., killing all under seventy and ensuring no escape. The library gives 38 MacDonalds killed by government troops and 40 women and children who died of exposure after their homes were burned.",
+     "https://www.nls.uk/exhibitions/jacobites/william-and-mary/glencoe-massacre"
+    ],
+    [
+     "The five MacDonald witnesses before the commission said that the dead they knew of numbered about 25, and that after the slaughter the soldiers burned houses, barns and goods and drove off more than a thousand horses, cattle and sheep.",
+     "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt"
+    ],
+    [
+     "A royal commission, whose report was signed by Tweeddale, Annandale and six others, reported on 20 June 1695 that the Secretary of State, John Dalrymple, Master of Stair, had exceeded the King's instructions and that his letters were the only warrant for a barbarous murder. The original report is lost; its text survives in a printing made in London in 1703.",
+     "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt"
+    ],
+    [
+     "On 10 July 1695 the Scottish Parliament voted the killing a murder and asked the King to send home Glenlyon, Captain Drummond, Lieutenant Lindsay, Ensign Lundy and Sergeant Barber to be prosecuted, and to give orders about Stair; a draft royal remission (a 'scroll of discharge') was later prepared pardoning Stair for any excess, crime or fault in the matter of Glencoe.",
+     "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt"
+    ],
+    [
+     "Stair's excess of zeal was remitted, and no principal or subordinate agent of the massacre was brought to justice.",
+     "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Macdonald,_Alexander_(d.1692)"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "That it being now evident, to the conviction of the nation, how inhumainly, als weil as unchristianly, the deceist Alexander MacDonald of Glenco, the deceist John MacDonald of Achatriechatan, and too many more of the petitioner's unfortunat family, were murdered and butchered in February, 1692, against the laws of nature and nations, the laws of hospitality, and the publick faith, by a band of men quartered amongst them, and pretending peace, tho' they perpetrated the grossest crueltie under the colour of his Majesties authority;",
+     "who": "John MacDonald of Glencoe, eldest son of the murdered chief, who fled to the hills that morning; petition to the Scottish Parliament 'for himself, and in name of Alexander Macdonald of Achatriechatan, and the poor remanent that is left in that family' (signed, as printed, 'Jo. Donell.')",
+     "date": "26 June 1695",
+     "doc": "'The humble Supplication of John MacDonald of Glenco', no. 104 in Papers illustrative of the political condition of the Highlands of Scotland, 1689–1696 (Maitland Club, Glasgow, 1845), p. 119; a footnote marker after 'February,' is omitted",
+     "url": "https://archive.org/details/papersillustrati00mait/page/119/mode/1up",
+     "lic": "Public domain (written 1695; this printing 1845)"
+    },
+    {
+     "text": "But, on the 13th day of February, being Saturday, about four, or five, in the morning, Lieutenant Lindsay, with a party of the foresaid soldiers, came to old Glenco's house, where, having call'd, in a friendly manner, and got in, they shot his father dead, with several shots, as he was rising out of his bed; and, the mother having got up, and put on her clothes, the soldiers stripp'd her naked, and drew the rings off her fingers with their teeth; as likewise they killed one man more, and wounded another grievously, at the same place.",
+     "who": "John and Alexander MacDonald, sons of the murdered chief, in sworn depositions before the royal commission of inquiry appointed by William III (whose government had ordered the attack), as recorded in the commission's report in reported speech; the sons say they had this from their mother",
+     "date": "deposed 1695, on 13 February 1692",
+     "doc": "Report of the Commission for inquiring into the slaughter of the men of Glenco (20 June 1695, text from a London printing of 1703), in Papers illustrative of the political condition of the Highlands of Scotland (Maitland Club, 1845), p. 105",
+     "url": "https://archive.org/details/papersillustrati00mait/page/105/mode/1up",
+     "lic": "Public domain (written 1695; this printing 1845)"
+    },
+    {
+     "text": "And Ronald Macdonald, indweller in Glenco, farther depones, that he, being living with his father in the little town of Glenco, some of Glenlyon's soldiers came to his father's house, the said 13th day of February, in the morning, and dragg'd his father out of his bed, and knock'd him down for dead, at the door; which the deponent seeing, made his escape, and his father recovering, after the soldiers were gone, got into another house; but this house was shortly burnt, and his father burnt in it; and the deponent came there after, and gathered his father's bones, and burned them.",
+     "who": "Ronald Macdonald, a resident of Glencoe, in his sworn deposition before the royal commission of inquiry appointed by William III (whose government had ordered the attack), as recorded by the commission's clerks in reported speech",
+     "date": "deposed 1695, on 13 February 1692",
+     "doc": "Report of the Commission (1695; 1703 printing), in Papers illustrative of the political condition of the Highlands of Scotland (Maitland Club, 1845), p. 107",
+     "url": "https://archive.org/details/papersillustrati00mait/page/107/mode/1up",
+     "lic": "Public domain (written 1695; this printing 1845)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "the deponent, being one of the party which was at the town where Glenlyon had his quarters, did see several men drawn out of their beds, and, particularly, he did see Glenlyon's own landlord shot by his order, and a young boy of about twelve years of age, who endeavoured to save himself by taking hold of Glenlyon, offering to go any where with him if he would spare his life, was shot dead, by Captain Drummond's order. And the deponent did see about eight persons kill'd, and severall houses burnt, and women flying to the hills, to save their lives.",
+     "who": "James Campbel, in 1692 a soldier in Glenlyon's company and by 1695 a soldier in Stirling Castle, deposing before the commission (report, Maitland Club 1845, p. 108). Just before this passage he deposed that he knew nothing of the design of killing the Glenco men until that morning, when Glenlyon's and Captain Drummond's companies got orders from Glenlyon and their other officers to shoot and kill all the country-men they met with",
+     "date": "deposed 1695, on 13 February 1692",
+     "url": "https://archive.org/details/papersillustrati00mait/page/108/mode/1up"
+    },
+    {
+     "text": "It is said, and may but too easily be believed, that the sufferings of the fugitives were terrible. How many old men, how many women with babes in their arms, sank down and slept their last sleep in the snow; how many, having crawled, spent with toil and hunger, into nooks among the precipices, died in those dark holes, and were picked to the bone by the mountain ravens, can never be known. But it is probable that those who perished by cold, weariness and want were not less numerous than those who were slain by the assassins.",
+     "who": "Thomas Babington Macaulay, Whig historian and admirer of William III, The History of England from the Accession of James II, chapter XVIII (1855; Project Gutenberg volume 4). He gives no source for this passage and says himself that the numbers can never be known",
+     "date": "1855",
+     "url": "https://www.gutenberg.org/cache/epub/2613/pg2613-images.html"
+    }
+   ],
+   "official": [
+    {
+     "text": "If Mackean of Glenco, and that tribe, can be well separated from the rest, it will be a proper vindication of the publick justice to extirpate that sept of thieves:",
+     "who": "William III, additional instructions to Sir Thomas Livingstone, commander-in-chief in Scotland, 'super sign'd, and counter sign'd, by his Majesty', the date marked in Stair's hand; as quoted in the commission's report (Maitland Club 1845, p. 110). His earlier instructions of 11 January allowed rebels who submitted and took the oath to receive quarter",
+     "date": "16 January 1692",
+     "url": "https://archive.org/details/papersillustrati00mait/page/110/mode/1up"
+    },
+    {
+     "text": "I am glad that Glenco did not come in within the time prefix'd; I hope what is done there may be in earnest, since the rest are not in a condition to draw together to help; I think to harry (that is to drive) their cattle, and burn their houses, is but to render them desperate lawless men, to rob their neighbours, but I beleive you will be satisfied it were a great advantage to the nation, that theiving tribe were rooted out and cut off. It must be quietly done, otherwise they will make shift for both their men and their cattle.",
+     "who": "John Dalrymple, Master of Stair, Secretary of State for Scotland, letter to Sir Thomas Livingstone, as quoted in the commission's report (Maitland Club 1845, p. 112); '(that is to drive)' stands in the printed text",
+     "date": "30 January 1692",
+     "url": "https://archive.org/details/papersillustrati00mait/page/112/mode/1up"
+    },
+    {
+     "text": "since the said letters, without any insinuation of any method to be taken that might well separate the Glenco-men from the rest, did, in place of prescribing a vindication of publick justice, order them to be cut off and rooted out in earnest, and to purpose, and that suddenly, and secretly, and quietly, and all on a sudden; which are the express terms of the said letters; and, comparing them, and the other letters, with what ensued, appear to have been the only warrant and cause of their slaughter, which, in effect, was a barbarous murder, perpetrated by the persons depon'd against.",
+     "who": "The royal commission of inquiry (signed Tweeddale, Annandale, Murray and others), fourth conclusion of its report on Secretary Stair's letters (Maitland Club 1845, p. 115). The same report found that the King's own instructions did not warrant the killing",
+     "date": "20 June 1695",
+     "url": "https://archive.org/details/papersillustrati00mait/page/115/mode/1up"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? The MacDonald witnesses before the 1695 commission spoke of about 25 dead whom they knew of. The 1845 editor of the report noted that the report gives 25 but that the number had frequently been estimated as high as 38, citing Laing's History of Scotland. The National Library of Scotland, the National Trust for Scotland and the Dictionary of National Biography give 38 killed; Britannica gives the chief, 33 men, 2 women and 2 children. No contemporary record found for this card counts the deaths in flight: the National Library of Scotland gives 40 women and children dead of exposure, the National Trust says only that many more died, and Macaulay guessed that as many died of cold and want as were shot.",
+     [
+      "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt",
+      "https://www.nls.uk/exhibitions/jacobites/william-and-mary/glencoe-massacre",
+      "https://www.nts.org.uk/visit/places/glencoe/the-glencoe-massacre",
+      "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Macdonald,_Alexander_(d.1692)",
+      "https://www.britannica.com/event/Massacre-of-Glencoe",
+      "https://www.gutenberg.org/cache/epub/2613/pg2613-images.html"
+     ]
+    ],
+    [
+     "Who was responsible? The 1695 commission placed the blame on Stair's letters, which it found exceeded the King's instructions, and cleared the King. But William III had signed the instructions of 16 January 1692 that called it a proper vindication of justice to extirpate 'that sept of thieves' if they could be separated from the rest, and a remission for Stair was drafted rather than a trial. Britannica says the Earl of Breadalbane, the MacDonalds' neighbour and rival, was widely suspected but was not the main instigator; the commission recorded that his chamberlain offered the chief's sons help with their pardon if they would declare Breadalbane clear. The National Trust for Scotland stresses that blame fell on Clan Campbell as a whole, though only a dozen or so Campbells took part.",
+     [
+      "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt",
+      "https://www.britannica.com/event/Massacre-of-Glencoe",
+      "https://www.nts.org.uk/visit/places/glencoe/the-glencoe-massacre"
+     ]
+    ],
+    [
+     "Murder, or 'murder under trust'? The National Trust for Scotland writes that the parliamentary commission found the killings to be murder under trust. In the printed report the commission calls it 'a barbarous murder'; it was the Parliament, in its address of July 1695, that voted the killing a murder and said the soldiers had 'barbarously killed men under trust', and the Dictionary of National Biography quotes the report's finding that it was contrary to the laws of humanity and hospitality. Either way, the record agrees that the killers had been the guests of those they killed.",
+     [
+      "https://www.nts.org.uk/visit/places/glencoe/the-glencoe-massacre",
+      "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt",
+      "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Macdonald,_Alexander_(d.1692)"
+     ]
+    ]
+   ],
+   "blind": "The survivors speak here only through a royal commission appointed by the King whose orders were carried out, in reported speech, and through a printed copy made in 1703 because the original report is lost; the one petition in the survivors' name was written in the formal Scots of a legal supplication. The chief's widow, who died soon after, the other women stripped and driven into the snow, and the children who died of exposure are not heard at all; the mother's account reaches us only through her sons. Nothing in these sources is in Gaelic, the language of the glen. On the other side, the officers who led the killing, Glenlyon, Drummond, Duncanson and Hamilton, did not testify, and only one private soldier's account survives.",
+   "reading": [
+    [
+     "Papers illustrative of the political condition of the Highlands of Scotland, 1689–1696, including the 1695 Glencoe report (Maitland Club, 1845, archive.org)",
+     "https://archive.org/stream/papersillustrati00mait/papersillustrati00mait_djvu.txt"
+    ],
+    [
+     "T. B. Macaulay, The History of England from the Accession of James II, vol. 4, chapter XVIII (1855; Project Gutenberg)",
+     "https://www.gutenberg.org/cache/epub/2613/pg2613-images.html"
+    ],
+    [
+     "The Glencoe massacre (National Library of Scotland, Jacobites exhibition)",
+     "https://www.nls.uk/exhibitions/jacobites/william-and-mary/glencoe-massacre"
+    ],
+    [
+     "The Glencoe Massacre (National Trust for Scotland)",
+     "https://www.nts.org.uk/visit/places/glencoe/the-glencoe-massacre"
+    ],
+    [
+     "Massacre of Glencoe (Britannica)",
+     "https://www.britannica.com/event/Massacre-of-Glencoe"
+    ],
+    [
+     "T. F. Henderson, 'Macdonald, Alexander (d. 1692)', Dictionary of National Biography (1893, Wikisource)",
+     "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Macdonald,_Alexander_(d.1692)"
+    ]
+   ],
+   "warn": "The survivors' words are sworn depositions written down by the commission's clerks in the third person ('depones'), and the report itself survives only in a London printing of 1703. The texts keep 17th-century Scots spelling (Glenco, Innerriggin, Auchnaion, deceist, weil); place names in the glen are spelled several ways. Quotations were checked against page images of the 1845 printing; words broken across a line (e.g. 'endea-voured') are joined. Macaulay wrote vividly and sometimes from tradition; his passage on the snow is a conjecture he says cannot be checked. The card describes killings of sleeping people, including children.",
+   "note": "Research in progress: no Gaelic song or account of the massacre, and no statement by Clan Donald, the Scottish Government or a public body, was found for this card. Major Duncanson's order of 12 February 1692 to Glenlyon (\"to putt all to the sword under 70\") is printed in the same 1845 volume (no. 70, p. 72) and has been checked on the page image, but is not quoted here; the 1845 editor notes that it formed no part of the evidence before the 1695 commission."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
