@@ -11598,6 +11598,685 @@
    ],
    "warn": "The 1930 newspaper texts were read from Papers Past's machine-read (OCR) text, not the page images; obvious OCR slips are repaired and listed in the research log, and a letter-by-letter check against the page images is still needed. Faumuina's words were taken down by the administration, probably through an interpreter (none is named). The 1930 papers use 'native', 'mob' and 'criminals' for Samoans; these are the sources' words. 'Massacre' and 'Genocide' are not used as themes: the number killed and whether the shooting was justified are disputed (see below), and no source read calls the events genocide.",
    "note": "Research in progress: Tamasese's famous dying words were not found in any 1930 or earlier printing (Papers Past's article pages, including a New Zealand Truth article of 22 December 1930 that a search engine linked to the words, could not be opened), so they are not quoted. The League of Nations Permanent Mandates Commission minutes of 1930 and the Mau's petitions to the League were not read. Helen Clark's own full sentence of apology (4 June 2002) is on NZHistory (nzhistory.govt.nz/politics/samoa/towards-independence) but could not be checked from here, and the New Zealand Herald's full text is paywalled; 'today' therefore quotes the Ministry of Foreign Affairs and Trade's account of the apology, which gives Clark's words only in part. An eyewitness passage from the Apia barrister Isi Kronfeld was dropped because its printing could not be verified; other printings of the same story (January to March 1930) were not checked."
+  },
+  {
+   "id": "woundedknee1890",
+   "title": "Wounded Knee",
+   "region": "Americas",
+   "where": "Wounded Knee Creek, Pine Ridge Reservation, South Dakota, USA; pin: the massacre site and mass grave (Cemetery Hill) at Wounded Knee (approximate)",
+   "lat": 43.14,
+   "lon": -102.37,
+   "from": 1890,
+   "to": 1891,
+   "themes": [
+    "Massacre",
+    "War",
+    "Colonial rule"
+   ],
+   "facts": [
+    [
+     "The Ghost Dance was revived in 1889 by the Paiute prophet Wovoka, who foretold that God would restore the earth; the Lakota adapted the dance and wore 'ghost shirts' that they believed would protect them from bullets.",
+     "https://www.britannica.com/event/Wounded-Knee-Massacre"
+    ],
+    [
+     "On 15 December 1890 the reservation agent sent 43 tribal policemen to arrest Sitting Bull; in the struggle roughly nine Hunkpapa were killed, Sitting Bull among them.",
+     "https://www.britannica.com/event/Wounded-Knee-Massacre"
+    ],
+    [
+     "Big Foot (Sitanka) was leading some 350 Miniconjou from the Cheyenne River reservation toward Pine Ridge when the Army, fearing his intentions, ordered the 7th Cavalry to intercept and disarm them; the cavalry, under Col. James W. Forsyth, reached their camp near Wounded Knee Creek on 28 December 1890.",
+     "https://www.britannica.com/event/Wounded-Knee-Massacre"
+    ],
+    [
+     "On 29 December Forsyth demanded that the Miniconjou give up all their firearms; Black Coyote (also called Black Fox) refused to give up his rifle, it went off during a struggle over it, the troops opened fire and the Miniconjou fired back.",
+     "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html"
+    ],
+    [
+     "Forsyth's men had placed four Hotchkiss guns on a hill overlooking the camp; Britannica says modern scholars estimate that 250 to 300 Miniconjou were killed, almost half of them women and children, and that at least 25 soldiers also died, many probably from their own side's fire.",
+     "https://www.britannica.com/event/Wounded-Knee-Massacre"
+    ],
+    [
+     "Mooney, who examined the War Department and Indian Office files, recorded the official figures: 31 soldiers killed according to the Adjutant-General, who also counted 128 Indians killed and 33 wounded; Commissioner Morgan put the Indian dead at 146 and General Miles at about 200; Mooney judged the whole number killed, including those who died later of wounds and exposure, to be very nearly 300.",
+     "https://www.gutenberg.org/ebooks/74335.txt.utf-8"
+    ],
+    [
+     "On 3 January 1891 a burial party put 146 Lakota into a single mass grave; later finds brought the total of dead to more than 250, and bodies were found as far as three miles from the camp.",
+     "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html"
+    ],
+    [
+     "On 19 December 2025 the Wounded Knee Massacre Memorial and Sacred Site Act (Public Law 119-61) provided for about 40 acres of the massacre site to be held by the Oglala Sioux Tribe and the Cheyenne River Sioux Tribe in restricted fee status; the land cannot be transferred without the consent of Congress and the tribes.",
+     "https://www.govinfo.gov/content/pkg/PLAW-119publ61/html/PLAW-119publ61.htm"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "When they had delivered them up, the men were separated from their families, from their tipis, and taken to a certain spot. When the guns were thus taken and the men thus separated, there was a crazy man, a young man of very bad influence and in fact a nobody, among that bunch of Indians fired his gun, and of course the firing of a gun must have been the breaking of a military rule of some sort, because immediately the soldiers returned fire and indiscriminate killing followed.",
+     "who": "Turning Hawk, Lakota leader from Pine Ridge, speaking for a Sioux delegation to the Commissioner of Indian Affairs in Washington, through the interpreter 'Mr Cook' (whom Mooney elsewhere names as the Reverend C. S. Cook), as taken down by the Indian Office's stenographer (government side); he was not at Wounded Knee himself and speaks of what his people heard",
+     "date": "11 February 1891",
+     "doc": "James Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890, Fourteenth Annual Report of the Bureau of Ethnology, part 2 (Washington, 1896), Appendix: The Indian Story of Wounded Knee, p. 885 (from the Report of the Commissioner of Indian Affairs for 1891, vol. 1, pp. 179–181)",
+     "url": "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+     "lic": "Public domain (US government publication, 1896); Project Gutenberg eBook #74335"
+    },
+    {
+     "text": "There was a women with an infant in her arms who was killed as she almost touched the flag of truce, and the women and children of course were strewn all along the circular village until they were dispatched. Right near the flag of truce a mother was shot down with her infant; the child not knowing that its mother was dead was still nursing, and that especially was a very sad sight. The women as they were fleeing with their babes were killed together, shot right through, and the women who were very heavy with child were also killed.",
+     "who": "American Horse, Lakota leader at Pine Ridge and one of the 'friendlies' who had stayed loyal to the government, speaking in the same council to the Commissioner of Indian Affairs, as taken down by the Indian Office's stenographer through an interpreter; he says he went over the field afterwards with police and people from the agency ('a women' is as printed)",
+     "date": "11 February 1891",
+     "doc": "James Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890, Fourteenth Annual Report of the Bureau of Ethnology, part 2 (Washington, 1896), Appendix: The Indian Story of Wounded Knee, p. 885",
+     "url": "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+     "lic": "Public domain (US government publication, 1896); Project Gutenberg eBook #74335"
+    },
+    {
+     "text": "I stood very loyal to the government all through those troublesome days, and believing so much in the government and being so loyal to it, my disappointment was very strong, and I have come to Washington with a very great blame on my heart. Of course it would have been all right if only the men were killed; we would feel almost grateful for it. But the fact of the killing of the women, and more especially the killing of the young boys and girls who are to go to make up the future strength of the Indian people, is the saddest part of the whole affair and we feel it very sorely.",
+     "who": "American Horse, in the same council, as taken down by the Indian Office's stenographer through an interpreter",
+     "date": "11 February 1891",
+     "doc": "James Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890, Fourteenth Annual Report of the Bureau of Ethnology, part 2 (Washington, 1896), Appendix: The Indian Story of Wounded Knee, p. 886",
+     "url": "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+     "lic": "Public domain (US government publication, 1896); Project Gutenberg eBook #74335"
+    }
+   ],
+   "witness": [
+    {
+     "text": "There can be no question that the pursuit was simply a massacre, where fleeing women, with infants in their arms, were shot down after resistance had ceased and when almost every warrior was stretched dead or dying on the ground.",
+     "who": "James Mooney, ethnologist of the US Bureau of Ethnology (a federal agency), who interviewed survivors and participants on both sides and went over the field (Ghost-Dance Religion, 1896, p. 869)",
+     "date": "1896",
+     "url": "https://www.gutenberg.org/ebooks/74335.txt.utf-8"
+    },
+    {
+     "text": "that in spite of the pacific intent of Big Foot and his band, the medicine-man, Yellow Bird, at the critical moment urged the warriors to resistance and gave the signal for the attack; that the first shot was fired by an Indian, and that the Indians were responsible for the engagement; that the answering volley and attack by the troops was right and justifiable, but that the wholesale slaughter of women and children was unnecessary and inexcusable.",
+     "who": "James Mooney, closing part of the conclusion he says he reached after examining the War Department and Indian Office files and talking with survivors and participants (Ghost-Dance Religion, 1896, p. 870; the sentence begins 'After examining all the official papers')",
+     "date": "1896",
+     "url": "https://www.gutenberg.org/ebooks/74335.txt.utf-8"
+    }
+   ],
+   "official": [
+    {
+     "text": "Voluntarily led a party into a ravine to dislodge Sioux Indians concealed therein. He was wounded during this action.",
+     "who": "US Army Medal of Honor citation for First Lieutenant John C. Gresham, 7th U.S. Cavalry; place and date: 'At Wounded Knee Creek, S. Dak., 29 December 1890'; date of issue 26 March 1895 (as listed on the Army's Indian Wars Medal of Honor page)",
+     "date": "issued 26 March 1895",
+     "url": "https://www.army.mil/medalofhonor/citations3.html"
+    },
+    {
+     "text": "Distinguished conduct in battle with hostile Indians .",
+     "who": "US Army Medal of Honor citation for Second Lieutenant Harry L. Hawthorne, 2d U.S. Artillery; place and date: 'At Wounded Knee Creek, S. Dak., 29 December 1890' (as listed on the Army's Indian Wars Medal of Honor page, which prints the date of issue as '1 1 October 1892' and a space before the final period)",
+     "date": "11 October 1892",
+     "url": "https://www.army.mil/medalofhonor/citations3.html"
+    }
+   ],
+   "today": {
+    "text": "the Congress, on the occasion of the one hundredth anniversary of the Wounded Knee Massacre of December 29, 1890, hereby acknowledges the historical significance of this event as the last armed conflict of the Indian wars period resulting in the tragic death and injury of approximately 350-375 Indian men, women, and children of Chief Big Foot's band of Minneconjou Sioux and hereby expresses its deep regret on behalf of the United States to the descendants of the victims and survivors and their respective tribal communities;",
+    "who": "United States Congress, Senate Concurrent Resolution 153 (101st Congress), clause (1), agreed to 25 October 1990 (104 Stat. 5183–5184; clause (1) on p. 5184)",
+    "date": "25 October 1990",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg5183.pdf"
+   },
+   "disputed": [
+    [
+     "Who fired first, and was the fight planned? Mooney (1896) concluded that the medicine man Yellow Bird gave a signal and a young Indian, 'said to have been Black Fox', fired at the soldiers, so that the Indians were responsible for the engagement, although no one had planned trouble. Turning Hawk told the Commissioner in 1891 that one 'crazy man' fired and the soldiers answered with indiscriminate killing. The Encyclopedia of the Great Plains and Britannica say Black Coyote's rifle went off during a struggle over it, Britannica calling it accidental. The Encyclopedia of the Great Plains says the Miniconjou then retrieved their weapons and returned fire; Britannica says there was no significant armed resistance, because the weapons had been confiscated.",
+     [
+      "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+      "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html",
+      "https://www.britannica.com/event/Wounded-Knee-Massacre"
+     ]
+    ],
+    [
+     "How many died? Official figures in 1891 ran from 128 Indians killed (the Adjutant-General) through 146 (Commissioner Morgan) to about 200 (General Miles); Mooney estimated very nearly 300 and Congress in 1990 spoke of the death and injury of about 350 to 375. Britannica gives a modern scholarly estimate of 250 to 300 Lakota dead; for soldiers, the Adjutant-General gave 31 and the Encyclopedia of the Great Plains 25, with Britannica adding that many probably died from their own side's fire.",
+     [
+      "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+      "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg5183.pdf",
+      "https://www.britannica.com/event/Wounded-Knee-Massacre",
+      "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html"
+     ]
+    ],
+    [
+     "Battle or massacre, and the medals: the Army's citations speak of 'battle with hostile Indians', while Mooney called the pursuit 'simply a massacre' and Congress in 1990 named it the Wounded Knee Massacre; Britannica says 20 cavalrymen received the Medal of Honor and that members of the House introduced the Remove the Stain Act in 2019 to rescind them. Defense Secretary Lloyd Austin ordered a review in 2024 after a recommendation in the 2022 defense bill; in September 2025 his successor Pete Hegseth announced that the soldiers would keep their medals, saying the panel had found they should. AP reports give the number as 19 in one printing and 20 in another, and an official could not say whether the panel's report would be published.",
+     [
+      "https://www.army.mil/medalofhonor/citations3.html",
+      "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+      "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg5183.pdf",
+      "https://www.britannica.com/event/Wounded-Knee-Massacre",
+      "https://www.mprnews.org/story/2025/09/26/hegseth-says-wounded-knee-soldiers-will-keep-their-medals-of-honor",
+      "https://www.militarytimes.com/news/pentagon-congress/2025/09/26/hegseth-says-wounded-knee-soldiers-will-keep-their-medals-of-honor/"
+     ]
+    ],
+    [
+     "Who was responsible? Mooney blamed the 'infuriated soldiers' for the butchery but also pointed to new recruits unable to tell men from women in the confusion, and he held the troops' first answering volley justified; the Encyclopedia of the Great Plains says the victims were guilty of no crime and were not engaged in combat. The official side was itself divided: Britannica says General Miles was appalled, stripped Forsyth of his command and investigated, but Forsyth was found innocent and restored to his post. Britannica and the Encyclopedia of the Great Plains both title it a massacre, while the Defense Department's 2025 decision kept the soldiers' awards.",
+     [
+      "https://www.gutenberg.org/ebooks/74335.txt.utf-8",
+      "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html",
+      "https://www.mprnews.org/story/2025/09/26/hegseth-says-wounded-knee-soldiers-will-keep-their-medals-of-honor",
+      "https://www.britannica.com/event/Wounded-Knee-Massacre"
+     ]
+    ]
+   ],
+   "blind": "The Lakota words that survive in these sources were spoken by leaders of the 'friendly' bands at Pine Ridge in a Washington council, through an interpreter, and taken down by the Indian Office; Turning Hawk and American Horse were not in Big Foot's camp. No statement by a survivor of the camp itself was found in a printing free to quote here: their accounts given in later years (for example to a House committee in 1938) could not be reached. The Miniconjou women and children are counted, in figures that disagree, but not heard, while the Army's view survives in medal citations and official tallies.",
+   "reading": [
+    [
+     "James Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890 (Bureau of Ethnology, 1896; Project Gutenberg)",
+     "https://www.gutenberg.org/ebooks/74335.txt.utf-8"
+    ],
+    [
+     "The same, scanned copy (archive.org)",
+     "https://archive.org/stream/ghostdancesioux00moonrich/ghostdancesioux00moonrich_djvu.txt"
+    ],
+    [
+     "Wounded Knee Massacre (Britannica)",
+     "https://www.britannica.com/event/Wounded-Knee-Massacre"
+    ],
+    [
+     "John E. Carter, Wounded Knee Massacre (Encyclopedia of the Great Plains, University of Nebraska–Lincoln)",
+     "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html"
+    ],
+    [
+     "Senate Concurrent Resolution 153, 1990 (104 Stat. 5183, govinfo.gov)",
+     "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg5183.pdf"
+    ],
+    [
+     "Wounded Knee Massacre Memorial and Sacred Site Act, Public Law 119-61 (2025, govinfo.gov)",
+     "https://www.govinfo.gov/content/pkg/PLAW-119publ61/html/PLAW-119publ61.htm"
+    ]
+   ],
+   "warn": "Every Lakota word here passed through an interpreter and a government stenographer, and the speakers were Pine Ridge leaders who had stayed loyal to the government, not survivors of Big Foot's camp. Mooney worked for a federal agency; his book is the fullest early account but he also held the troops' first volley justified. The man said to have fired first appears as Black Fox in Mooney and as Black Coyote in later works; Big Foot is also called Spotted Elk and Sitanka, and Miniconjou is spelled Minneconjou in the 1990 resolution. Casualty figures differ widely between sources. The quotations describe the killing of women, children and infants.",
+   "note": "Research in progress: no Army report of 1891 (Forsyth's reports, the inquiry, the Secretary of War's decision) was read in a public-domain printing, so the official account rests on two medal citations; the next place to look is the Secretary of War's Annual Report for 1891. The 1938 House Committee on Indian Affairs hearing, with survivors' testimony (a quotable government document), was not reached; HathiTrust has a full-view volume of the committee's hearings for 1932–1938 (catalogue record 005860662) that has not been checked for it. Hegseth's 2025 words are known here only from AP's reporting."
+  },
+  {
+   "id": "putumayo1910",
+   "title": "The Putumayo rubber atrocities",
+   "region": "Americas",
+   "where": "The Putumayo rubber district between the Caraparaná and Igaraparaná rivers, then held by Peru and claimed by Colombia; the pin marks La Chorrera, Amazonas, Colombia, the Peruvian Amazon Company's main station",
+   "lat": -1.447,
+   "lon": -72.794,
+   "from": 1903,
+   "to": 1913,
+   "themes": [
+    "Forced labour",
+    "Slavery",
+    "Massacre",
+    "Detention and torture"
+   ],
+   "facts": [
+    [
+     "The Peruvian Amazon Rubber Company was registered in London on 6 September 1907 as the successor to Julio César Arana's firm J. C. Arana y Hermanos; the word 'Rubber' was later dropped from its name.",
+     "https://en.wikipedia.org/wiki/Putumayo_genocide"
+    ],
+    [
+     "In 1904 Arana's firm employed 257 men from Barbados on two-year contracts, and 196 of them ended up in the Putumayo.",
+     "https://en.wikipedia.org/wiki/Putumayo_genocide"
+    ],
+    [
+     "Many of the murders and floggings at the rubber stations were committed by the Barbadian employees on the orders of the Peruvian section chiefs; the editor of Hardenburg's book writes that they were forced to it at their own peril, that it was difficult for them to rebel against the section chiefs' orders, and that some who did rebel were themselves ill-treated and tortured.",
+     "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    ],
+    [
+     "Roger Casement, sent by the British Foreign Office, reported that the Indian population of the region had been put officially at 50,000, and that computations by officials and by people interested in the company's prosperity now put it at 7,000 to 10,000.",
+     "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    ],
+    [
+     "The Colombian state's Centro Nacional de Memoria Histórica writes that the Amazon region, and the Colombian part in particular, saw the capture and enslavement of Indigenous individuals, families and groups until the early twentieth century, and that Colombian traders and rubber entrepreneurs competed with Brazilian and Peruvian traders over 'their Indians'.",
+     "https://www.centrodememoriahistorica.gov.co/descargas/informes2014/putumayoCaucherias/Tomo1-Putumayo.pdf"
+    ],
+    [
+     "In 1911 Peruvian courts issued arrest warrants against company employees, including 215 in June 1911 against employees of the La Chorrera agency, but the company kept operating.",
+     "https://en.wikipedia.org/wiki/Putumayo_genocide"
+    ],
+    [
+     "The British government published Casement's reports in the Putumayo Blue Book on 13 July 1912; Judge Valcárcel issued an arrest warrant against Arana on 10 December 1912, which the Iquitos courts dismissed.",
+     "https://en.wikipedia.org/wiki/Peruvian_Amazon_Company"
+    ],
+    [
+     "Casement was knighted in 1911 for his investigations of human rights abuses in Amazonia; in 1916, after the Easter Rising, he was arrested, convicted of treason, stripped of his knighthood and executed.",
+     "https://casement.ucdavis.edu/biography"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "Por el caucho que sacábamos nos pagaban muy poco, porque por un rollo grande de caucho, de los que llevaban los hombres ya formados de la tribu, daban un cuchillo pequeño. Me daban muy mal maltrato. Frecuentemente nos azotaban con un látigo grueso, hecho de cuero de danta, a unos, extendiéndolos en el suelo y boca abajo, sujetos a cuatro estacas y, a otros, amarrándolos de las manos a la espalda y colgándolos después de un árbol o de una viga de la casa. Cuando dejaban de azotarnos nos echaban en las heridas agua sal caliente. A mí me castigaron en esa forma muchas veces.",
+     "who": "Perú, a Huitoto of the Muinane family, about eighteen years old by his interpreters' estimate, who with his people had gathered rubber for the Casa Arana and carried it to La Chorrera; declared through interpreters (unnamed) while working for the Colombian rubber firm Jaramillo, Mejía y Compañía; the record, filed in 1911 with Colombia's Ministry of Government (then in a border dispute with Peru), does not say who took it down. The interpreters added that they examined his body and saw many deep scars from the floggings on his back. Plain gloss: for the rubber we gathered they paid us very little: for a big roll of rubber, of the kind the grown men carried, they gave a small knife. They treated me very badly. They often flogged us with a thick tapir-hide whip, some stretched face down on the ground tied to four stakes, others with their hands tied behind their backs and then hung from a tree or a beam of the house. When they stopped flogging us they threw hot salt water on the wounds. They punished me that way many times",
+     "date": "1911",
+     "doc": "Declaration of Perú (Archivo General de la Nación, Bogotá, Sección República, Fondo Ministerio de Gobierno, Sección Primera, tomo 677, ff. 177–180), printed as 'Testimonio de un indígena huitoto – muinane' in Centro Nacional de Memoria Histórica, Putumayo: la vorágine de las caucherías. Memoria y testimonio, primera parte (Bogotá, 2014), pp. 159–160",
+     "url": "https://www.centrodememoriahistorica.gov.co/descargas/informes2014/putumayoCaucherias/Tomo1-Putumayo.pdf",
+     "lic": "Public domain (official declaration of 1911); transcription from the Colombian state's Centro Nacional de Memoria Histórica (2014), whose notice permits reproduction without alteration and with citation of the source"
+    },
+    {
+     "text": "Estando en el Cuemañi, llegaban frecuentemente a donde vivíamos muchos indios de los de mi tribu, que venían huidos del Putumayo y me contaron que se habían venido porque los empleados de la Casa Arana los trataban muy mal y no les pagaban nada, que los extendían en el suelo, boca abajo, les amarraban cada píe y cada mano a una estaca y les daban azotes con un látigo grueso, hecho de cuero de danta, hasta dejarles casi los huesos en descubierto y en este estado les echaban agua-sal caliente. A los que morían de los azotes les echaban petróleo y les prendían fuego.",
+     "who": "Marcelo, a Huitoto of the Piedra family, about twenty years old by his interpreters' estimate, declared through interpreters (unnamed) while working for the Colombian rubber firm Jaramillo, Mejía y Compañía; the record, filed in 1911 with Colombia's Ministry of Government (then in a border dispute with Peru), does not say who took it down. Plain gloss: while I was on the Cuemañi, many Indians of my tribe often came to where we lived, having fled the Putumayo, and told me they had come because the Casa Arana's employees treated them very badly and paid them nothing; they stretched them face down on the ground, tied each foot and each hand to a stake and flogged them with a thick tapir-hide whip until the bones almost showed, and then threw hot salt water on them. Those who died of the flogging they doused with petroleum and set on fire",
+     "date": "1911",
+     "doc": "Declaration of Marcelo (Archivo General de la Nación, Bogotá, Sección República, Fondo Ministerio de Gobierno, Sección Primera, tomo 677, ff. 171–176), printed as 'Testimonio de un indígena huitoto – piedra' in Centro Nacional de Memoria Histórica, Putumayo: la vorágine de las caucherías. Memoria y testimonio, primera parte (Bogotá, 2014), pp. 153–154",
+     "url": "https://www.centrodememoriahistorica.gov.co/descargas/informes2014/putumayoCaucherias/Tomo1-Putumayo.pdf",
+     "lic": "Public domain (official declaration of 1911); transcription from the Colombian state's Centro Nacional de Memoria Histórica (2014), whose notice permits reproduction without alteration and with citation of the source"
+    }
+   ],
+   "witness": [
+    {
+     "text": "This was sufficient for them to treat me brutally. For this reason I was tied up with an enormous chain around my waist and put in solitary confinement in one of the cells of La Chorrera. Here I remained ten days, guarded by the sentries, who had orders to shoot me if I attempted to protest against this imprisonment. Once I tried in my agony to speak to this Victor Macedo, but upon hearing my complaints he ordered them to give me a hundred lashes and to cover my mouth so that I could not cry out.",
+     "who": "Daniel Collantes, a non-Indigenous employee of the Arana firm and then the company (he says he spent seven years on the Putumayo, having asked the Arana firm for work in 1902, and was first a fireman for seven months on the launch Mazán at La Chorrera), describing his punishment after he refused Victor Macedo's order to leave the launch and serve Elías Martenegui (also spelled Martinengui) in the forest, because he already knew of the crimes committed there. A sworn letter to W. E. Hardenburg, the American engineer gathering evidence against the company, sworn before the notary Arnold Guichard; printed in Hardenburg, The Putumayo, the Devil's Paradise (1912), chapter VII, pp. 257–258, in English (translator not named)",
+     "date": "17 May 1909 (Iquitos)",
+     "url": "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    },
+    {
+     "text": "Then he hauled the old woman up, her feet were not touching the ground at all. He said to one of the boys, a muchacho: ‘Bring me some leaves—some dry leaves,’ he said, and he put these under the feet of the old woman as she hung there, her feet about a foot or so above the ground; and he then take a box of matches out of his pocket and he light the dry leaves, and the old lady start to burn.",
+     "who": "Stanley Sealey, a Barbadian (British colonial subject) employed by the company, on an expedition led by the company agent Jiménez to hunt Indians who had fled, describing an old Indian woman who would not tell where the others were; as recorded by Roger Casement, the British consul sent in 1910 to investigate, in his report to the Foreign Office, reprinted in Hardenburg, The Putumayo, the Devil's Paradise (1912), chapter VIII, p. 327. Sealey goes on to say that Jiménez had her taken down and ordered an Indian to cut off her head",
+     "date": "events of about 1908; statement taken in 1910",
+     "url": "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    },
+    {
+     "text": "A population officially put at 50,000 should in ten years have grown by natural increase to certainly 52,000 or 53,000 souls, seeing that every Indian marries—a bachelor or spinster Indian is unknown—and that respect for marriage is ingrained in uncivilised Indian nature and love of children, probably the strongest affection these people display. By computations made last year and the year before, by officials and by those interested in the prosperity of the Peruvian Amazon Company, the existing population of the entire region is now put at from 7,000 Indians, the lowest calculation, to 10,000, the highest.",
+     "who": "Roger Casement, British consul, in the further report he handed in on arriving in London in January 1912, as extracted in Hardenburg, The Putumayo, the Devil's Paradise (1912), chapter VIII, p. 336",
+     "date": "January 1912",
+     "url": "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    }
+   ],
+   "official": [
+    {
+     "text": "The Directors have no reason to believe that the atrocities referred to have, in fact, taken place, and indeed have grounds for considering that they have been purposely mis-stated for indirect objects. Whatever the facts, however, may be, the Board of the company are under no responsibility for them, as they were not in office at the time of the alleged occurrences. It was not until your article appeared that the Board were aware of what is now suggested.",
+     "who": "The Secretary of the Peruvian Amazon Company, writing to the Anti-Slavery Society and the London weekly Truth, as printed by C. Reginald Enock in his introduction to Hardenburg, The Putumayo, the Devil's Paradise (1912), p. 30",
+     "date": "September 1909",
+     "url": "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    },
+    {
+     "text": "This Legation categorically denies that the acts you describe, and which are severely punished by our laws, could have taken place without the knowledge of my Government on the Putumayo River, where Peru has authorities appointed direct by the supreme Government, and where a strong military garrison is likewise maintained.",
+     "who": "The Peruvian Legation in London (the editor calls the writer the Peruvian Consul), in a letter of denial published by Truth, as printed by C. Reginald Enock in his introduction to Hardenburg, The Putumayo, the Devil's Paradise (1912), pp. 29–30",
+     "date": "September 1909",
+     "url": "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    },
+    {
+     "text": "Of course, we do not want to be content simply with publishing it, and, as anybody can see who reads the Blue Book, we have not been content simply with bringing the facts to the notice of the Peruvian Government, but we have done all we can by diplomatic means to urge that it was in the interests, and essential to the good name of Peru, that the Peruvian Government, who alone have the theoretical right, to act and take steps to punish the criminals and prevent these things from occurring in future.",
+     "who": "Sir Edward Grey, British Foreign Secretary, in the House of Commons debate on the Putumayo (Hansard, HC Deb 1 August 1912, vol. 41, cc. 2353–2354)",
+     "date": "1 August 1912",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1912/aug/01/putumayo-district-collection-of-rubber"
+    }
+   ],
+   "today": {
+    "text": "El estand de 360 metros cuadrados en la Feria Internacional del Libro de Bogotá tuvo alrededor de 10 mil visitantes, y cuya estética y contenido exaltaban la cultura de las personas de Centro, o gente de La Chorrera, en el Amazonas, pueblos entre los más afectados por el genocidio cauchero.",
+    "who": "Colombia's Ministry of Cultures, report to Congress July 2023 – July 2024, p. 31. Plain gloss: the 360-square-metre stand at the Bogotá International Book Fair had about 10,000 visitors, and its look and content celebrated the culture of the People of the Centre, the people of La Chorrera in Amazonas, among the peoples most affected by the rubber genocide",
+    "date": "July 2024",
+    "url": "https://mincultura.gov.co/transparencia/Documents/4-planeacion-presupuesto-e-informes/MINCULTURAS_Informe_al_Congreso_2023-2024.pdf"
+   },
+   "disputed": [
+    [
+     "How many died? No count was ever made. Casement compared an official population figure of 50,000 (taken from a Peruvian government publication of 1907 by Robuchon) with later estimates of 7,000 to 10,000, and wrote that people died by killing, starvation and disease. The Wikipedia articles report other figures: an infobox range of 32,000 to 40,000 or more deaths, a Barbadian employee's estimate of 40,000, Casement's estimate that seven named section managers had probably killed some 5,000 Indians in seven years, and Judge Rómulo Paredes's estimate that the population fell from 50,000 in 1906 to 8,000 in 1911. The starting figure of 50,000 is itself an estimate, so every death toll built on it is uncertain.",
+     [
+      "https://gutenberg.org/cache/epub/45204/pg45204-images.html",
+      "https://en.wikipedia.org/wiki/Putumayo_genocide",
+      "https://en.wikipedia.org/wiki/Peruvian_Amazon_Company"
+     ]
+    ],
+    [
+     "Who was responsible? In 1909 the company's secretary said the directors had no reason to believe the atrocities took place and bore no responsibility, and Peru's consul in London denied they could have happened without his government's knowledge. The British Foreign Secretary told Parliament in 1912 that Peru alone had 'the theoretical right' to punish the criminals, that Britain had no jurisdiction there, and that it could only press Peru by diplomacy. A contemporary report in The Spectator (June 1913) says the House of Commons select committee found no evidence that would expose the British directors to a charge under the Slave Trade Acts, but could not acquit them of culpable negligence as to labour conditions and found they had not acted speedily enough once told of the atrocities. Arana was never convicted: the Iquitos courts dismissed the warrant against him.",
+     [
+      "https://gutenberg.org/cache/epub/45204/pg45204-images.html",
+      "https://api.parliament.uk/historic-hansard/commons/1912/aug/01/putumayo-district-collection-of-rubber",
+      "https://archive.spectator.co.uk/article/14th-june-1913/3/the-report-of-the-select-committee-appointed-to-in",
+      "https://en.wikipedia.org/wiki/Peruvian_Amazon_Company"
+     ]
+    ],
+    [
+     "Was it genocide? Colombia's Ministry of Cultures speaks of a 'genocidio cauchero' (rubber genocide), and the English Wikipedia article is titled 'Putumayo genocide'; it quotes the historian John Tully that the strict legal definition requires a deliberate attempt to exterminate people but that the standard text on the subject treats the Putumayo killings as such, while its opening sentence speaks of exploitation and 'ethnocide'. The same article notes that Michael Taussig and Alberto Chirif found massacres before Arana's arrival. Because the killing was bound up with forcing people to work, whether there was intent to destroy the peoples as such is a question this card leaves open, and it does not use the theme 'Genocide'.",
+     [
+      "https://mincultura.gov.co/transparencia/Documents/4-planeacion-presupuesto-e-informes/MINCULTURAS_Informe_al_Congreso_2023-2024.pdf",
+      "https://en.wikipedia.org/wiki/Putumayo_genocide"
+     ]
+    ],
+    [
+     "Can the investigators be trusted? The company and Peruvian representatives answered the charges with denials, and the editor of Hardenburg's book prints a Peruvian commissioner's suggestion that some Englishmen were jealous of Peru's good relations with the United States. Casement's reputation was later attacked when diaries said to be his, with descriptions of homosexual acts, were circulated privately among British officials around his trial and execution for treason in 1916; Britannica reports that after years of dispute over their authenticity the passages were generally considered to be in his handwriting.",
+     [
+      "https://gutenberg.org/cache/epub/45204/pg45204-images.html",
+      "https://www.britannica.com/biography/Roger-Casement"
+     ]
+    ]
+   ],
+   "blind": "The Huitoto, Bora, Andoke, Ocaina, Muinane and other peoples who gathered the rubber appear in these sources mostly as numbers and as bodies. Their own words survive here only in two short declarations made through interpreters to Colombian officials, by young men then working for a Colombian rival of the Casa Arana, recorded by an unnamed hand, and in what Barbadian overseers, company employees and a British consul reported them saying. Women's voices are absent, and so are the section chiefs' own accounts of what they did. The Blue Book itself, with Casement's full reports and the Barbadians' complete statements, and the 1913 select committee evidence, could not be read here; Casement's words are quoted from the extracts chosen by Hardenburg's editor, whose book was written to condemn the company.",
+   "reading": [
+    [
+     "W. E. Hardenburg, The Putumayo, the Devil's Paradise, ed. C. Reginald Enock, with extracts from Casement's report (London, 1912; Project Gutenberg)",
+     "https://gutenberg.org/cache/epub/45204/pg45204-images.html"
+    ],
+    [
+     "Centro Nacional de Memoria Histórica, Putumayo: la vorágine de las caucherías. Memoria y testimonio, primera parte (Bogotá, 2014)",
+     "https://www.centrodememoriahistorica.gov.co/descargas/informes2014/putumayoCaucherias/Tomo1-Putumayo.pdf"
+    ],
+    [
+     "Centro Nacional de Memoria Histórica, Putumayo: la vorágine de las caucherías, segunda parte (Bogotá, 2014)",
+     "https://centrodememoriahistorica.gov.co/wp-content/uploads/2020/01/Putumayo.-La-vorágine-de-las-Caucherías.-Tomo-2.pdf"
+    ],
+    [
+     "House of Commons debate on the Putumayo district, 1 August 1912 (Hansard)",
+     "https://api.parliament.uk/historic-hansard/commons/1912/aug/01/putumayo-district-collection-of-rubber"
+    ],
+    [
+     "Slavery in the Putumayo region: US–British joint investigation, Foreign Relations of the United States 1913 (US Office of the Historian)",
+     "https://history.state.gov/historicaldocuments/frus1913/ch106"
+    ],
+    [
+     "John H. Harris, The Peruvian Rubber Crime (London: Anti-Slavery and Aborigines Protection Society, 1914; archive.org)",
+     "https://archive.org/details/peruvianrubbercr00harr"
+    ]
+   ],
+   "warn": "The two Huitoto declarations are quoted in the Spanish of the 1911 record, as transcribed by Colombia's Centro Nacional de Memoria Histórica; the glosses in 'who' are the site's plain summaries, not translations. Both young men spoke through interpreters to officials of Colombia, then in a border dispute with Peru, while working for a Colombian rubber firm that competed with Arana's; the record does not say who took the declarations down, and Colombian rubber traders also enslaved Indians (see facts). The first man (Marcelo) reports what others told him. 'Me daban muy mal maltrato' and 'cada píe' are as printed in the transcription. Collantes's letter (placed under outside witnesses: he was a company employee, not one of the rubber gatherers) and the company and Peruvian statements are given in the English printed in Hardenburg's 1912 book, a book written to expose the company; Collantes's translator is not named. Casement's words are taken from that book's extracts, not from the Blue Book itself. The select committee's findings are taken from a 1913 press summary and Wikipedia, not from the committee report. The Barbadian employees whose evidence Casement recorded were both victims and, by their own and others' accounts, perpetrators of floggings and killings. The theme 'Genocide' is not used because whether there was intent to destroy these peoples as such, rather than to force them to work, remains open (see 'Was it genocide?').",
+   "note": "Research in progress: the Blue Book (Correspondence respecting the treatment of British colonial subjects and native Indians employed in the collection of rubber in the Putumayo district, Cd. 6266, 1912) and the 1913 House of Commons select committee report were not found in any fetchable full text (archive.org, Wikisource and Gutenberg searched); Casement is quoted only from Hardenburg's 1912 extracts, and the committee's findings are given from The Spectator's 1913 summary and Wikipedia. The 1911 Huitoto declarations were checked against the 2014 transcription only, not against the manuscript in the Archivo General de la Nación. President Juan Manuel Santos's apology at La Chorrera in October 2012 and the 2024 apology by Colombia's Minister of Cultures were found only in press reports, not on a government page, and no Peruvian government statement was found."
+  },
+  {
+   "id": "samar1901",
+   "title": "Balangiga and the Samar campaign",
+   "region": "Asia",
+   "where": "The island of Samar, Philippines; pin: the town of Balangiga, Eastern Samar, where Company C of the US 9th Infantry was attacked on 28 September 1901 (approximate)",
+   "lat": 11.11,
+   "lon": 125.39,
+   "from": 1901,
+   "to": 1902,
+   "themes": [
+    "War",
+    "Uprising",
+    "Massacre",
+    "Colonial rule",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "On 28 September 1901 Filipino insurgents armed only with bolo knives attacked Company C of the US 9th Infantry in the town of Balangiga on Samar; of 74 men in the company, 48 were killed, including all the officers, and the relief force found the buildings burning and the dead mutilated.",
+     "https://www.wyohistory.org/encyclopedia/bells-balangiga"
+    ],
+    [
+     "Before the attack the company's commander, Captain Connell, had his men arrest men of the town and force a number of them into daily sanitation details; he also accepted an offer from the chief of police to bring in 80 more workers from the jungle, who were in fact insurgents preparing the attack.",
+     "https://www.wyohistory.org/encyclopedia/bells-balangiga"
+    ],
+    [
+     "A survivor of the company, William J. Gibbs, told the US Senate's Committee on the Philippines in May 1902 that Connell had the townsmen put to work under guard and at one time confined as many as ninety of them in two Sibley tents.",
+     "https://archive.org/stream/affairsinphilip00philgoog/affairsinphilip00philgoog_djvu.txt"
+    ],
+    [
+     "In the campaign that followed, the army carried out a scorched earth policy to deny the insurgents food and the navy blockaded all of Samar's ports so that no food could be brought in. The army also set up a concentration camp system, which Holden calls an emulation of the reconcentrado method; citing McCoy, he writes that up to 10 percent of all Samarnons are estimated to have been held in the camps.",
+     "https://ucalgary.scholaris.ca/server/api/core/bitstreams/d6e66ebc-034a-4a47-8321-52944ba9d185/content"
+    ],
+    [
+     "Major Littleton Waller led a 300-man battalion into Samar in November 1901; in March 1902 he was tried for the summary execution of eleven Filipino prisoners and acquitted. General Jacob H. Smith, who had commanded on Samar, was charged only with conduct to the prejudice of good order and military discipline, sentenced to be admonished, and then retired by President Roosevelt.",
+     "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf"
+    ],
+    [
+     "In early February 1902 Smith gave the press his own tally for the campaign: 19 towns and barrios and 1,662 houses destroyed, 425 insurgents killed and 334 captured. The Samar commander Vicente Lukban was captured on 18 February 1902.",
+     "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf"
+    ],
+    [
+     "The same US Army War College study records violence by the insurgents as well: American sympathizers were commonly assassinated, mutilated or buried alive during the insurrection, and the Balangiga attackers mutilated the bodies of the dead soldiers.",
+     "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf"
+    ],
+    [
+     "US troops took the church bells of Balangiga; two had been displayed at F.E. Warren Air Force Base in Cheyenne, Wyoming, and a third at a US base in South Korea, until they were handed to the Philippine government at a ceremony on 11 December 2018.",
+     "https://2012-2025.eca.state.gov/highlight/historic-church-bells-return-philippines.html"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "It will be observed that the Secretary, after the words \"capable of bearing arms,\" interpolates the words \"and in actual hostilities against the United States.\" These words do not appear in the statement of General Smith's orders made by his own counsel at this trial, as they were quoted in the despatches from Manila, which were never questioned. He said: General Smith did give instructions to Major Waller to \"kill and burn\" \"and make Samar a howling wilderness,\" and he admits that he wanted everybody killed capable of bearing arms, and that he did specify all over ten years of age, as the Samar boys of that age were equally as dangerous as their elders.",
+     "who": "Moorfield Storey and Julian Codman, Boston lawyers and leading anti-imperialists who opposed the war, comparing Secretary Root's account with the words of Smith's own defence counsel at his court-martial as reported in press despatches from Manila (\"Marked Severities\": Root's Record in Philippine Warfare, Boston, 1902, p. 33; on the page the counsel's words begin a new paragraph after 'He said:')",
+     "date": "1902",
+     "url": "https://archive.org/details/markedseverities00bostuoft/page/33/mode/1up",
+     "lic": "Public domain (published 1902)"
+    },
+    {
+     "text": "The principals and other citizens of the pueblo of Villa Real most respectfully state that by the good and admirable qualities of the esteemed commanding officer at this station, Capt. Robert Alexander, Eleventh United States Infantry, who works truly for the pacification of the pueblo and this province, calling to them every moment to lead a law-abiding life, to which reason we attribute to him as the effect of his continued labors the immediate surrender of insurrectos from the mountains of Las Visitas, Talalora, Navatas, Tagacay, Olayan, Pongiharan, San Andres, Bangon, and Buaya, who, during the time of three former commanders and their soldiers refused to surrender to the North American authorities, were pursued by him day and night capturing and killing them and depriving them of their arms and equipments.",
+     "who": "The municipal presidente of Villa Real, Samar, and 65 other signers, petitioning the US commanding general to keep their post commander. Their words survive only in the English printed by the US War Department: General Smith's command collected such petitions 'In reply to a telegram of the 10th instant' from division headquarters and Smith sent them to Manila from Tacloban on 17 February 1902, and the Acting Secretary of War forwarded them to Senator Lodge's Committee on the Philippines on 25 April 1902 as petitions 'asking the retention of United States officers and garrisons'. They were written under military occupation; Holden (2014, pp. 21, 23) notes that Balangiga's own earlier request for a garrison was a ruse (Senate Document No. 323, 57th Congress, 1st session, 1902, p. 22)",
+     "date": "20 January 1902",
+     "url": "https://www.govinfo.gov/content/pkg/SERIALSET-04241_00_00-020-0323-0000/pdf/SERIALSET-04241_00_00-020-0323-0000.pdf",
+     "lic": "Public domain (US government publication, 1902); the document does not say from what language or by whom this petition was translated"
+    },
+    {
+     "text": "The army implemented a ruthless scorched earth policy to deny the insurrectos food and the navy implemented a blockade of all of the island’s ports preventing any food from being imported (Linn, 1993, 2000). The thinking behind this was that if the people had barely enough to eat they would be unwilling to supply the insurgents with food; as Bruno (2010) wrote, “Starving natives would be hard pressed to donate foodstuffs to the insurgency.”",
+     "who": "William N. Holden, University of Calgary, 'The Samar Counterinsurgency Campaign of 1899–1902: Lessons Worth Learning?', Asian Culture and History 6:1 (2014), p. 22, section 3.4; openly licensed, CC BY 3.0 (the words inside his quotation marks are those of a US Army War College paper, a US government work)",
+     "date": "2014",
+     "url": "https://ucalgary.scholaris.ca/server/api/core/bitstreams/d6e66ebc-034a-4a47-8321-52944ba9d185/content"
+    }
+   ],
+   "official": [
+    {
+     "text": "\"I want no prisoners. I wish you to kill and burn: the more you kill and burn, the better you will please me,\" and, further, that he wanted all persons killed who were capable of bearing arms and in actual hostilities against the United States, and did, in reply to a question by Major Waller asking for an age limit, designate the limit as ten years of age.",
+     "who": "Elihu Root, Secretary of War, setting out, in his letter to President Roosevelt of 12 July 1902 reviewing the court-martial, the oral instructions General Jacob H. Smith gave Major Waller on Samar; as quoted by Storey and Codman, \"Marked Severities\": Root's Record in Philippine Warfare (1902), p. 33 (the lead-in, 'the following oral instructions:', is also Root's)",
+     "date": "12 July 1902, on instructions given to Waller on Samar in 1901",
+     "url": "https://archive.org/details/markedseverities00bostuoft/page/33/mode/1up",
+     "lic": "Public domain (published 1902)"
+    },
+    {
+     "text": "General Smith, in his conversation with Major Waller, was guilty of intemperate, inconsiderate, and violent expressions, which, if accepted literally, would grossly violate the humane rules governing American armies in the field, and, if followed, would have brought lasting disgrace upon the military service of the United States. Fortunately, they were not taken literally, and were not followed. No women or children or helpless persons or non-combatants or prisoners were put to death in pursuance of them.",
+     "who": "Elihu Root, Secretary of War, in the same letter to President Roosevelt reviewing Smith's court-martial (as quoted by Storey and Codman, 1902, p. 36); the President then retired Smith from the army",
+     "date": "12 July 1902",
+     "url": "https://archive.org/details/markedseverities00bostuoft/page/36/mode/1up",
+     "lic": "Public domain (published 1902)"
+    },
+    {
+     "text": "On the march to Liruan the second column, fifty men, under Captain Bearss, in accordance with my orders, destroyed all villages and houses, burning in all one hundred and sixty-five.",
+     "who": "Major Littleton W. T. Waller, US Marine Corps, in his official report on operations in Samar; Smith endorsed it with praise and General Chaffee approved it and forwarded it to the War Department on 9 December 1901 (as quoted by Storey and Codman, 1902, p. 38)",
+     "date": "23 November 1901",
+     "url": "https://archive.org/details/markedseverities00bostuoft/page/38/mode/1up",
+     "lic": "Public domain (published 1902)"
+    }
+   ],
+   "today": {
+    "text": "Two of the three bells taken by U.S. troops in 1901 had been displayed at F.E. Warren Air Force Base in Cheyenne, Wyoming, and the third at a U.S. base in South Korea. Roman Catholic prelates and Philippine government officials had pressed for their return.",
+    "who": "US Department of State, Bureau of Educational and Cultural Affairs, 'Historic Church Bells Return to the Philippines' (the bells were handed over at a ceremony in the Philippines on 11 December 2018)",
+    "date": "18 December 2018",
+    "url": "https://2012-2025.eca.state.gov/highlight/historic-church-bells-return-philippines.html"
+   },
+   "disputed": [
+    [
+     "What exactly did Smith order? Root's letter of July 1902 gives Smith's instructions as killing all persons capable of bearing arms 'and in actual hostilities against the United States', with ten years as the age limit. Storey and Codman pointed out that these qualifying words were missing from the version given by Smith's own counsel at the trial, as reported from Manila, in which Smith wanted everybody capable of bearing arms killed and named all over ten because Samar boys of that age were as dangerous as their elders. Holden, citing the historian Miller, gives the order with the qualifying words. Root accepted that Smith had given the instructions and judged his conviction just; Smith was tried only on the lesser charge of conduct to the prejudice of good order.",
+     [
+      "https://en.wikisource.org/wiki/Secretary_Root%27s_Record:%22Marked_Severities%22_in_Philippine_Warfare",
+      "https://ucalgary.scholaris.ca/server/api/core/bitstreams/d6e66ebc-034a-4a47-8321-52944ba9d185/content",
+      "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf"
+     ]
+    ],
+    [
+     "Were the orders carried out? Root wrote that they were not taken literally and that no women, children, non-combatants or prisoners were put to death under them. Waller himself testified that he understood they were not to take prisoners if they were armed, and that he had told his officers they were not sent there to make war on women, children and old men. His critics answered with Waller's own report of a column that burned all villages and houses on one march, approved up the chain of command, and Waller's acquittal for shooting eleven prisoners. Holden, citing the historian Welch, calls the Sixth Separate Brigade's campaign the most widespread killing of Filipino civilians in the war, and describes crop destruction and a food blockade.",
+     [
+      "https://en.wikisource.org/wiki/Secretary_Root%27s_Record:%22Marked_Severities%22_in_Philippine_Warfare",
+      "https://ucalgary.scholaris.ca/server/api/core/bitstreams/d6e66ebc-034a-4a47-8321-52944ba9d185/content",
+      "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf"
+     ]
+    ],
+    [
+     "How many died on Samar? There is no agreed count. Smith's own published tally to early February 1902 was 425 insurgents killed. Holden, citing Young (1979), reports that the island's recorded population fell from 312,192 to 257,715 between October 1901 and March 1902, but he does not say how much of that fall came from killing, hunger, disease or flight. No figure on this card should be read as a count of civilian dead.",
+     [
+      "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf",
+      "https://ucalgary.scholaris.ca/server/api/core/bitstreams/d6e66ebc-034a-4a47-8321-52944ba9d185/content"
+     ]
+    ],
+    [
+     "Massacre or act of war? US accounts, from 1902 to the US Army War College study and the Wyoming encyclopedia, call Balangiga a massacre and stress the surprise at breakfast and the mutilation of the dead. Other accounts put the attack in the context of the garrison's forced labour and confinement of townsmen. A University of Michigan exhibit reports that the company was at first well received, that relations broke down after allegations that soldiers harassed a local girl, after which Connell detained the town's men, and argues that calling the attack a massacre, rather than a coordinated response to the occupation, let the United States present its soldiers as victims and hide its own part in provoking the town. The Philippine government in 2018 spoke of all those who gave their lives in the Filipino-American War.",
+     [
+      "https://www.wyohistory.org/encyclopedia/bells-balangiga",
+      "https://archive.org/stream/affairsinphilip00philgoog/affairsinphilip00philgoog_djvu.txt",
+      "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf",
+      "https://philippines.michiganintheworld.history.lsa.umich.edu/s/exhibit/page/the-war-in-samar",
+      "https://dfa.gov.ph/dfa-news/statements-and-advisoriesupdate/18511-on-the-return-of-the-balangiga-bells"
+     ]
+    ]
+   ],
+   "blind": "No Filipino account of the Samar campaign was found in a quotable primary printing, so the card has no section in the people's own words. The only Filipino words here are a petition from the town of Villa Real asking to keep its US post commander, and it reaches us only through the Americans: printed in the War Department's English, collected by Smith's command and written under occupation, at a time when, as Holden shows for Balangiga, a request for a garrison could be a ruse. The resistance on Samar, led by Vicente Lukban, left letters and orders that survive in the captured Philippine Insurgent Records, but none was found in a primary printing that could be quoted. The people of Balangiga who were confined and made to work, the eleven men Waller had shot, the people held in the camps, and the families driven from burned villages or starved by the blockade are counted and described by Americans, not heard.",
+   "reading": [
+    [
+     "Moorfield Storey and Julian Codman, Secretary Root's Record: \"Marked Severities\" in Philippine Warfare (1902, Wikisource)",
+     "https://en.wikisource.org/wiki/Secretary_Root%27s_Record:%22Marked_Severities%22_in_Philippine_Warfare"
+    ],
+    [
+     "Affairs in the Philippine Islands: Hearings before the Committee on the Philippines of the United States Senate, part 3 (1902, archive.org; testimony of William J. Gibbs at pp. 2284 ff.)",
+     "https://archive.org/stream/affairsinphilip00philgoog/affairsinphilip00philgoog_djvu.txt"
+    ],
+    [
+     "Thomas A. Bruno, Ending an Insurgency Violently: The Samar and Batangas Punitive Campaigns (US Army War College, 2010, DTIC)",
+     "https://apps.dtic.mil/sti/pdfs/ADA522005.pdf"
+    ],
+    [
+     "William N. Holden, The Samar Counterinsurgency Campaign of 1899–1902: Lessons Worth Learning? (Asian Culture and History, 2014, University of Calgary repository)",
+     "https://ucalgary.scholaris.ca/server/api/core/bitstreams/d6e66ebc-034a-4a47-8321-52944ba9d185/content"
+    ],
+    [
+     "Douglas R. Cubbison, The Bells of Balangiga (WyoHistory.org)",
+     "https://www.wyohistory.org/encyclopedia/bells-balangiga"
+    ],
+    [
+     "Petitions of Natives of the Philippine Islands, Senate Document No. 323, 57th Congress (1902, GovInfo)",
+     "https://www.govinfo.gov/content/pkg/SERIALSET-04241_00_00-020-0323-0000/pdf/SERIALSET-04241_00_00-020-0323-0000.pdf"
+    ]
+   ],
+   "warn": "The Villa Real petition was written under military occupation, collected by Smith's command, and survives only in the US War Department's English; it shows what some town officials put on paper, not what Samar thought. Smith's and Root's words reach us here through a 1902 pamphlet by anti-imperialist opponents of the war, and the defence counsel's admission through press despatches quoted in it; the court records themselves (Senate Document 213, 57th Congress, 1903) were not found in an open full text. The card does not use the word genocide: some writers have described the campaign in those terms, but that is not a settled scholarly view. Place names follow the 1902 prints (Liruan, Pongiharan).",
+   "note": "Research in progress: no words of the people of Samar were found in a quotable primary printing, so 'In their own words' is empty; the best leads are Vicente Lukban's proclamations and letters (Taylor exhibits 1323 to 1359, translated by the US War Department, seen only on a secondary transcription site) and the Balangiga presidente Abayan's letter to Lukban (Philippine Insurgent Records), which need a linkable scan of a primary printing. The court-martial records of Smith and Waller and Roosevelt's order retiring Smith (Senate Document 213, 57th Congress, 2nd session) were not found in an open full-text printing; the 1902 Senate hearings were read only as OCR text, which is badly garbled in places, so the Gibbs testimony is summarised rather than quoted."
+  },
+  {
+   "id": "constantinople1204",
+   "title": "The sack of Constantinople, 1204",
+   "region": "Europe",
+   "where": "Constantinople (Istanbul, Turkey); the pin marks Hagia Sophia, the city's great church, which the crusaders stripped",
+   "lat": 41.0086,
+   "lon": 28.9802,
+   "from": 1202,
+   "to": 1204,
+   "themes": [
+    "War",
+    "Massacre"
+   ],
+   "facts": [
+    [
+     "The crusaders had contracted with Venice for a fleet they could not pay for; Doge Enrico Dandolo offered to suspend the debt if they helped take Zara (Zadar), a Christian city under Hungarian control, and in November 1202 they captured it, ignoring Pope Innocent III's veto.",
+     "https://www.britannica.com/event/Crusades/The-Fourth-Crusade-and-the-Latin-empire-of-Constantinople"
+    ],
+    [
+     "A Byzantine prince, Alexius, offered to place the Byzantine church in submission to Rome and to pay the crusaders a large sum if they toppled the reigning emperor; after the crusaders attacked the city and set a destructive fire in 1203, Alexius III fled and Alexius IV was installed with his blind father, Isaac II.",
+     "https://www.britannica.com/event/Crusades/The-Fourth-Crusade-and-the-Latin-empire-of-Constantinople"
+    ],
+    [
+     "In February 1204 the new emperor was murdered and replaced by the courtier Alexius Ducas, who told the crusaders to leave; their assault on the city succeeded on 12 April 1204. For three days the army pillaged at will; then the nobles imposed order and began a more systematic looting of the city.",
+     "https://www.britannica.com/event/Sack-of-Constantinople-1204"
+    ],
+    [
+     "Gunther of Pairis, as cited by the historian Edwin Pears, put the number of inhabitants killed at two thousand, most of them, Pears writes, by Italians who had been expelled from the city earlier and returned with the invaders.",
+     "https://archive.org/stream/cu31924027965221/cu31924027965221_djvu.txt"
+    ],
+    [
+     "Despite their oaths and the threat of excommunication, the crusaders violated the city's holy sanctuaries, destroying, defiling or stealing all they could lay hands on, and many broke their vows to respect the women of Constantinople and assaulted them.",
+     "https://www.britannica.com/event/Crusades/The-Fourth-Crusade-and-the-Latin-empire-of-Constantinople"
+    ],
+    [
+     "Baldwin of Flanders was elected emperor and the Venetian Thomas Morosini was chosen patriarch. When Innocent III heard of the crusaders' conduct he was filled with shame and strongly rebuked them. In 1261 a much-diminished Constantinople was retaken by Michael VIII Palaeologus with Genoese help.",
+     "https://www.britannica.com/event/Crusades/The-Fourth-Crusade-and-the-Latin-empire-of-Constantinople"
+    ],
+    [
+     "Violence also ran the other way: the seizure of power by Andronicus I Comnenus in 1182 led to a massacre of the Westerners living in Constantinople, mostly Pisans and Genoese.",
+     "https://www.britannica.com/biography/Andronicus-I-Comnenus"
+    ],
+    [
+     "The Byzantine official and historian Nicetas Choniates lived through the looting of 1204, was forced to flee Constantinople and moved to Nicaea, seat of the Byzantine court in exile; Britannica calls his account rhetorical but generally objective and concrete, and calls him a fervent Byzantine nationalist.",
+     "https://www.britannica.com/biography/Nicetas-Choniates"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "How shall I begin to tell of the deeds wrought by these nefarious men! Alas, the images, which ought to have been adored, were trodden under foot! Alas, the relics of the holy martyrs were thrown into unclean places! Then was seen what one shudders to hear, namely, the divine body and blood of Christ was spilled upon the ground or thrown about. They snatched the precious reliquaries, thrust into their bosoms the ornaments which these contained, and used the broken remnants for pans and drinking cups,—precursors of Anti-christ, authors and heralds of his nefarious deeds which we momentarily expect.",
+     "who": "Nicetas Choniates, Byzantine official and historian, who lived through the sack and fled the city",
+     "date": "written after April 1204",
+     "doc": "History (Alexii Ducae Imperium), account of the sack, in D. C. Munro's English translation, Translations and Reprints vol. III no. 1, 'The Fourth Crusade', V.3, p. 15",
+     "url": "https://archive.org/details/translationsrepr03univiala/page/15/mode/1up",
+     "lic": "Public domain (Translations and Reprints from the Original Sources of European History, vol. III no. 1, 'The Fourth Crusade', ed. and trans. Dana C. Munro, University of Pennsylvania, Philadelphia, first printed 1896; archive.org copy is an undated pre-1931 printing)"
+    },
+    {
+     "text": "When the sacred vases and utensils of unsurpassable art and grace and rare material, and the fine silver, wrought with gold, which encircled the screen of the tribunal and the ambo, of admirable workmanship, and the door and many other ornaments, were to be borne away as booty, mules and saddled horses were led to the very sanctuary of the temple. Some of these which were unable to keep their footing on the splendid and slippery pavement, were stabbed when they fell, so that the sacred pavement was polluted with blood and filth.",
+     "who": "Nicetas Choniates, Byzantine official and historian, on the stripping of Hagia Sophia (the 'temple'; Munro's footnote identifies the church as St. Sophia)",
+     "date": "written after April 1204",
+     "doc": "History (Alexii Ducae Imperium), account of the sack, in D. C. Munro's English translation, Translations and Reprints vol. III no. 1, 'The Fourth Crusade', V.3, p. 16",
+     "url": "https://archive.org/stream/translationsrepr03univiala/translationsrepr03univiala_djvu.txt",
+     "lic": "Public domain (Translations and Reprints from the Original Sources of European History, vol. III no. 1, 'The Fourth Crusade', ed. and trans. Dana C. Munro, University of Pennsylvania, Philadelphia, first printed 1896; archive.org copy is an undated pre-1931 printing)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "The other churches in the town and outside the town and monasteries in the town and outside the town they plundered all — we cannot tell their number, nor their beauty. They robbed the monks and nuns and priests and some of them they beat to death; and the Greeks and the Varangians, who had remained they drove out of the town.",
+     "who": "The Novgorod First Chronicle, entry for A.D. 1204, written in Orthodox Novgorod (Rus'), outside the events and of the same church as the Byzantines; English translation by Robert Michell and Nevill Forbes, The Chronicle of Novgorod 1016–1471 (Camden Third Series vol. XXV, London 1914), p. 47. The Varangians were the emperor's foreign guard",
+     "date": "13th century (English 1914)",
+     "url": "https://archive.org/stream/chronicleofnovgo00michrich/chronicleofnovgo00michrich_djvu.txt"
+    },
+    {
+     "text": "While the victors were rapidly plundering the conquered city, which was theirs by right of conquest, the abbot Martin began to cogitate about his own share of the booty, and lest he alone should remain empty-handed, while all the others became rich, he resolved to seize upon plunder with his own sacred hands. But, since he thought it not meet to handle any booty of worldly things with those sacred hands, he began to plan how he might secure some portion of the relics of the saints, of which he knew there was a great quantity in the city.",
+     "who": "Gunther of Pairis, a monk on the crusaders' side, writing the story of his abbot, Martin of Pairis, who went on the crusade, drawing on Martin's account; Historia Constantinopolitana, in D. C. Munro's English translation (Translations and Reprints vol. III no. 1, V.4, p. 17; public domain)",
+     "date": "written a few years after 1204 (English 1896)",
+     "url": "https://archive.org/stream/translationsrepr03univiala/translationsrepr03univiala_djvu.txt"
+    },
+    {
+     "text": "You have taken up the Cross, and have sworn on it and on the holy Gospels to us that you would pass over the territory of Christians without shedding blood and without turning to the right hand or to the left. You told us that you had taken up arms against the Saracens only, and that you would steep them in their blood alone. You promised to keep yourselves chaste while you bore the Cross, as became soldiers enrolled under the banner of Christ.",
+     "who": "Edwin Pears, British historian, The Fall of Constantinople, being the story of the Fourth Crusade (New York: Harper & Brothers, 1886), ch. XV, p. 354 (public domain): Pears's own free English rendering, given as direct speech, of Nicetas Choniates's reproach to the crusaders for breaking their crusader oaths. Pears cites 'Nicetas, p. 759' but does not translate closely, so these are Pears's words, not a translation of Choniates; the second-person address ('You ... to us') may be Pears's recasting",
+     "date": "1886 (paraphrasing Choniates, written after April 1204)",
+     "url": "https://archive.org/stream/cu31924027965221/cu31924027965221_djvu.txt"
+    }
+   ],
+   "official": [
+    {
+     "text": "and they showed to the pilgrims that the war was a righteous one; for the Greeks were traitors and murderers, and also disloyal, since they had murdered their rightful lord, and were worse than Jews. Moreover, the bishops said that, by the authority of God and in the name of the pope, they would absolve all who attacked the Greeks.",
+     "who": "The crusade's bishops and clergy (the bishops of Soissons, Troyes and Halberstadt among them) preaching on Sunday 11 April 1204, the day before the final assault, as recorded by Robert de Clari, a knight in the crusading army, The Conquest of Constantinople, ch. LXXIII, in D. C. Munro's English translation (Translations and Reprints vol. III no. 1, V.1, p. 14; public domain)",
+     "date": "April 1204 (written down later by Clari)",
+     "url": "https://archive.org/stream/translationsrepr03univiala/translationsrepr03univiala_djvu.txt"
+    },
+    {
+     "text": "The booty gained was so great that none could tell you the end of it: gold and silver, and vessels and precious stones, and samite, and cloth of silk, and robes vair and grey, and ermine, and every choicest thing found upon the earth. And well does Geoffry of Villehardouin the Marshal of Champagne, bear witness, that never, since the world was created, had so much booty been won in any city.",
+     "who": "Geoffrey of Villehardouin, Marshal of Champagne and one of the crusade's leaders, Chronicle of the Fourth Crusade and the Conquest of Constantinople, section 'The Crusaders occupy the city', trans. Frank T. Marzials (Memoirs of the Crusades, Everyman's Library, London: J. M. Dent, 1908; public domain; Project Gutenberg eBook 6032)",
+     "date": "written some years after 1204 (English 1908)",
+     "url": "https://www.gutenberg.org/cache/epub/6032/pg6032-images.html"
+    }
+   ],
+   "today": {
+    "text": "In particular, on this occasion we cannot forget what happened during the month of April 1204. An army that had set out to recover the Holy Land for Christendom marched on Constantinople, took it and sacked it, pouring out the blood of our own brothers and sisters in the faith. Eight centuries later, how can we fail to share the same indignation and sorrow that Pope Innocent III expressed as soon as he heard the news of what had happened?",
+    "who": "Pope John Paul II, welcome address to Ecumenical Patriarch Bartholomew I, Vatican, para. 3 (Holy See)",
+    "date": "29 June 2004",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2004/june/documents/hf_jp-ii_spe_20040629_bartholomew-i.html"
+   },
+   "disputed": [
+    [
+     "Was the diversion to Constantinople planned? Nicetas Choniates blamed Doge Enrico Dandolo, and nineteenth-century historians argued for a Venetian deal (Mas Latrie; Karl Hopf's supposed treaty of 1202, which Gabriel Hanotaux in 1877 showed was later) or for a plan by Boniface of Montferrat with Philip of Swabia (Paul Riant); Achille Luchaire (1907) argued Innocent III let it happen. Donald Queller and Thomas Madden argued instead for a chain of accidents driven by the unpaid debt, Zara and Alexius's offer. Jonathan Harris's survey reports that many scholars have adopted that view, while newer work (Angold, Harris, Phillips) looks at longer-term causes: Byzantine policy, Western demands for Byzantine money, and the crusaders' sense of honour betrayed.",
+     [
+      "https://repository.royalholloway.ac.uk/items/8ac58e5f-4de8-0317-ac16-a4948a17cacc/8/HarrisCompass.pdf"
+     ]
+    ],
+    [
+     "How many were killed? No reliable count exists. Choniates and the Novgorod chronicler describe killing, rape and desecration in general terms; Edwin Pears (1886) cites Gunther's figure of two thousand inhabitants killed, mostly, he writes, by Italians who had earlier been expelled from the city and returned with the invaders. Britannica's summary box lists the forces as 20,000 crusaders and 30,000 Byzantines and gives the losses on both sides, and civilian losses, as unknown. The figures rest on very few sources.",
+     [
+      "https://archive.org/stream/cu31924027965221/cu31924027965221_djvu.txt",
+      "https://www.britannica.com/event/Sack-of-Constantinople-1204"
+     ]
+    ],
+    [
+     "Who bears the blame? Innocent III condemned the sack, and Pope John Paul II expressed Catholics' 'deep regret' in Athens in 2001 and shared Innocent's 'indignation and sorrow' in 2004. Some historians (summarised by Harris) stress Byzantine politics, the empire's decline before 1204, Western demands for Byzantine money and Alexius's broken promises, and note that Westerners saw Byzantine policy as dishonourable; others treat the sack chiefly as the result of crusader and Venetian greed, which is how Britannica describes its common reputation.",
+     [
+      "https://repository.royalholloway.ac.uk/items/8ac58e5f-4de8-0317-ac16-a4948a17cacc/8/HarrisCompass.pdf",
+      "https://www.vatican.va/content/john-paul-ii/en/speeches/2001/may/documents/hf_jp-ii_spe_20010504_archbishop-athens.html",
+      "https://www.britannica.com/event/Sack-of-Constantinople-1204",
+      "https://sourcebooks.web.fordham.edu/source/1204innocent.asp"
+     ]
+    ]
+   ],
+   "blind": "The Byzantine side speaks here almost only through Nicetas Choniates, a senior official writing as a refugee in Nicaea; the townspeople, monks, nuns and women he and the Novgorod chronicler describe have no words of their own in any public-domain English printing. Other Greek witnesses, such as Nicholas Mesarites, survive in Greek editions and modern translations not quoted here. The crusader side is far better recorded, by a leader (Villehardouin), a knight (Clari) and a monk (Gunther), and the Venetians, who supplied the fleet, speak only through these Frankish writers.",
+   "reading": [
+    [
+     "D. C. Munro (ed. and trans.), The Fourth Crusade, Translations and Reprints vol. III no. 1 (University of Pennsylvania, 1896; archive.org)",
+     "https://archive.org/stream/translationsrepr03univiala/translationsrepr03univiala_djvu.txt"
+    ],
+    [
+     "Geoffrey of Villehardouin, Chronicle of the Fourth Crusade and the Conquest of Constantinople, trans. F. T. Marzials (1908; Project Gutenberg)",
+     "https://www.gutenberg.org/cache/epub/6032/pg6032-images.html"
+    ],
+    [
+     "Edwin Pears, The Fall of Constantinople, being the story of the Fourth Crusade (1886; archive.org)",
+     "https://archive.org/stream/cu31924027965221/cu31924027965221_djvu.txt"
+    ],
+    [
+     "The Chronicle of Novgorod 1016–1471, trans. R. Michell and N. Forbes (1914; archive.org)",
+     "https://archive.org/stream/chronicleofnovgo00michrich/chronicleofnovgo00michrich_djvu.txt"
+    ],
+    [
+     "Jonathan Harris, 'The debate on the Fourth Crusade' (History Compass, 2004; Royal Holloway repository)",
+     "https://repository.royalholloway.ac.uk/items/8ac58e5f-4de8-0317-ac16-a4948a17cacc/8/HarrisCompass.pdf"
+    ],
+    [
+     "Innocent III's letter to the legate Peter of St Marcellus, 1205, trans. James Brundage (Internet Medieval Sourcebook, Fordham University)",
+     "https://sourcebooks.web.fordham.edu/source/1204innocent.asp"
+    ]
+   ],
+   "warn": "All the medieval words here are in English translations of 1886 to 1914: Munro translated Choniates, Clari and Gunther from Greek, Old French and Latin; Pears's version of Choniates is his own free rendering, not a translation, and is therefore placed among the outside witnesses as Pears's words; the Novgorod chronicle is translated from Old Russian. Choniates writes as a grieving, angry refugee and uses heavy religious rhetoric; Villehardouin and Clari write for the crusaders and pass quickly over the killing. Robert de Clari reports the bishops' sermon, including its slur on Jews, as the crusaders' own justification; it is quoted to show their reasoning, not endorsed. 'Genocide' is not used: the sack was the storming and plunder of a city, and no historian cited here describes it as an attempt to destroy a people. Innocent III's 1205 rebuke is described rather than quoted, because the only English version found is a 1962 translation still in copyright.",
+   "note": "Research in progress: Innocent III's letter of 1205 (Register VIII, 126/136; Migne, Patrologia Latina 215, cols. 699–702) could be quoted in Latin, but the archive.org OCR of Migne is too corrupt to copy without the page image. No public-domain English or Greek text of Nicholas Mesarites's eyewitness account was found. Robert de Clari's own Old French (Lauer edition, 1924) was not checked."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
