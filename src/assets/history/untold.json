@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-05",
+ "built": "2026-12-06",
  "stories": [
   {
    "id": "cherokee",
@@ -12945,6 +12945,456 @@
    ],
    "warn": "The survivors' words are sworn depositions written down by the commission's clerks in the third person ('depones'), and the report itself survives only in a London printing of 1703. The texts keep 17th-century Scots spelling (Glenco, Innerriggin, Auchnaion, deceist, weil); place names in the glen are spelled several ways. Quotations were checked against page images of the 1845 printing; words broken across a line (e.g. 'endea-voured') are joined. Macaulay wrote vividly and sometimes from tradition; his passage on the snow is a conjecture he says cannot be checked. The card describes killings of sleeping people, including children.",
    "note": "Research in progress: no Gaelic song or account of the massacre, and no statement by Clan Donald, the Scottish Government or a public body, was found for this card. Major Duncanson's order of 12 February 1692 to Glenlyon (\"to putt all to the sword under 70\") is printed in the same 1845 volume (no. 70, p. 72) and has been checked on the page image, but is not quoted here; the 1845 editor notes that it formed no part of the evidence before the 1695 commission."
+  },
+  {
+   "id": "dinshaway1906",
+   "title": "The Dinshaway (Denshawai) incident",
+   "region": "Middle East",
+   "where": "Dinshaway (Denshawai), a village in Menoufia (Menoufieh) province in the Nile Delta, Egypt; pin: the village",
+   "lat": 30.6003,
+   "lon": 30.8514,
+   "from": 1906,
+   "to": 1908,
+   "themes": [
+    "Colonial rule",
+    "Protest and dissent"
+   ],
+   "facts": [
+    [
+     "On 13 June 1906 five British officers of the army of occupation, out shooting pigeons near the village of Denshawai, were attacked by villagers; Captain Bull died, Major Pine-Coffin's arm was broken, and the other three officers were beaten.",
+     "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+    ],
+    [
+     "The Interior Adviser's résumé of the British officers' evidence says a gun snatched from Lieutenant Porter went off and wounded four people, among them a woman; the provincial governor (Moudir) reported that the villagers believed the officers' guns had set fire to a granary. Major Pine-Coffin gave up his gun and told the others to give up theirs before the beating.",
+     "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+    ],
+    [
+     "The accused were tried at Shibin el-Kom by a Special Tribunal set up under a decree of 1895 for offences against British soldiers; it was presided over by Boutros Pasha Ghali, acting Minister of Justice, with two British and one Egyptian judge (Ahmed Fathy Zaghloul) and a British judge advocate.",
+     "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+    ],
+    [
+     "The Foreign Secretary, Sir Edward Grey, told the House of Commons on 28 June 1906 that 21 of the accused had been convicted and 31 acquitted, and that neither the Egyptian Government nor the British Agency could legally interfere with the Tribunal's decision.",
+     "https://api.parliament.uk/historic-hansard/commons/1906/jun/28/the-egyptian-shooting-affair"
+    ],
+    [
+     "The judgment of 27 June 1906 sentenced four men to be hanged at Denshawai, two to penal servitude for life, one to 15 years, six to 7 years, three to one year's hard labour and 50 lashes, and five to 50 lashes. The four hangings and seven of the eight floggings were carried out at Denshawai on 28 June 1906 (the doctor certified one man unfit to be flogged); the British official in charge, Machell, reported that some few hundred people assembled in front of the village.",
+     "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+    ],
+    [
+     "A post-mortem by the medico-legal expert of the native tribunals, reported in the same papers, found that the blow to Captain Bull's head caused concussion that would not alone have killed him, and that sunstroke contributed to his death.",
+     "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+    ],
+    [
+     "The prisoners still held were released on 7 January 1908 by order of the Khedive with the assent of the British Government, and Grey told the Commons that Denshawai was no longer under any civil disability or penalty.",
+     "https://api.parliament.uk/historic-hansard/commons/1908/feb/04/the-denshawai-affair-release-of-prisoners"
+    ],
+    [
+     "The Encyclopedia of the Modern Middle East and North Africa says the sentences led to protests in Europe and in Egypt, and that the public execution of the convicted peasants caused the rise of Egypt's National Party and the retirement of the British consul general, Lord Cromer.",
+     "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dinshaway-incident-1906"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "On Wednesday (the 20th) the Ministry of the Interior ordered the Police Stores of Cairo to send the gallows to Denchewy, and we assure you, though it was afterwards denied by the Ministry, that the machine and twenty ropes were sent on Wednesday to Denchewy.",
+     "who": "The 'notables and merchants of Cairo' (Cairo notables, not villagers of Dinshaway; Blunt names no individual author), in a Special Report they sent to Wilfrid Scawen Blunt, an English critic of the occupation who printed it; the Tribunal first sat on 24 June and gave judgment on 27 June 1906, so the claim is that the gallows were sent before the trial opened",
+     "date": "1906",
+     "doc": "W. S. Blunt, Atrocities of Justice under British Rule in Egypt (London: T. Fisher Unwin, 2nd ed. 1907), p. 42",
+     "url": "https://archive.org/details/cu31924028673287/page/42/mode/1up",
+     "lic": "Public domain (published 1906–07)"
+    },
+    {
+     "text": "We draw your attention to the fact, which is now a disclosed secret, that Lord Cromer had left the necessary instructions before leaving and appointed the penalties beforehand.",
+     "who": "The 'notables and merchants of Cairo' (Cairo notables, not villagers of Dinshaway), in the same Special Report sent to Blunt",
+     "date": "1906",
+     "doc": "W. S. Blunt, Atrocities of Justice under British Rule in Egypt (2nd ed. 1907), p. 41",
+     "url": "https://archive.org/details/cu31924028673287/page/41/mode/1up",
+     "lic": "Public domain (published 1906–07)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "He was taken to the gallows. On looking at his house he cried out, 'May God compensate us well for this world of meanness, for this world of injustice, for this world of cruelty.' The executioner had then put the rope round his neck and administered it wrongly. The condemned man was not strangled well, so he cried out, \"Make haste, be quick!\"",
+     "who": "Mohammed Derwish Zahran, the last of the four men hanged, as recorded in the Cairo notables' Special Report, which Blunt says took these details from the report of the Mudir (governor) of Menoufieh to the Ministry of the Interior; the Mudir gave the executioner the signal, per the British official Machell's report. Blunt says the Mudir's report was suppressed and is not in the Blue Book. The official doctor's certificate that is in the Blue Book (see The official account) says the hanging was properly performed and death instantaneous in each case, which contradicts this account. Printed by Blunt (Atrocities of Justice, 2nd ed. 1907, p. 63)",
+     "date": "28 June 1906",
+     "url": "https://archive.org/details/cu31924028673287/page/63/mode/1up"
+    },
+    {
+     "text": "No such sentimentality was shewn to Hassan Mahfouz. An Egyptian pigeon farmer who objects to British sport; threatens British officers and gentlemen when they shoot his pigeons; and actually hits those officers with a substantial stick, is clearly a ruffian to be made an example of. Penal servitude was not enough for a man of 60 who looked 70, and might not have lived to suffer five years of it. So Hassan was hanged; but as a special mark of consideration for his family, he was hanged in full view of his own house, with his wives and children and grandchildren enjoying the spectacle from the roof. And lest this privilege should excite jealousy in other households, three other Denshavians were hanged with him.",
+     "who": "George Bernard Shaw, Irish playwright, writing in bitter irony in 'The Denshawai Horror', part of the Preface for Politicians to John Bull's Other Island (New York: Brentano's, 1907), p. l",
+     "date": "1907",
+     "url": "https://archive.org/details/cu31924012967125/page/n55/mode/1up"
+    }
+   ],
+   "official": [
+    {
+     "text": "The prisoners had a perfectly fair trial, by a very well constituted Court, all the members of which spoke Arabic, in which language most of the proceedings were conducted. I consider that the sentences, though severe, were just and necessary. I can see nothing reprehensible in the manner in which they were executed.",
+     "who": "Lord Cromer, British Agent and Consul-General in Egypt, memorandum dated 20 Mansfield Street, 12 July 1906, printed in Egypt No. 3 (1906), Cd. 3086, p. 20",
+     "date": "12 July 1906",
+     "url": "https://archive.org/details/the-attack-on-british-officers-at-denshawai-1906/page/n21/mode/1up"
+    },
+    {
+     "text": "Are we to go back to the abuses of the past? Surely not. In that case there is only one course to be pursued. It is that which the Government has been steadily pursuing for some years past—namely, gradually to reform the system where experience has shown that reform is necessary, to educate the people, and to wait patiently for the result. I should, however, add that during the period of transition, which will certainly last for many years, it is very desirable that punishment, more especially in exceptional cases, should be prompt and severe.",
+     "who": "Lord Cromer, same memorandum, answering critics who said Egypt's courts were too far in advance of the population (Egypt No. 3 (1906), Cd. 3086, p. 23)",
+     "date": "12 July 1906",
+     "url": "https://archive.org/details/the-attack-on-british-officers-at-denshawai-1906/page/n24/mode/1up"
+    },
+    {
+     "text": "The hanging was properly performed, death being instantaneous in each case.",
+     "who": "Dr Harold Nolan, Medico-Legal Expert to the Native Courts, in his certificate of 30 June 1906 on the executions and floggings at Denshawai on 28 June (Inclosure 2 in No. 14, Egypt No. 3 (1906), Cd. 3086, p. 20). It contradicts the account of Zahran's hanging that Blunt prints; the Mudir's report behind that account was not published and cannot be checked.",
+     "date": "30 June 1906",
+     "url": "https://archive.org/details/the-attack-on-british-officers-at-denshawai-1906/page/n21/mode/1up"
+    }
+   ],
+   "disputed": [
+    [
+     "Was the attack planned? The Tribunal's judgment held that the crime was committed intentionally and with premeditation, citing the fire and the sudden growth of the crowd, and Cromer's despatch, passing on the Interior Adviser's résumé, called the fire probably a preconcerted signal. Blunt, who sided with the villagers, argued there was no evidence of premeditation, that by Pine-Coffin's own evidence the village had only minutes' notice of the shooting, and that the villagers were roused mainly by the gunshot wounds; the Moudir reported that the villagers believed the officers' guns had started the fire.",
+     [
+      "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt",
+      "https://archive.org/stream/cu31924028673287/cu31924028673287_djvu.txt"
+     ]
+    ],
+    [
+     "What killed Captain Bull? The judgment treated his death as caused by the blows; the official post-mortem said the concussion would not alone have killed him and sunstroke contributed, after he ran for help in the heat. Blunt argued the evidence did not prove even manslaughter; the Encyclopedia of the Modern Middle East and North Africa says he died most probably of sunstroke.",
+     [
+      "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt",
+      "https://archive.org/stream/cu31924028673287/cu31924028673287_djvu.txt",
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dinshaway-incident-1906"
+     ]
+    ],
+    [
+     "Was the trial fair and the sentence fixed in advance? Cromer called the trial perfectly fair and the sentences just and necessary, while saying he opposed public executions except in very special cases and that the 1895 decree should be revised. The Cairo notables told Blunt that the gallows and ropes were sent to the village before the trial and that Cromer had fixed the penalties beforehand; by their own account the Ministry of the Interior denied the first claim. No document in these sources settles the question.",
+     [
+      "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt",
+      "https://archive.org/stream/cu31924028673287/cu31924028673287_djvu.txt"
+     ]
+    ],
+    [
+     "Did British soldiers kill a villager? One villager died and another was wounded at Sersena, near Denshawai, around the time of the clash (these papers give no date); the acting British agent, Findlay, wrote that this was furnishing the basis for the outcry in Egypt but that there was no conclusive evidence that the British patrol was responsible, and Machell reported that the wounded man blamed one of his own enemies. These sources record no trial for the death.",
+     [
+      "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+     ]
+    ]
+   ],
+   "blind": "No villager of Dinshaway speaks in his or her own hand in these sources. The two passages under 'In their own words' are by Cairo notables and merchants, not villagers: Egyptians under the same occupation, with no individual author named in Blunt's printing, and making allegations rather than describing what they lived through. The words of the hanged men reach us through the report of the governor who presided at their execution, a report that is not in the Blue Book, passed on by those notables to an English critic; the official doctor's certificate contradicts that account of the hanging. The villagers' testimony at the trial was printed in a further Blue Book (Egypt No. 4, 1906) that was not found online. The wounded woman is not named in the British papers used here and is not heard at all, while the officers, Cromer, Findlay and the Foreign Secretary are quoted in full in the Blue Book and Hansard.",
+   "reading": [
+    [
+     "Egypt No. 3 (1906): Correspondence respecting the attack on British officers at Denshawai, Cd. 3086 (archive.org)",
+     "https://archive.org/stream/the-attack-on-british-officers-at-denshawai-1906/1906-007259_complete_djvu.txt"
+    ],
+    [
+     "Wilfrid Scawen Blunt, Atrocities of Justice under British Rule in Egypt (2nd ed., 1907, archive.org)",
+     "https://archive.org/stream/cu31924028673287/cu31924028673287_djvu.txt"
+    ],
+    [
+     "George Bernard Shaw, John Bull's Other Island and Major Barbara, with the Preface for Politicians (Brentano's, 1907, archive.org)",
+     "https://archive.org/stream/cu31924012967125/cu31924012967125_djvu.txt"
+    ],
+    [
+     "Arthur Goldschmidt, 'Dinshaway Incident (1906)', Encyclopedia of the Modern Middle East and North Africa (encyclopedia.com)",
+     "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dinshaway-incident-1906"
+    ],
+    [
+     "House of Commons, 28 June 1906: 'The Egyptian Shooting Affair' (Hansard)",
+     "https://api.parliament.uk/historic-hansard/commons/1906/jun/28/the-egyptian-shooting-affair"
+    ]
+   ],
+   "warn": "The two Egyptian passages reach us only in Blunt's English printing; the book does not say whether the Cairo notables wrote in English or were translated, nor who translated the Mudir's report. Blunt campaigned against the occupation and Shaw writes as a satirist; Cromer and his officials defended the sentences. Names are spelled differently in each source (Denshawai, Denchewy, Dinshaway; Hassan Mahfouz or Mahfuz). The texts describe hangings and floggings.",
+   "note": "Research in progress: the trial proceedings with the villagers' evidence (Egypt No. 4, 1906) and contemporary Egyptian writing in Arabic (Mustafa Kamil's al-Liwa, the poems of Hafez Ibrahim and Ahmad Shawqi) were not found in a reachable public-domain text, and no Egyptian government statement on the anniversary was found on a government site."
+  },
+  {
+   "id": "bikini1946",
+   "title": "Bikini Atoll and the nuclear tests",
+   "region": "Oceania",
+   "where": "Bikini Atoll, Marshall Islands (the pin marks the atoll; Rongerik, Kili, Rongelap and Utirik lie to the east and south)",
+   "lat": 11.58,
+   "lon": 165.38,
+   "from": 1946,
+   "to": 1978,
+   "themes": [
+    "Removal and dispossession",
+    "Colonial rule",
+    "Protest and dissent"
+   ],
+   "facts": [
+    [
+     "Before the 1946 tests the 167 Marshallese of Bikini were 'convinced to evacuate temporarily' and moved to Rongerik Atoll, which had inadequate water and resources to support them; they were then moved for a time to Kwajalein and afterwards to Kili.",
+     "https://www.nps.gov/articles/000/marshall-islands.htm"
+    ],
+    [
+     "A 1984 Defense Nuclear Agency history records that Bikini was evacuated on 7 March 1946, that the 167 Bikinians arrived at Rongerik the next day, and that on 3 November 1948 they were resettled on Kili, about 400 miles southeast of Bikini.",
+     "https://www.dtra.mil/Portals/125/Documents/NTPR/newDocs/ANTHReport/1946 - DNA 6032F.pdf"
+    ],
+    [
+     "Operation Crossroads began at Bikini in 1946 with the first peacetime atomic test on 1 July and the first underwater atomic explosion on 25 July; further tests, some of them thermonuclear, followed from 1954 to 1958.",
+     "https://www.britannica.com/print/article/65176"
+    ],
+    [
+     "The United States carried out 67 nuclear tests in the northern Marshall Islands between 1946 and 1958, the US Department of the Interior told Congress in 2021.",
+     "https://www.doi.gov/ocl/marshall-islands-nuclear-legacy"
+    ],
+    [
+     "The 1954 'Castle Bravo' test over Bikini put dangerous levels of radioactive fallout on the inhabited atolls of Rongelap and Utrik (Utirik).",
+     "https://www.everycrsreport.com/files/20050516_RL32811_cce0556a6cab1b1457795ff3625c41be4c5e11d3.html"
+    ],
+    [
+     "In 1972 about 100 people moved back to Bikini, where radiation was thought to have fallen to safe levels; in May 1978 scientists found high strontium levels in well water and 'excessively high' cesium-137 in residents' bodies, and the people were evacuated again.",
+     "https://www.nps.gov/articles/000/marshall-islands.htm"
+    ],
+    [
+     "Under the Compact of Free Association the United States gave $150 million for test-related compensation as a 'full and final settlement'. In 2001 the Marshall Islands Nuclear Claims Tribunal awarded the people of Bikini $278 million for loss of use, $251 million for restoration and $34 million for hardship; by 2005 the fund was nearly depleted. The Marshall Islands' Changed Circumstances Petition to Congress, first submitted in September 2000, seeks the unpaid property awards, $563 million of them for Bikini.",
+     "https://www.everycrsreport.com/files/20050516_RL32811_cce0556a6cab1b1457795ff3625c41be4c5e11d3.html"
+    ],
+    [
+     "Bikini Atoll is a World Heritage site, but the National Park Service says it is not yet safe for residents to return because of radioactive contamination; the descendants of the 1946 community live on other Marshallese islands, in Majuro, in the United States and elsewhere.",
+     "https://www.nps.gov/articles/000/marshall-islands.htm"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a great deal to the Marshallese. It means more than just a place you can plant your food crops and build your houses; or a place where you can bury your dead. It is the very life of the people. Take away their land and their spirits go also.",
+     "who": "The Marshallese people, in a petition to the United Nations signed by eleven members of the Marshallese Congress Hold-Over Committee and 100 other Marshallese citizens, written after the Bravo fallout of 1 March 1954 (printed in full in a US Mission telegram, FRUS 1952–1954, vol. III, doc. 933, p. 1480)",
+     "date": "20 April 1954",
+     "doc": "Petition from the Marshallese people (UN file T/PET.10/28 on the UN-circulated copy in the National Security Archive scan), as printed in the telegram of US Deputy Representative Wadsworth to the State Department, 3 May 1954, Foreign Relations of the United States 1952–1954, vol. III, document 933, p. 1480",
+     "url": "https://history.state.gov/historicaldocuments/frus1952-54v03/d933",
+     "lic": "Public domain: UN petition document (1954) as printed in a US government publication (FRUS). A scan of the UN-circulated copy is at https://nsarchive.gwu.edu/sites/default/files/documents/s9j6zr-s789b/27.pdf"
+    },
+    {
+     "text": "As you know, the U.S. Government moved us off our atoll in 1946 and conducted 23 atomic and hydrogen bomb tests there over the next 12 years, including the largest bomb tests in U.S. history. Meanwhile, our people were moved first to Rongerik Atoll, where we nearly starved to death, then briefly to Kwajalein, and then finally to Kili in 1948. Sadly, Kili remains home to most Bikinians more than 53 years after the testing began, and life there remains difficult. Kili is a single island. It has no lagoon.",
+     "who": "Senator Henchi Balos, Bikini Atoll's representative in the Nitijela (Marshall Islands parliament), in a prepared statement to the US House of Representatives",
+     "date": "1999 (hearing of 11 May 1999)",
+     "doc": "'The Status of Nuclear Claims, Relocation and Resettlement Efforts in the Marshall Islands', hearing before the House Committee on Resources, 106th Congress, Serial No. 106-26, additional material: Statement of Senator Henchi Balos",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-106hhrg57451/html/CHRG-106hhrg57451.htm",
+     "lic": "Public domain (US congressional hearing record)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "As of December 2004, the NCT had paid $71 million on personal injury awards totaling over $85 million to 1,917 individuals. Over 40% of awardees died before receiving full compensation due to lack of funds and the pro-rated basis of making payments.",
+     "who": "Congressional Research Service (Thomas Lum, coordinator, and others), the US Congress's own research service (part of the US government that ran the tests, not an independent observer), report RL32811 'Republic of the Marshall Islands Changed Circumstances Petition to Congress', p. CRS-9 (NCT = the Marshall Islands Nuclear Claims Tribunal; these are personal-injury awards to all claimants, not only Bikinians)",
+     "date": "updated 16 May 2005",
+     "url": "https://www.everycrsreport.com/files/20050516_RL32811_cce0556a6cab1b1457795ff3625c41be4c5e11d3.html"
+    }
+   ],
+   "official": [
+    {
+     "text": "As the petitioners rightly imply, the United States would not have been conducting such tests if it had not been determined after very careful study that they were required in the interests of general peace and security. The selection of test sites in this particular area was made only after very careful examination of the alternative possibilities, and in an effort to insure that the tests were carried out with least possible danger.",
+     "who": "Henry Cabot Lodge Jr., US Representative to the United Nations, answering the Marshallese petition (US Mission to the UN, Press Release No. 1917; FRUS 1952–1954, vol. III, document 940)",
+     "date": "14 May 1954",
+     "url": "https://history.state.gov/historicaldocuments/frus1952-54v03/d940"
+    },
+    {
+     "text": "(a) The Government of the United States accepts the responsibility for compensation owing to citizens of the Marshall Islands, or the Federated States of Micronesia, (or Palau) for loss or damage to property and person of the citizens of the Marshall Islands, or the Federated States of Micronesia, resulting from the nuclear testing program which the Government of the United States conducted in the Northern Marshall Islands between June 30, 1946, and August 18, 1958.",
+     "who": "Compact of Free Association between the United States and the Marshall Islands, Title One, Article VII, Section 177 (in force 1986; text as restated in the amended Compact, US Public Law 108-188, 2003)",
+     "date": "1986 (restated 2003)",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ188/html/PLAW-108publ188.htm"
+    },
+    {
+     "text": "The period of relocation to Rongerik Atoll from 1946 to 1947 was the most severe with the Bikini community suffering from starvation. The period of habitation in Kili up to 1982 also presented severe hardships to the People of Bikini with frequent food shortages and no available lagoon resources.",
+     "who": "Nuclear Claims Tribunal of the Republic of the Marshall Islands (set up under the Section 177 Agreement), Memorandum of Decision and Order, In the Matter of the People of Bikini, et al., NCT No. 23-04134, Summary",
+     "date": "5 March 2001",
+     "url": "https://bikiniatoll.com/Nuclear%20Claims%20Tribunal%20Dec.pdf"
+    }
+   ],
+   "today": {
+    "text": "But it fell short of its mandate - today, our nation bears the legacy of 67 atmospheric nuclear tests between 1946 and 1958, which pose profound contemporary challenges. And while we acknowledge important actions by the former administering authority, the US, significant disagreement remains, including ultimate responsibility for what remains today. Our communities seek justice, a clean environment and safe return to their homes.",
+    "who": "Hilda Heine, President of the Republic of the Marshall Islands, general debate of the 80th UN General Assembly ('it' is the UN Trusteeship Council, which oversaw the US administration of the islands)",
+    "date": "24 September 2025",
+    "url": "https://gadebate.un.org/sites/default/files/gastatements/80/mh_en.pdf"
+   },
+   "disputed": [
+    [
+     "Did the Bikinians consent in 1946? Commodore Ben Wyatt's first report to the Navy said the leader, Juda, answered at once that the people were proud to take part and happy to move; in a later version Wyatt said they met first and Juda relayed their decision. The National Security Archive's editors (Burr, 2016) argue that acquiescence was shaped by gratitude to the Americans and a sense of vulnerability, and quote a Bikinian who later said they felt they had no choice but to obey. The Nuclear Claims Tribunal (2001) records that the people were told they could return after Operation Crossroads, and quotes the anthropologist Robert Kiste that the Bikinians did not want to be relocated.",
+     [
+      "https://nsarchive.gwu.edu/briefing-book/environmental-diplomacy-nuclear-vault/2016-07-22/bikini-bomb-tests-july-1946",
+      "https://bikiniatoll.com/Nuclear%20Claims%20Tribunal%20Dec.pdf"
+     ]
+    ],
+    [
+     "How much harm did the fallout do? The US told the UN in May 1954 that there was no medical reason to expect permanent after-effects on the health of the 236 people exposed after Bravo. The US National Cancer Institute later estimated about 530 additional lifetime cancers among the 14,000 Marshall Islands residents exposed to the testing as a whole; the Marshall Islands' 2000 petition to Congress argued that thyroid doses on Rongelap and Utrik had been underestimated by 10 to 20 times. CRS reports these figures without endorsing the petition's claim. The US assurance did not hold on its own government's record: in 1977 Congress provided $25,000 to each resident of Rongelap or Utrik on 1 March 1954 who suffered from a thyroid problem or radiation-related cancer (CRS, Appendix A). What remains in dispute is the scale of the harm, not whether there was any.",
+     [
+      "https://history.state.gov/historicaldocuments/frus1952-54v03/d940",
+      "https://www.everycrsreport.com/files/20050516_RL32811_cce0556a6cab1b1457795ff3625c41be4c5e11d3.html"
+     ]
+    ],
+    [
+     "Is the compensation question closed? The US position is that the Compact's $150 million was a 'full and final settlement' and that the Section 177 Agreement settled all claims, past, present and future; a State Department report of November 2004 concluded that the Marshall Islands' request did not qualify as 'changed circumstances' under Article IX of the Agreement. The Marshall Islands government's Changed Circumstances Petition to Congress (first submitted in September 2000, as summarised by CRS in 2005) seeks the unpaid tribunal awards, including $563 million for Bikini, and its president told the UN in 2025 that significant disagreement remains over ultimate responsibility.",
+     [
+      "https://www.everycrsreport.com/files/20050516_RL32811_cce0556a6cab1b1457795ff3625c41be4c5e11d3.html",
+      "https://www.doi.gov/ocl/marshall-islands-nuclear-legacy",
+      "https://gadebate.un.org/sites/default/files/gastatements/80/mh_en.pdf"
+     ]
+    ]
+   ],
+   "blind": "Most of the written record of the removal is American: Navy cables, Defense Nuclear Agency histories, State Department telegrams and congressional reports. The Bikinians' consent in 1946 survives only in the reports of the officer who asked for it. Marshallese words reach print mainly where they addressed American or international bodies: a 1954 petition to the UN, testimony to Congress, claims before the Nuclear Claims Tribunal. The 1954 petition came from the Marshallese Congress Hold-Over Committee, not from the Bikinians themselves; no Bikinian words from 1946 to 1954 are quoted. Those texts were written by leaders and lawyers for an audience that controlled money and land. The voices of the people who went hungry on Rongerik, and of Rongelap and Utirik families after the fallout, are in oral histories and modern books under copyright, and are not quoted here.",
+   "reading": [
+    [
+     "William Burr (ed.), 'Bikini A-Bomb Tests July 1946', National Security Archive Briefing Book 555 (2016), with the declassified Navy cables",
+     "https://nsarchive.gwu.edu/briefing-book/environmental-diplomacy-nuclear-vault/2016-07-22/bikini-bomb-tests-july-1946"
+    ],
+    [
+     "Congressional Research Service, Republic of the Marshall Islands Changed Circumstances Petition to Congress, RL32811 (2005, EveryCRSReport)",
+     "https://www.everycrsreport.com/files/20050516_RL32811_cce0556a6cab1b1457795ff3625c41be4c5e11d3.html"
+    ],
+    [
+     "Nuclear Claims Tribunal, Memorandum of Decision and Order, In the Matter of the People of Bikini (2001, Bikini local government site)",
+     "https://bikiniatoll.com/Nuclear%20Claims%20Tribunal%20Dec.pdf"
+    ],
+    [
+     "OHCHR, report A/HRC/57/77 on the human rights of the people of the Marshall Islands and the nuclear legacy (2024, UN Digital Library)",
+     "https://digitallibrary.un.org/record/4076891"
+    ],
+    [
+     "James P. Delgado, Daniel J. Lenihan and Larry E. Murphy, The Archeology of the Atomic Bomb (National Park Service, 1991)",
+     "https://micronesia.csu.edu.au/Marshalls/html/SCRU/atomicone.pdf"
+    ],
+    [
+     "Foreign Relations of the United States 1952–1954, vol. III: the 1954 Marshallese petition and the US reply (Office of the Historian)",
+     "https://history.state.gov/historicaldocuments/frus1952-54v03/d933"
+    ]
+   ],
+   "warn": "Place names vary: the 1954 petition writes 'Uterik' and CRS writes 'Utrik' for Utirik. The petition is quoted from the State Department telegram that carried its text; the UN-circulated scan is rougher. The Nuclear Claims Tribunal dates the Rongerik period 1946 to 1947, although other records place the move from Rongerik in 1948. Counts and dates differ by source: CRS gives both 1968 and June 1969 for the first return to Bikini, the National Park Service 1972; 167 or 166 people removed in 1946; 236 (Lodge) or over 250 (CRS) people exposed after Bravo; 23 tests at Bikini (Senator Balos's figure) and 67 in the Marshall Islands. The Lodge and Compact texts state the US government's own case; the tribunal was set up by agreement between the two governments and its awards were not fully paid.",
+   "note": "Research in progress: the 1946 exchange in which Juda is often quoted as saying that everything is in the hands of God was not found in a Navy or other public-domain record whose wording could be checked, so it is not quoted. Bikinian statements to the UN Trusteeship Council (Henchi Balos and Tomaki Juda, 1980, 1981 and 1984, verbatim records T/PV.1499, 1510 and 1566) could not be opened. No first-hand account of Rongerik by a Bikinian was found in a quotable source."
+  },
+  {
+   "id": "harrying1069",
+   "title": "The Harrying of the North",
+   "region": "Europe",
+   "where": "Northern England between the Humber and the Tees, and north to Durham; pin: York, where William spent Christmas 1069",
+   "lat": 53.96,
+   "lon": -1.08,
+   "from": 1069,
+   "to": 1070,
+   "themes": [
+    "War",
+    "Uprising",
+    "Famine",
+    "Slavery"
+   ],
+   "facts": [
+    [
+     "The Anglo-Saxon Chronicle, under the year 1068, says that King William gave Earl Robert the earldom of Northumberland, and that the landsmen attacked him in the town of Durham and slew him and nine hundred men with him.",
+     "https://www.gutenberg.org/cache/epub/657/pg657.txt"
+    ],
+    [
+     "In 1069 three sons of the Danish king Sweyn came into the Humber with two hundred and forty ships and, joined by the child Edgar (the English claimant to the throne), Earl Waltheof, Merle-Sweyne, Earl Gospatric and the Northumbrians, stormed the castle at York and killed many hundreds of the Norman garrison. The Chronicle says William then went north laying waste the shire and was in York on Christmas Day, while the Danish fleet wintered in the Humber.",
+     "https://www.gutenberg.org/cache/epub/657/pg657.txt"
+    ],
+    [
+     "Orderic Vitalis wrote that William had the corn, cattle, implements of husbandry and provisions of the country beyond the Humber collected in heaps and burned, and that in the famine that followed more than a hundred thousand people died of want.",
+     "https://archive.org/stream/ecclesiasticalhi02ordeuoft/ecclesiasticalhi02ordeuoft_djvu.txt"
+    ],
+    [
+     "The history of the kings attributed to Simeon of Durham says that in the famine people ate human flesh and the flesh of horses, dogs and cats, that others sold themselves into perpetual slavery to stay alive, and that others died on the road as they left the country.",
+     "https://archive.org/stream/churchhistorians32stev/churchhistorians32stev_djvu.txt"
+    ],
+    [
+     "Simeon's History of the Kings says that in 1070 Malcolm, king of Scots, ravaged the whole of Teesdale and had young men and maidens bound and driven into Scotland as slaves, so that Scotland was filled with slaves and handmaids of the English race; amid these raids the English earl Gospatric made a plundering attack on Cumberland, then under Malcolm's rule.",
+     "https://archive.org/stream/churchhistorians32stev/churchhistorians32stev_djvu.txt"
+    ],
+    [
+     "Simeon's history of the church of Durham says that when William's army devastated the districts around York, Bishop Egelwin and the elders of Durham carried the body of St Cuthbert to Lindisfarne, a four-day journey.",
+     "https://archive.org/stream/churchhistorians32stev/churchhistorians32stev_djvu.txt"
+    ],
+    [
+     "The historian C. P. Lewis, in the Cambridge World History of Genocide (2023), describes the campaign as a routine military operation with unusually severe consequences because it was fought in winter, causing a regional but probably localized famine and a refugee crisis.",
+     "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/william-the-conquerors-harrying-of-the-north-10691070/5BE39C5AD40691CBA4D57F97B6D51ECB"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "and so all unanimously advanced to York; where they stormed and demolished the castle, and won innumerable treasures therein; slew there many hundreds of Frenchmen, and led many with them to the ships; but, ere that the shipmen came thither, the Frenchmen had burned the city, and also the holy minster of St. Peter had they entirely plundered, and destroyed with fire. When the king heard this, then went he northward with all the force that he could collect, despoiling and laying waste the shire withal; whilst the fleet lay all the winter in the Humber, where the king could not come at them.",
+     "who": "The Anglo-Saxon Chronicle, kept in Old English by English monks under Norman rule: the conquered side's own annals, though written in monasteries, not by the northern villagers. 'They' are the Danes with the English rebels; 'the Frenchmen' are the Norman garrison; 'the king' is William",
+     "date": "annal for 1069",
+     "doc": "Anglo-Saxon Chronicle, A.D. 1069, translated by James Ingram (London, 1823), Project Gutenberg ebook 657; Ingram's translation merges readings from several manuscripts",
+     "url": "https://www.gutenberg.org/cache/epub/657/pg657.txt",
+     "lic": "Public domain (translation 1823)"
+    },
+    {
+     "text": "They spent the first night in the church of St. Paul at Jarrow; the second at Bedlington, and the third in the place called Tughall; upon the fourth day they reached the crossing to the island, accompanied by all the people of the saint. But as they happened to arrive there about evening, at the hour at which it was full tide, the bishop, and the elders, and the women and the children, mourned and lamented with each other at the danger which they should incur from the winter's cold, (for it was a little before Christmas,) which was sharper than usual. \"What shall we do?\" said they; \"we are prevented from crossing over to the island at this time by the full tide; nor is there any place of residence for us in which we can escape this nipping cold.\"",
+     "who": "Not the villagers' own words: the flight of the Durham clergy, with the bishop, elders, women and children, carrying St Cuthbert's body to Lindisfarne, with the fleeing community's words as later written down by the Benedictine monks of Durham, in the history by Simeon (Symeon) in the early twelfth century. Simeon belonged to the Benedictine community that in 1083 replaced the clerks who made this journey, so this is the church's later house tradition, not the refugees' own account; he goes on to present the crossing as a miracle, the sea withdrawing to let them pass",
+     "date": "winter 1069, a little before Christmas (written early 12th century)",
+     "doc": "Simeon of Durham, History of the Church of Durham, ch. L, translated by Joseph Stevenson, The Church Historians of England, vol. III part II (London, 1855), p. 687",
+     "url": "https://archive.org/details/churchhistorians32stev/page/687/mode/1up",
+     "lic": "Public domain (translation 1855)"
+    }
+   ],
+   "witness": [
+    {
+     "text": "On many occasions, in the course of the present history, I have been free to extol William according to his merits, but I dare not commend him for an act which levelled both the bad and the good together in one common ruin, by the infliction of a consuming famine. For when I see that innocent children, youths in the prime of their age, and grey headed old men, perished from hunger, I am more disposed to pity the sorrows and sufferings of the wretched people, than to undertake the hopeless task of screening one who was guilty of such wholesale massacre by lying flatteries. I assert, moreover, that such barbarous homicide could not pass unpunished.",
+     "who": "Orderic Vitalis, born near Shrewsbury in England in 1075, eldest son of Odelerius of Orléans, chaplain to the Norman earl Roger de Montgomery; a monk of Saint-Évroul in Normandy from 1085, working on his history until 1141, some fifty years and more after the events; Ecclesiastical History, Book IV ch. V, translated by Thomas Forester, vol. II (Bohn, London, 1854), p. 28",
+     "date": "written in the 12th century, on winter 1069–70",
+     "url": "https://archive.org/details/ecclesiasticalhi02ordeuoft/page/28/mode/1up"
+    },
+    {
+     "text": "It was horrific to behold human corpses decaying in the houses, the streets, and the roads, swarming with worms, while they were consuming in corruption with an abominable stench. For no one was left to bury them in the earth, all being cut off either by the sword or by famine, or having left the country on account of the famine. Meanwhile, the land being thus deprived of any one to cultivate it for nine years, an extensive solitude prevailed all around. There was no village inhabited between York and Durham; they became lurking places to wild beasts and robbers, and were a great dread to travellers.",
+     "who": "The History of the Kings attributed to Simeon of Durham (early twelfth century, not an eyewitness), annal for 1069, translated by Joseph Stevenson, The Church Historians of England, vol. III part II (London, 1855), p. 551",
+     "date": "written early 12th century, on 1069–70",
+     "url": "https://archive.org/details/churchhistorians32stev/page/551/mode/1up"
+    }
+   ],
+   "official": [
+    {
+     "text": "These events inflamed me to the highest pitch of resentment, and I fell on the English of the northern counties like a raving lion. I commanded their houses and corn, with all their implements and furniture, to be burnt without distinction, and large herds of cattle and beasts of burden, to be butchered wherever they were found. It was thus that I took revenge on multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing, alas me! became the barbarous murderer of many thousands, both young and old, of that fine race of people.",
+     "who": "Not William's own words: a deathbed speech that the monk Orderic Vitalis, who condemned the harrying, composed for William I decades after the king's death. No account of the harrying by William or his officials survives. 'These events' are the northern rising with the Danes and the killing of Robert Comyn (de Comines) and his men at Durham. Ecclesiastical History, Book VII, translated by Thomas Forester, vol. II (Bohn, London, 1854), p. 413",
+     "date": "set at William's death in 1087; written in the 12th century",
+     "url": "https://archive.org/details/ecclesiasticalhi02ordeuoft/page/413/mode/1up"
+    }
+   ],
+   "disputed": [
+    [
+     "How many died? Orderic gave more than a hundred thousand, writing decades later. The novelist and writer James Aitcheson (History Today, 2016) is suspicious of so round a number but finds a toll in the tens of thousands believable. C. P. Lewis (Cambridge, 2023) stresses that Orderic and Simeon were not eyewitnesses, wrote about two generations later and had their own agendas, and describes a regional, probably localized famine. There is no reliable count.",
+     [
+      "https://archive.org/stream/ecclesiasticalhi02ordeuoft/ecclesiasticalhi02ordeuoft_djvu.txt",
+      "https://www.historytoday.com/archive/history-matters/harrying-north",
+      "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/william-the-conquerors-harrying-of-the-north-10691070/5BE39C5AD40691CBA4D57F97B6D51ECB"
+     ]
+    ],
+    [
+     "What does Domesday's 'waste' mean? Domesday Book (1086) records estate after estate in Yorkshire as waste, and it has long been read as the mark of the harrying, still visible sixteen years later. Other historians doubt that William had the time, manpower or good weather to reduce the north to a desert (Paul Dalton), suggest that Danish or Scottish raids contributed, or read 'waste' as manorial reorganisation, a tax allowance or the commissioners' lack of information. Aleksandra McClain (University of York, 2017), drawing on Wightman and Palliser, argues that waste cannot be firmly tied to destruction and may reflect weak administrative control or a technical valuation of a manor to its lord, and that church building in the North Riding shows it was not a wasteland. Lewis reads 'waste' as lost landlord revenue, not caused by the harrying alone.",
+     [
+      "https://en.wikipedia.org/wiki/Harrying_of_the_North",
+      "https://www.historytoday.com/archive/history-matters/harrying-north",
+      "https://eprints.whiterose.ac.uk/129502/1/McClain2017_normanconquest_fullproof_.pdf",
+      "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/william-the-conquerors-harrying-of-the-north-10691070/5BE39C5AD40691CBA4D57F97B6D51ECB"
+     ]
+    ],
+    [
+     "Was it genocide? William Kapelle (1979) and Peter Rex (2004), among others, have called it genocide. Mark Hagger (2012) argues against the term because William acted within the rules of war of his time, and Lewis, in a chapter of the Cambridge World History of Genocide (2023), concludes that it was no genocide. The question is open, and this card does not use the term.",
+     [
+      "https://en.wikipedia.org/wiki/Harrying_of_the_North",
+      "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/william-the-conquerors-harrying-of-the-north-10691070/5BE39C5AD40691CBA4D57F97B6D51ECB"
+     ]
+    ]
+   ],
+   "blind": "The people of the villages between the Humber and the Tees left no words of their own. What survives is written by monks: the English annalists of the Anglo-Saxon Chronicle, the later Benedictine community at Durham through Simeon, and Orderic in Normandy, all writing in monasteries and the last two decades later. Nearer-contemporary accounts from Evesham and Beverley exist but are not quoted here. Those who starved, sold themselves into slavery, were carried off to Scotland or died on the road are described, not heard, and Domesday Book records their land as values and 'waste', not their lives. The Norman side speaks mainly through a speech Orderic invented for the dying king; the rebels, the Danes and the Scots have no account of their own.",
+   "reading": [
+    [
+     "Orderic Vitalis, The Ecclesiastical History of England and Normandy, trans. Thomas Forester, vol. II (Bohn, 1854, archive.org)",
+     "https://archive.org/stream/ecclesiasticalhi02ordeuoft/ecclesiasticalhi02ordeuoft_djvu.txt"
+    ],
+    [
+     "Simeon of Durham, History of the Kings and History of the Church of Durham, trans. Joseph Stevenson, Church Historians of England III.2 (1855, archive.org)",
+     "https://archive.org/stream/churchhistorians32stev/churchhistorians32stev_djvu.txt"
+    ],
+    [
+     "The Anglo-Saxon Chronicle, trans. James Ingram (1823, Project Gutenberg)",
+     "https://www.gutenberg.org/cache/epub/657/pg657.txt"
+    ],
+    [
+     "C. P. Lewis, 'William the Conqueror's Harrying of the North, 1069–1070', Cambridge World History of Genocide vol. I (2023, Cambridge University Press)",
+     "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/william-the-conquerors-harrying-of-the-north-10691070/5BE39C5AD40691CBA4D57F97B6D51ECB"
+    ],
+    [
+     "James Aitcheson, 'The Harrying of the North' (History Today, 2016)",
+     "https://www.historytoday.com/archive/history-matters/harrying-north"
+    ],
+    [
+     "Aleksandra McClain, 'Rewriting the narrative: regional dimensions of the Norman Conquest', in D. Hadley and C. Dyer (eds), The Archaeology of the Eleventh Century (Routledge, 2017; author's accepted version, White Rose Research Online)",
+     "https://eprints.whiterose.ac.uk/129502/1/McClain2017_normanconquest_fullproof_.pdf"
+    ]
+   ],
+   "warn": "All five quotations are 19th-century English translations of medieval Latin and Old English; spacing before semicolons, question marks and exclamation marks and words broken across lines in the printed books have been regularised. William's 'confession' is a speech written for him by Orderic, a monk who condemned the harrying, and should not be read as the king's own words. The Durham refugees' words reach us through the monks who later replaced them, inside a miracle story. The Chronicle files Earl Robert's death under 1068; modern accounts date it to January 1069. Simeon's figure of nine years and Orderic's hundred thousand are a chronicler's words, not counts. Simeon describes cannibalism, enslavement and unburied bodies.",
+   "note": "Research in progress: Domesday Book's 'waste' entries are not quoted (no public-domain translation was checked letter by letter); the Evesham abbey chronicle's account of refugees from the north was not read; no present-day statement by a public body was found."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
