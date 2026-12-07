@@ -95,13 +95,16 @@ ${SPLASH}
   await fs.copyFile(path.join(ROOT, 'node_modules', 'astronomy-engine', 'astronomy.browser.min.js'), path.join(out, 'vendor', 'astronomy.browser.min.js'));
   await fs.cp(path.join(ROOT, 'src', 'brand'), path.join(out, 'brand'), { recursive: true });
   // files served at the site root (robots.txt, ...): everything in src/root, plus a sitemap dated with the build day.
-  // The site is one page; hash routes (#page=...) are not separate addresses, so the sitemap lists only the home page.
+  // The globe site is one page (hash routes such as #page=... are not separate addresses); the sitemap lists it and the Untold history pages.
   await fs.cp(path.join(ROOT, 'src', 'root'), out, { recursive: true });
   if (PREVIEW) { // a preview is never indexed: robots.txt closed, and Cloudflare Pages sends X-Robots-Tag on every file (_headers)
     await fs.writeFile(path.join(out, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
     await fs.writeFile(path.join(out, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow\n');
   }
-  await fs.writeFile(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${SITE_URL}</loc>\n    <lastmod>${new Date().toISOString().slice(0, 10)}</lastmod>\n  </url>\n</urlset>\n`);
+  // Untold history reading view (7 Dec 2026, build/untold-pages.mjs): real addresses under /untold/, listed in the sitemap
+  const untoldUrls = await (await import('./untold-pages.mjs')).buildUntoldPages({ root: ROOT, out, siteUrl: SITE_URL, preview: PREVIEW });
+  const today = new Date().toISOString().slice(0, 10);
+  await fs.writeFile(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[SITE_URL, ...untoldUrls].map(u => `  <url>\n    <loc>${u}</loc>\n    <lastmod>${today}</lastmod>\n  </url>\n`).join('')}</urlset>\n`);
   await fs.cp(path.join(ROOT, 'src', 'assets'), path.join(out, 'assets'), { recursive: true });
   await fs.copyFile(path.join(ROOT, 'src', 'stars.js'), path.join(out, 'stars.js'));
   await fs.copyFile(path.join(ROOT, 'src', 'cosmos.js'), path.join(out, 'cosmos.js'));
