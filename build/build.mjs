@@ -61,6 +61,7 @@ if (mode === 'hosted') {
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theowlmanac.com/">
 <link rel="canonical" href="${SITE_URL}">
+<meta name="google-site-verification" content="0-BfYbTWFkKinleb5I-yToTaBius6iEU2tdGQLomc0I">
 ${PREVIEW ? '<meta name="robots" content="noindex,nofollow">\n' : ''}<script type="application/ld+json">${JSON.stringify(LD).replace(/</g, '\\u003c')}</script>
 <meta property="og:image" content="https://theowlmanac.com/brand/owl-share-1200x630.jpg">
 <meta property="og:image:width" content="1200">
