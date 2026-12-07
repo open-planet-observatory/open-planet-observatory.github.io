@@ -13395,6 +13395,740 @@
    ],
    "warn": "All five quotations are 19th-century English translations of medieval Latin and Old English; spacing before semicolons, question marks and exclamation marks and words broken across lines in the printed books have been regularised. William's 'confession' is a speech written for him by Orderic, a monk who condemned the harrying, and should not be read as the king's own words. The Durham refugees' words reach us through the monks who later replaced them, inside a miracle story. The Chronicle files Earl Robert's death under 1068; modern accounts date it to January 1069. Simeon's figure of nine years and Orderic's hundred thousand are a chronicler's words, not counts. Simeon describes cannibalism, enslavement and unburied bodies.",
    "note": "Research in progress: Domesday Book's 'waste' entries are not quoted (no public-domain translation was checked letter by letter); the Evesham abbey chronicle's account of refugees from the north was not read; no present-day statement by a public body was found."
+  },
+  {
+   "id": "majimaji1905",
+   "title": "The Maji Maji war",
+   "region": "Africa",
+   "where": "Songea, southern Tanzania (then German East Africa): the pin marks the town where Chief Songea Mbano and 66 other Ngoni fighters were executed in 1906, now the site of the Maji Maji Memorial Museum. The war began in the Matumbi hills inland from Kilwa and spread across the south of the colony.",
+   "lat": -10.68,
+   "lon": 35.65,
+   "from": 1905,
+   "to": 1907,
+   "themes": [
+    "Uprising",
+    "Colonial rule",
+    "War",
+    "Famine",
+    "Forced labour"
+   ],
+   "facts": [
+    [
+     "In 1902 Governor Gustav Adolf von Götzen ordered villages in German East Africa to grow cotton as a cash crop for export, with local headmen in charge of overseeing production. Fighting began with attacks on small outposts and cotton plants; on 31 July 1905 Matumbi fighters marched on Samanga and destroyed its cotton crop and a trading post. The prophet Kinjikitile Ngwale was arrested and hanged for treason.",
+     "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion"
+    ],
+    [
+     "The Deutsches Historisches Museum traces the rising to measures of the colonial administration: the introduction of a head tax drove people into forced labour and resettlement to plantation areas. From July 1905 the first attacks struck all representatives of the colonial system, and large parts of the south joined the armed resistance across differences of language, religion, culture and politics.",
+     "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html"
+    ],
+    [
+     "The prophet Kinjikitile spread the 'Maji' (Swahili for water): water mixed with maize and millet that was believed to make its bearers invulnerable.",
+     "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html"
+    ],
+    [
+     "The insurgents also killed civilians: on 14 August 1905 Ngindo fighters attacked a missionary party on the road, and all five of its members, among them Bishop Spiss, the Roman Catholic bishop of Dar es Salaam, were speared to death.",
+     "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion"
+    ],
+    [
+     "The colonial government had few German troops and relied heavily on African soldiers (askari) and auxiliaries (ruga-ruga). German forces used a scorched-earth tactic aimed at destroying the population's means of life; the heaviest fighting ended in April 1906 and further operations went on until 1908.",
+     "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html"
+    ],
+    [
+     "Governor von Götzen's own account records, under 20 August 1905, that crops had been destroyed everywhere in the Matumbi hills and that the troops could count on hunger to hasten the rebels' submission; it later records that Matumbi was struck by a severe famine in the months after the rising.",
+     "https://archive.org/stream/deutsch-ostafrika-im-aufstand-1905-06/Deutsch-Ostafrika%20im%20Aufstand%201905-06__djvu.txt"
+    ],
+    [
+     "The Deutsches Historisches Museum gives about 180,000 African dead as probable and says the population of the war zone fell by a third; on the colonial side 15 German soldiers and about 450 African soldiers and porters died.",
+     "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html"
+    ],
+    [
+     "Songea Mbano, a leader of the Ngoni, was hanged and beheaded by German colonial forces together with 66 other Ngoni warriors; his skull is believed to be among human remains taken to Germany. In November 2023 the German Federal President met his descendants at Songea and promised to help find and return it.",
+     "https://bundespraesident.de/SharedDocs/Reden/EN/Frank-Walter-Steinmeier/Reden/2023/231101-Songea-Maji-Maji-Museum.html"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Es kam ein Befehl von Gott zu uns, die Weißen müßten aus dem Lande. Wir hier sind dabei, sie zu bekämpfen. Ich denke, wir beide haben uns seit lange ausgesöhnt; sandtest du doch deine Kinder zu mir, damit wir uns vertrügen. Ich wollte dir jetzt als Geschenk Rinder senden, ich konnte aber nicht. Der von Gott gewollte Krieg geht vor. Sende mir 100 Leute mit Gewehren! Unterstütze mich, die Boma von Ssongea zu erstürmen! Ich schicke dir auch eine Flasche vom Propheten Mohamed; sie enthält das Mittel, die Europäer zu besiegen.",
+     "who": "Hassan bin Ismael, a former wali (local official) of Yao origin living among the Ngoni, writing, as Götzen says, together with the old Ngoni sultan Ssongea (Songea Mbano), and sending 'greetings from Sultan Ssongea bin Ruufu', to the Yao ruler Mataka bin Hamis and his mother, urging him to join the war. Governor Gustav Adolf von Götzen, head of the colonial government that fought them, prints the letter only in German, without saying in what language it was written or whether the original survives; he says District Officer Ewerbeck learned of it. Plain gloss: an order came to us from God that the whites must leave the land, and we here are fighting them. I think we two were reconciled long ago, for you sent your children to me so that we would get on. I wanted to send you cattle as a gift but could not; the war God has willed comes first. Send me 100 men with guns! Help me storm the fort (boma) at Songea! I am also sending you a bottle from the Prophet Mohamed; it holds the medicine to defeat the Europeans. G. A. von Götzen, Deutsch-Ostafrika im Aufstand 1905/06 (Berlin 1909), p. 161",
+     "date": "1905 (letter undated; printed 1909)",
+     "url": "https://archive.org/details/deutsch-ostafrika-im-aufstand-1905-06/page/n174/mode/1up"
+    }
+   ],
+   "official": [
+    {
+     "text": "Major Johannes ist heute aus den Matumbibergen zurückgekehrt. Er hat die Auffassung mitgebracht, daß die Unterwerfung der Aufständischen dort noch lange Zeit in Anspruch nehmen dürfte. Da die Kulturen überall vernichtet sind, kann aber die Truppe darauf rechnen, daß der Hunger das Seine zur Beschleunigung tun wird. Eine unvermeidliche und traurige Aussicht, wenn man bedenkt, daß diese Wunden nicht Feindesland, sondern der eigenen, vielen schon zur Heimat gewordenen Erde geschlagen werden!",
+     "who": "Gustav Adolf von Götzen, Governor of German East Africa (1901–06), in the diary-form chapter of his account of the war, entry for 20 August 1905 (Deutsch-Ostafrika im Aufstand 1905/06, Berlin 1909, p. 81). Plain gloss: Major Johannes came back today from the Matumbi mountains; he thinks subduing the insurgents there may still take a long time. But since the crops are destroyed everywhere, the troops can count on hunger doing its part to speed it up. An unavoidable and sad prospect, when one considers that these wounds are dealt not to enemy country but to our own soil, which many already call home!",
+     "date": "entry of 20 August 1905 (published 1909)",
+     "url": "https://archive.org/details/deutsch-ostafrika-im-aufstand-1905-06/page/n93/mode/1up"
+    },
+    {
+     "text": "Sie stellten ferner fest, daß an vielen zum Besten des Landes und seiner Bevölkerung getroffenen Maßnahmen, wie an der Einführung des Baumwollbaus, ferner an der Wegeunterhaltungspflicht, dem Wald- und Wildschutz, den Viehseuchegesetzen, schließlich auch an der Schule und der christlichen Unterweisung nur der lästige Zwang von den Eingeborenen empfunden wurde, teils, weil ihnen das Verständnis für die Vorteile solcher Einrichtungen abgeht, teils auch, weil die farbigen, landfremden Unterorgane der Regierung stellenweise durch rigoroses und eigennütziges Verhalten vielleicht dazu beigetragen hatten, die Maßnahmen der Regierung noch unbeliebter zu machen.",
+     "who": "Gustav Adolf von Götzen, Governor of German East Africa, summarising the findings of the two independent commissions he set up (each of one official and several private residents with local knowledge) to examine, in some coastal districts, why the population listened so readily to the rising's leaders (Deutsch-Ostafrika im Aufstand 1905/06, Berlin 1909, 'Einige Schlußfolgerungen', p. 238). Plain gloss: they also found that in many measures taken for the good of the country and its people, such as the introduction of cotton growing, the duty to maintain roads, forest and game protection, the cattle-disease laws, and finally the school and Christian teaching, the natives felt only the burden of compulsion, partly because they do not understand the benefits of such institutions, and partly because the government's coloured subordinate agents, strangers to the area, had in places perhaps helped make the government's measures even more unpopular by harsh and self-seeking conduct",
+     "date": "published 1909",
+     "url": "https://archive.org/details/deutsch-ostafrika-im-aufstand-1905-06/page/n254/mode/1up"
+    }
+   ],
+   "today": {
+    "text": "I join you in mourning Chief Songea and all who were executed. I bow before the victims of German colonial rule. And, as Germany’s Federal President, I want to ask for forgiveness for what Germans did to your forefathers.",
+    "who": "Frank-Walter Steinmeier, Federal President of Germany, speech at the Maji Maji Memorial Museum, Songea, addressed to descendants of Chief Songea Mbano (official English text, Bundespräsidialamt)",
+    "date": "1 November 2023",
+    "url": "https://bundespraesident.de/SharedDocs/Reden/EN/Frank-Walter-Steinmeier/Reden/2023/231101-Songea-Maji-Maji-Museum.html"
+   },
+   "disputed": [
+    [
+     "How many died? No count was made. Wikipedia, following John Iliffe (1967), gives 75,000 to 300,000 dead and notes that the war was followed by the 'Great Hunger', caused largely by the scorched-earth policy; the Deutsches Historisches Museum gives about 180,000 as probable today; the Left Party deputies who questioned the German government in 2023 cited estimates of up to 300,000. The colonial side's losses were recorded, though sources count them differently (15 Germans and about 450 African soldiers and porters in the DHM; 15 Germans, 73 askari and 316 ruga-ruga on Wikipedia); the African dead were never counted.",
+     [
+      "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion",
+      "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html",
+      "https://dserver.bundestag.de/btd/20/080/2008098.pdf"
+     ]
+    ],
+    [
+     "Was the suppression genocide? Scholars including Dominik J. Schaller, A. Dirk Moses and Klaus Bachmann (with Gerhard Kemp, 2021) describe the German campaign as genocidal. The German government has not classified Maji Maji as genocide or war crimes: in its 2023 answer to parliament it repeated that it accepts moral and political responsibility for crimes of the colonial troops and said its dialogue with Tanzania is not concluded, and President Steinmeier's apology at Songea did not use the word. There is no settled scholarly consensus, so the site does not apply the label.",
+     [
+      "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion",
+      "https://dserver.bundestag.de/btd/20/080/2008098.pdf",
+      "https://bundespraesident.de/SharedDocs/Reden/EN/Frank-Walter-Steinmeier/Reden/2023/231101-Songea-Maji-Maji-Museum.html"
+     ]
+    ],
+    [
+     "Why did people rise? Götzen pointed first to pressure from invading rebel bands and to agitators who, where administration was thin, appealed to the population's old taste for raiding and war and promised plunder; his commissions added a list of compulsions (cotton growing, road labour, forest and game laws, cattle laws, even schools and Christian teaching) felt by people who, in his words, did not understand their benefits, and the conduct of the government's non-local African agents. John Iliffe read the book as an account of conspiracy and wrote that it made no reference to the cotton scheme Götzen had started, although the commissions' list does name cotton growing. The Deutsches Historisches Museum stresses the head tax, forced labour and resettlement, and that the rising crossed lines of language and religion; later historians have questioned whether it was one unified movement at all.",
+     [
+      "https://archive.org/stream/deutsch-ostafrika-im-aufstand-1905-06/Deutsch-Ostafrika%20im%20Aufstand%201905-06__djvu.txt",
+      "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html",
+      "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion"
+     ]
+    ],
+    [
+     "What part did Islam play? The letter to Mataka invokes 'the Prophet Mohamed', and some writers have treated Islam as a uniting factor. The historian Jörg Haustein (2021) concludes that neither the sources nor established scholarship support that claim; the maji itself is described as a local water medicine spread by Kinjikitile.",
+     [
+      "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion",
+      "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html"
+     ]
+    ]
+   ],
+   "blind": "Almost everything quotable from the time comes from the German side: the governor's book, officers' reports and missionary writings. The one insurgent text found, Hassan bin Ismael's letter to Mataka, is known only from the German text Götzen printed. Kinjikitile, Songea Mbano and the tens of thousands who died of hunger left no writing of their own in any public-domain printing. Their memory was gathered in the 1960s as oral testimony by historians working at Dar es Salaam, G. C. K. Gwassa and the British historian John Iliffe (Records of the Maji Maji Rising, 1968), which is still under copyright and can only be described here. The askari and ruga-ruga who fought for the Germans, and the women who carried the famine, are almost silent in every source.",
+   "reading": [
+    [
+     "Gustav Adolf Graf von Götzen, Deutsch-Ostafrika im Aufstand 1905/06 (Berlin, 1909; archive.org)",
+     "https://archive.org/details/deutsch-ostafrika-im-aufstand-1905-06"
+    ],
+    [
+     "Sebastian Gottschalk and Heike Hartmann, 'Der Maji-Maji-Krieg 1905–1908' (Deutsches Historisches Museum, LeMO, 2017)",
+     "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html"
+    ],
+    [
+     "Frank-Walter Steinmeier, speech at the Maji Maji Memorial Museum, Songea, 1 November 2023 (Bundespräsident)",
+     "https://bundespraesident.de/SharedDocs/Reden/EN/Frank-Walter-Steinmeier/Reden/2023/231101-Songea-Maji-Maji-Museum.html"
+    ],
+    [
+     "Antwort der Bundesregierung, 'Verhältnis der Bundesregierung zu Tansania vor dem Hintergrund der deutschen Kolonialverbrechen', Drucksache 20/8098 (Deutscher Bundestag, 2023)",
+     "https://dserver.bundestag.de/btd/20/080/2008098.pdf"
+    ],
+    [
+     "John Iliffe, 'The Maji Maji Rebellion, 1905–7', in A Modern History of Tanganyika (Cambridge University Press, 1979)",
+     "https://www.cambridge.org/core/books/modern-history-of-tanganyika/maji-maji-rebellion-19057/2659F8B3A7A22BB4D502F34FCC619405"
+    ]
+   ],
+   "warn": "The German quotations are from a Fraktur printing; long s is printed here as s, and the spelling of 1909 (daß, müßten) is kept. The glosses in 'who' are the site's plain summaries, not translations. Hassan bin Ismael's letter was presumably written in Swahili (perhaps in Arabic script); Götzen prints it only in German and does not say in what language it was written or whether the original survives, so the wording cannot be checked against an original. Götzen wrote his book after his governorship to explain and defend his administration; his diary-form chapter may have been edited for publication. Names are spelled as in the sources (Ssongea for Songea, Mohamed).",
+   "note": "Research in progress: no words of Maji Maji fighters or survivors were found in a public-domain printing that did not pass through the German administration, so 'In their own words' is empty; Hassan bin Ismael's letter is placed under outside witnesses for that reason. The Reichstag debates of 1905–06 (Stenographische Berichte) and the government memorandum on the causes of the rising were not read for this card. Gwassa and Iliffe's Records of the Maji Maji Rising (1968), the main collection of African testimony, is in copyright and was not quoted. A Tanzanian government statement for 'today' was not found."
+  },
+  {
+   "id": "yekatit1937",
+   "title": "Yekatit 12: the Addis Ababa massacre",
+   "region": "Africa",
+   "where": "Addis Ababa, Ethiopia; pin: Sidist Kilo, at the Genete Leul (Little Gebbi) palace, now part of Addis Ababa University, where the grenades were thrown, beside the Yekatit 12 monument square (approximate)",
+   "lat": 9.042,
+   "lon": 38.761,
+   "from": 1937,
+   "to": 1937,
+   "themes": [
+    "Massacre",
+    "Colonial rule",
+    "Detention and torture"
+   ],
+   "facts": [
+    [
+     "On 19 February 1937 (Yekatit 12 in the Ethiopian calendar) two Eritreans, Abraha Deboch and Mogus Asgedom, threw grenades at a public alms distribution at the Genete Leul palace in Addis Ababa attended by Marshal Rodolfo Graziani, the Italian viceroy; Graziani was seriously wounded and General Aurelio Liotta lost a leg.",
+     "https://en.wikipedia.org/wiki/Yekatit_12"
+    ],
+    [
+     "The same evening the US minister in Addis Ababa, Cornelius Engert, relayed an official communiqué saying about ten hand grenades had been thrown, wounding some thirty people, among them Graziani, several generals, Italian officials and Archbishop Kyrillos.",
+     "https://history.state.gov/historicaldocuments/frus1937v02/d507"
+    ],
+    [
+     "On 22 February Engert reported that at least 3,000 natives were conservatively estimated to have been killed in and near Addis Ababa during the previous three days and 2,000 houses destroyed; the mother of one of the legation's servants had been shot through the head, apparently as she ran from her burning hut.",
+     "https://history.state.gov/historicaldocuments/frus1937v02/d511"
+    ],
+    [
+     "Between 19 and 23 February 700 Ethiopians (243 men, 262 women and 195 children) took refuge in the American legation; when the last left, Engert wrote, a delegation thanked the United States Government \"for saving our lives\".",
+     "https://history.state.gov/historicaldocuments/frus1937v02/d518"
+    ],
+    [
+     "Statements from Addis Ababa published in Rome said 2,000 natives had been arrested after the attack and that all found with arms in their possession or in their huts had been shot.",
+     "https://history.state.gov/historicaldocuments/frus1937v02/d515"
+    ],
+    [
+     "In March 1937 the US chargé reported from reliable informants that nearly all prominent Ethiopians had apparently been executed or taken abroad for internment; according to British and other foreign sources, two sons of Martin, the Ethiopian Minister in London, were among those secretly executed.",
+     "https://history.state.gov/historicaldocuments/frus1937v02/d535"
+    ],
+    [
+     "Investigators found that the two attackers had stayed for a while at the monastery of Debre Libanos; on slight circumstantial evidence that the monks knew of their plans, Graziani ordered them executed, and according to Italian records 297 monks and 23 laymen were shot on 20 May 1937. Thousands of other Ethiopians were sent to the internment camps of Danane and of Nocra in the Dahlak islands.",
+     "https://en.wikipedia.org/wiki/Yekatit_12"
+    ],
+    [
+     "Graziani was viceroy of Ethiopia in 1936–37, where he used poison gas against local rebels; tried in Italy after the Second World War, he was sentenced in 1950 to 19 years' imprisonment but released the same year.",
+     "https://www.britannica.com/biography/Rodolfo-Graziani-marchese-di-Neghelli"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Undisciplined bands of Black Shirts and laborers armed with rifles, axes or clubs have since the incident been roaming the streets killing all natives in sight even women amidst scenes of revolting savagery. Many natives whose huts were burning were either shot as they tried to escape or were forced to perish in the flames. Not since the Armenian massacres have I seen a display of such unbridled brutality and cowardice. Besides there have been mass executions in batches of 50 or 100 all over town of wretched people who by no stretch of the imagination could have had anything to do with the incident.",
+     "who": "Cornelius Van H. Engert, US Minister Resident in Ethiopia, telegram no. 47 to the Secretary of State (Foreign Relations of the United States, 1937, vol. II, doc. 508, file 765.84/5182); between 19 and 23 February he sheltered 700 Ethiopians in the legation compound",
+     "date": "Addis Ababa, 20 February 1937, 11 a.m.",
+     "url": "https://history.state.gov/historicaldocuments/frus1937v02/d508"
+    },
+    {
+     "text": "Instead of that it appears that Italian troops, particularly the Blackshirt Labour Corps, and other workmen were encouraged or at least permitted to take these reprisals into their own hands, with the result that there followed on the night of February 19 and the two following days what can only be described as a general massacre. I have not used the word \"ordered\" deliberately. I expect to hear, if information can be given, that Marshal Graziani himself must have deplored these excesses, but they were carried on for so long and on so large a scale that it seems impossible to doubt that there was some word spoken or some deliberate silence observed on the part of responsible authorities which made them possible.",
+     "who": "Cosmo Lang, Archbishop of Canterbury, moving for papers in the House of Lords (HL Deb 16 March 1937 vol 104 c717)",
+     "date": "16 March 1937",
+     "url": "https://api.parliament.uk/historic-hansard/lords/1937/mar/16/abyssinia"
+    },
+    {
+     "text": "While it will be realised that precise details are in the circumstances difficult to obtain, my right hon. Friend has received information tending to show that, following the attempted assassination of Marshal Graziani, scenes of grave disorder occurred in Addis Ababa, in the course of which reprisals of a severe character were taken by the Italian soldiery, resulting in a large number of deaths and extensive destruction of property.",
+     "who": "Viscount Cranborne, Under-Secretary of State for Foreign Affairs, answering for the British government in the House of Commons (HC Deb 8 March 1937 vol 321 c778)",
+     "date": "8 March 1937",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1937/mar/08/abyssinia"
+    }
+   ],
+   "official": [
+    {
+     "text": "According to statements from Addis Ababa published here yesterday and the previous day, 2000 natives were arrested following the bomb incident. A few hundred who had been able to prove their innocence were released while all persons found in possession of arms on their persons or in their huts were shot; investigations of those still under arrest are continuing. Squads of Fascists have “cleaned up certain suspect quarters” of the city. While the population was reported calm it was added that 30,000 national troops were guarding the city. The statement issued day before yesterday stated that all culprits would be executed “under orders from Rome”.",
+     "who": "The Italian authorities' published statements from Addis Ababa, as summarised from Rome by William Phillips, US Ambassador in Italy, telegram no. 70 (FRUS 1937, vol. II, doc. 515, file 765.84/5185); the phrases in quotation marks are the Italian statements' own words as Phillips gave them",
+     "date": "Rome, 24 February 1937",
+     "url": "https://history.state.gov/historicaldocuments/frus1937v02/d515"
+    },
+    {
+     "text": "Count Ciano assured me that the situation was now absolutely quiet. Even after the bombs had been thrown as a result of which four of the higher Italian officers had been injured, one seriously the others less so, the native population had remained entirely tranquil. On the other hand there had been groups of persons hostile to the Italian administration which had sought to make trouble and it had been found necessary to take police measures in certain sections of the town and he thought that it may have been that these measures had been taken in the neighborhood of the American property.",
+     "who": "Count Galeazzo Ciano, Italian Foreign Minister, as reported by US Ambassador William Phillips after Phillips protested about fires beside the US legation (telegram no. 79, FRUS 1937, vol. II, doc. 520, file 765.84/5196); Phillips adds that Ciano 'would not admit the existence of the occurrences as described by Engert'",
+     "date": "Rome, 26 February 1937",
+     "url": "https://history.state.gov/historicaldocuments/frus1937v02/d520"
+    },
+    {
+     "text": "La stessa congiura, esplosa ad Addis Abeba col nefando attentato del 19 febbraio, non deve essere considerata come prodotto di un malcontento di masse – nella realtà inesistente – ma piuttosto come manifestazione d’insofferenza da parte di gerarchie spodestate e, più probabilmente ancora, del fuoruscitismo abissino, non forte di numero, ma astiosamente attivo, comodamente installato e operante in territori attigui all’Impero e in alcune città europee.",
+     "who": "Senator Bongiovanni in the Italian Senate's debate on the budget of the Ministry of Italian Africa (Atti Parlamentari, Senato del Regno, XCV seduta, p. 3127). Plain gloss: the conspiracy itself, which exploded in Addis Ababa with the wicked attack of 19 February, must not be seen as the product of mass discontent (which in reality does not exist) but rather as a show of resentment by deposed hierarchies and, more probably still, by Abyssinian exiles, few in number but spitefully active, comfortably settled and working in territories next to the empire and in some European cities",
+     "date": "21 May 1937",
+     "url": "https://www.senato.it/service/PDF/PDFServer/DF/424126.pdf#page=19"
+    }
+   ],
+   "disputed": [
+    [
+     "How many were killed in Addis Ababa? Engert, on the spot, conservatively estimated at least 3,000 in three days; in the House of Lords the Archbishop of Canterbury cited accounts ranging from 2,000 to 6,000. Ethiopian sources give 30,000; the historians Angelo Del Boca and Anthony Mockler give about 3,000. Ian Campbell (2017) estimates about 19,000, some 20 per cent of the city's population; the historian R. J. B. Bosworth, reviewing him, notes that he worked hard to corroborate it from British, French and American diplomats' reports but relies heavily on Ethiopian oral testimony recorded long afterwards, and that Richard Pankhurst's preface contemplates nearly halving the toll to 10,000. No single figure is agreed.",
+     [
+      "https://history.state.gov/historicaldocuments/frus1937v02/d511",
+      "https://api.parliament.uk/historic-hansard/lords/1937/mar/16/abyssinia",
+      "https://en.wikipedia.org/wiki/Yekatit_12",
+      "https://www.historytoday.com/reviews/addis-ababa-massacre"
+     ]
+    ],
+    [
+     "Ordered, permitted or denied? Count Ciano told the US ambassador that the native population had remained entirely tranquil and that only police measures had been taken, and would not admit what Engert described; the Archbishop of Canterbury said the killing went on so long and on so large a scale that responsible authorities must have spoken a word or kept a deliberate silence. Later accounts say the local Fascist party secretary, Guido Cortese, gave the order to 'destroy and kill' for three days, and Bosworth's review of Campbell says Fascist militia, immigrant civilians and colonial troops did the killing while ordinary soldiers and carabinieri joined 'with some reluctance'.",
+     [
+      "https://history.state.gov/historicaldocuments/frus1937v02/d520",
+      "https://api.parliament.uk/historic-hansard/lords/1937/mar/16/abyssinia",
+      "https://en.wikipedia.org/wiki/Yekatit_12",
+      "https://www.historytoday.com/reviews/addis-ababa-massacre"
+     ]
+    ],
+    [
+     "How many died at Debre Libanos? Italian records give 297 monks and 23 laymen shot, and official figures of the time cited by ANSA give 449 killed between 21 and 29 May 1937; studies from the 1990s cited by ANSA put the toll at 1,500 to 2,000, and historians cited by Avvenire in 2020 at 1,800 to 2,200. In 2020 Italy's defence minister, Lorenzo Guerini, called it the gravest war crime Italy committed.",
+     [
+      "https://en.wikipedia.org/wiki/Yekatit_12",
+      "https://www.ansa.it/english/news/2020/02/25/guerini-says-will-visit-1937-ethiopian-massacre-site_abe2d7af-4c7a-4a6c-a195-9673a720cded.html",
+      "https://www.avvenire.it/attualita/guerini-andro-in-etiopia-a-chiedere-perdono-per-debre-libanos_43227"
+     ]
+    ],
+    [
+     "Why was no one tried for it? Ethiopia was kept out of the UN War Crimes Commission during the war and later pressed charges against Graziani and Badoglio; the historian Annalisa Urbano (2022) argues that Britain treated the Italo-Ethiopian war as separate from the Second World War and that Allied governments, worried about Italian politics before the 1948 elections, lost interest, while a 2022 symposium on the Commission's archives points to the Allies' colonial interests and their need to deal with Italy.",
+     [
+      "https://www.cambridge.org/core/product/268C3AD99463113F17F332F92D14F84D/core-reader",
+      "https://opiniojuris.org/2022/05/05/symposium-on-the-unwcc-ethiopia-italy-and-the-archives-of-selective-justice/"
+     ]
+    ]
+   ],
+   "blind": "The record quoted here is almost entirely foreign: an American diplomat who watched from his legation, British peers and ministers working from reports, and Italian officials explaining or denying. The Ethiopians who were killed, burned out or deported speak in these sources only as counts (3,000; 700 refugees; 2,000 arrested) and in four words of thanks noted by Engert. Their testimony exists, in sworn statements gathered by the Ethiopian government for the UN War Crimes Commission and in oral histories collected decades later, but the former survive online only as poorly scanned files and the latter only in copyrighted books.",
+   "reading": [
+    [
+     "Foreign Relations of the United States, 1937, vol. II, 'Withdrawal of American diplomatic and consular representatives from Ethiopia' (US Office of the Historian)",
+     "https://history.state.gov/historicaldocuments/frus1937v02/ch23subch1"
+    ],
+    [
+     "House of Lords debate, 'Abyssinia', 16 March 1937 (Hansard)",
+     "https://api.parliament.uk/historic-hansard/lords/1937/mar/16/abyssinia"
+    ],
+    [
+     "Annalisa Urbano, 'International Law of War, War Crimes in Ethiopia, and Italy's Imperial Misrecollection at the End of Empire, 1946–1950', The Historical Journal (2022, open access, CC BY 4.0)",
+     "https://www.cambridge.org/core/product/268C3AD99463113F17F332F92D14F84D/core-reader"
+    ],
+    [
+     "R. J. B. Bosworth, review of Ian Campbell, The Addis Ababa Massacre: Italy's National Shame (History Today)",
+     "https://www.historytoday.com/reviews/addis-ababa-massacre"
+    ],
+    [
+     "UN War Crimes Commission, Ethiopian charge files against Italians, cases 1–10 (scanned microfilm, unwcc.org)",
+     "https://unwcc.org/wp-content/uploads/2023/06/Reel-4-Charge-files-Ethiopia-vs-Italians-1-10.pdf"
+    ],
+    [
+     "Yekatit 12 (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yekatit_12"
+    ]
+   ],
+   "warn": "Every quotation on this card comes from outsiders or from the Italian side. Two of the Italian statements reach us only as summarised in English by the US ambassador in Rome. The Italian Senate passage is read from a scanned text layer with errors (it shows 'r ealtà', 'c,' for 'e,' and 'an-cora.' for 'ancora,'); the card gives what the printed page should read, and the gloss in 'who' is the site's plain summary, not a translation. 'Natives', 'Abyssinian' and 'Black Shirts' are the period's words. Death tolls for both Addis Ababa and Debre Libanos differ by a factor of ten between sources.",
+   "note": "Research in progress: no Ethiopian voice was found in a form this site may quote and check letter by letter. The sworn statements of Ethiopian witnesses and the Ethiopian government's case against Graziani (UN War Crimes Commission charge files, case no. 2, registry pp. c. 0516–0553) are online only as a microfilm scan whose text layer is badly garbled; they need reading from the page images. The Emperor's note of March 1937 asking the League of Nations to send investigators is reported in Hansard (22 and 24 March 1937) but its text was not found. The Ethiopian government's 'Documents on Italian War Crimes' (1949–50), Graziani's telegrams on Debre Libanos, and an Ethiopian or Italian government statement for 'today' were not found on a reachable official page."
+  },
+  {
+   "id": "rapanui1862",
+   "title": "The Peruvian slave raids on Rapa Nui",
+   "region": "Oceania",
+   "where": "Rapa Nui (Easter Island), now part of Chile; the pin marks Hanga Roa, the island's main settlement on Cook's Bay, where visiting ships anchored. The captives were taken to Callao, Peru.",
+   "lat": -27.15,
+   "lon": -109.43,
+   "from": 1862,
+   "to": 1863,
+   "themes": [
+    "Slavery",
+    "Forced labour"
+   ],
+   "facts": [
+    [
+     "Before the raids Rapa Nui had a population of over 4,000. Between late 1862 and 1863 ships recruiting labour for Peru took 1,407 islanders in all, which the historian H. E. Maude calculates as 34 per cent of the island's estimated population.",
+     "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+    ],
+    [
+     "On about 23 December 1862 eight ships acting together landed an armed party of about eighty men. The crews laid out trade goods, opened fire when the signal was given and killed at least ten islanders; over 200 people were netted and taken, bound hand and foot, to the Rosa y Carmen. Islanders still free later drove back a second landing and hid in caves.",
+     "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+    ],
+    [
+     "Memoria Chilena, the history site of the Biblioteca Nacional de Chile, states that about 1,500 islanders are believed to have been taken as slaves to Callao, among them the last king, Maurata, and the learned men, and that about fifteen came back, bringing smallpox.",
+     "https://www.memoriachilena.gob.cl/602/w3-article-96631.html"
+    ],
+    [
+     "The French chargé d'affaires in Lima, Edmond de Lesseps, protested on 15 October 1862. A Peruvian decree of 28 April 1863, published on 2 May, suspended further licences to bring in Polynesian labourers, and on 26 May 1863 Foreign Minister Juan Antonio Ribeyro ordered that the islanders be repatriated.",
+     "https://revistas.pucp.edu.pe/index.php/historica/article/download/8634/8999"
+    ],
+    [
+     "The repatriation ship Barbara Gómez carried 100 Easter islanders; only 15 of them were still alive when she reached the island. They brought smallpox, whose death toll on the island Maude reports as 'said to have been in the thousands' (Métraux) or about 1,000 (Dunbabin).",
+     "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+    ],
+    [
+     "Across the whole Peruvian labour trade in Polynesia, Maude counts 3,125 people brought to Peru, of whom only 157, or 5 per cent, landed alive on a Polynesian island again.",
+     "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+    ],
+    [
+     "The islanders had earlier been raided by foreign ships and had also met visitors with force: Memoria Chilena records that whalers took islanders as slaves from 1800 (the American ship Nancy took 12 men and 10 women in 1804) and that in 1826 the English hydrographer Beechey, commanding the Blossom, was attacked by islanders at Hanga Roa.",
+     "https://www.memoriachilena.gob.cl/602/w3-article-96631.html"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "It is pathetic even now to hear the old men describe the scenes which they witnessed in their youth, illustrating by action how the raiders threw down on the ground gifts which they thought likely to attract the inhabitants, and, when the islanders were on their knees scrambling for them, tied their hands behind their backs and carried them off to the waiting ship. The natives say that one thousand in all were so removed from the island, and, unfortunately, there were amongst them some of the principal men, including many of the most learned, and the last of the ariki, or chiefs.",
+     "who": "Katherine Routledge (Mrs Scoresby Routledge), British archaeologist who, with her husband Scoresby Routledge, led the Mana Expedition and lived on the island in 1914–15, retelling what elderly Rapanui men who had seen the raid as youths told and showed her; The Mystery of Easter Island (London, 1919), chapter XV, p. 205 (Project Gutenberg ebook 69807)",
+     "date": "published 1919 (accounts heard 1914–15)",
+     "url": "https://www.gutenberg.org/files/69807/69807-h/69807-h.htm"
+    },
+    {
+     "text": "The diminution of the actual number of inhabitants progressed rapidly from 1863, when the majority of the able-bodied men were kidnaped by the Peruvians, and carried away to work in the guano deposits of the Chincha Islands, and plantations in Peru. Only a few of these unfortunates were released, and all but two of them died upon the return voyage, from small-pox. The disease was introduced on the shore and nearly decimated the island in a short time. An old man called Pakomeo is at present the only survivor of those returned from slavery, and he is eloquent in the description of the barbarous treatment received from the hands of the Peruvians.",
+     "who": "William J. Thomson, paymaster, US Navy, who visited the island on USS Mohican in December 1886; 'Te Pito te Henua, or Easter Island', Report of the US National Museum for 1889 (Smithsonian, Washington, 1891), pp. 460–461. Pakomeo's own account is reported, not quoted. Thomson's figures differ from later ones (see 'disputed')",
+     "date": "visit 1886, published 1891",
+     "url": "https://archive.org/stream/cu31924105726222/cu31924105726222_djvu.txt"
+    }
+   ],
+   "official": [],
+   "today": {
+    "text": "Se cree que 1.500 habitantes de Pascua fueron llevados como esclavos a El Callao, entre ellos, el último rey llamado Maurata, además de los maori o sabios. Esto implicó una pérdida cultural irrecuperable, ya que los sabios eran los únicos capaces de descifrar las tablillas rongo-rongo.",
+    "who": "Memoria Chilena, the Biblioteca Nacional de Chile's state history site (a history page, not a policy statement), 'Expediciones esclavistas' (Rapa Nui minisite; no author or date given). Plain gloss: it is believed that 1,500 inhabitants of Easter Island were taken as slaves to Callao, among them the last king, Maurata, and the maori or learned men; this meant an irrecoverable cultural loss, since the learned men were the only ones able to read the rongo-rongo tablets",
+    "date": "current page, read 2026-12-06",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-96631.html"
+   },
+   "disputed": [
+    [
+     "How many were taken? Maude, working from ships' and consular records, counts 1,407 people, 34 per cent of a population of over 4,000. Memoria Chilena gives about 1,500; Tardieu's footnote reports 900 or 1,000 from one account and follows Conte Oliveros (1994) at 1,400; an officer of HMS Topaze, as reported by the Chilean naturalist R. A. Philippi in 1873, gave 1,200 to 1,500, and Philippi also cites Gana's 900; Routledge reports that the islanders themselves said one thousand. Maude's count is the one most later writers follow.",
+     [
+      "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content",
+      "https://www.memoriachilena.gob.cl/602/w3-article-96631.html",
+      "https://revistas.pucp.edu.pe/index.php/historica/article/download/8634/8999",
+      "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0011733.pdf",
+      "https://www.gutenberg.org/files/69807/69807-h/69807-h.htm"
+     ]
+    ],
+    [
+     "Recruits or captives? The Peruvian licences were for contracted 'colonists', and the captain of the Eliza Mason claimed his recruits had signed contracts. Maude treats the December 1862 landing as outright kidnapping, but finds nothing to show that the 507 people taken by three earlier ships (Bella Margarita, General Prim, Eliza Mason) between October and December 1862, before the main raid, came other than voluntarily, citing the anthropologist Grant McCall's evidence that some islanders were then not unwilling to leave. In April 1863 Foreign Minister Ribeyro, in a letter of 27 April and in presenting the decree, put the deaths down to homesickness and other diseases among people without knowledge of 'civilized customs'; Maude's figures show that most of those brought to Peru died there or on the voyage home.",
+     [
+      "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content",
+      "https://revistas.pucp.edu.pe/index.php/historica/article/download/8634/8999"
+     ]
+    ],
+    [
+     "How many came back? Thomson (1891) wrote that all but two of those released died of smallpox on the return voyage; the Topaze officer reported by Philippi (1873) said three returned; Routledge, Memoria Chilena and Maude say about 15 of 100 reached the island alive. Memoria Chilena also dates the slaving expeditions to 1859–1862 and the Topaze officer to 1859 or 1860, while Maude dates the first Peruvian recruiting voyage to Rapa Nui to October 1862.",
+     [
+      "https://archive.org/stream/cu31924105726222/cu31924105726222_djvu.txt",
+      "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0011733.pdf",
+      "https://www.gutenberg.org/files/69807/69807-h/69807-h.htm",
+      "https://www.memoriachilena.gob.cl/602/w3-article-96631.html",
+      "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+     ]
+    ]
+   ],
+   "blind": "No word spoken by a captive Rapanui about the raids has been found in any printing that can be quoted here. What the islanders remembered reaches us through outsiders: a US Navy paymaster who heard Pakomeo, the last returned survivor, in 1886 but did not record his words; a British archaeologist who watched old men act out the raid in 1914–15; Chilean and French writers. The captains, the Lima officials and the foreign diplomats left letters, decrees and protests; the people who died in Peru and on the ships left none, and the learned men who could have recorded the island's own history were among those taken.",
+   "reading": [
+    [
+     "H. E. Maude, Slavers in Paradise: The Peruvian Labour Trade in Polynesia, 1862–1864 (ANU Press, 1981; ANU Open Research digital edition)",
+     "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+    ],
+    [
+     "William J. Thomson, Te Pito te Henua, or Easter Island (Smithsonian, 1891; archive.org)",
+     "https://archive.org/details/cu31924105726222"
+    ],
+    [
+     "Katherine Routledge, The Mystery of Easter Island (1919; Project Gutenberg)",
+     "https://www.gutenberg.org/ebooks/69807"
+    ],
+    [
+     "'Expediciones esclavistas', Memoria Chilena (Biblioteca Nacional de Chile)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-96631.html"
+    ],
+    [
+     "Jean-Pierre Tardieu, 'Proyectos de inmigración africana en el Perú (1860-1871)', Histórica XXVII.1 (2003), PUCP",
+     "https://revistas.pucp.edu.pe/index.php/historica/article/download/8634/8999"
+    ],
+    [
+     "R. A. Philippi, Isla de Pascua i sus habitantes (Santiago, 1873; Memoria Chilena PDF)",
+     "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0011733.pdf"
+    ]
+   ],
+   "warn": "The Peruvian government's picture (Foreign Minister Ribeyro, April 1863) of the islanders as uncivilized and dying of homesickness is its own justification, not a finding. Thomson writes 'kidnaped' (old spelling) and his figures on returnees and on the island's population conflict with later research; Routledge retells, rather than quotes, what the old men told her. Names of ships and people follow Maude's spelling.",
+   "note": "Research in progress: no quotable words of a Rapanui captive or survivor were found. Not yet read: the letters of the missionary Eugène Eyraud (Annales de la Propagation de la Foi, 1866, French), the protests of Bishop Tepano Jaussen of Tahiti, J. L. Palmer's 1870 paper in the Journal of the Royal Geographical Society, and Aranda's Colección de los tratados, vol. VII (Lima), where the Peruvian decrees and diplomatic notes of 1862–63 are printed; vol. VII was not found on archive.org."
+  },
+  {
+   "id": "rome410",
+   "title": "The sack of Rome, 410",
+   "region": "Europe",
+   "where": "Rome, Italy (the pin marks the site of the Porta Salaria, the Salarian Gate, through which Procopius says the Goths entered)",
+   "lat": 41.9107,
+   "lon": 12.4981,
+   "from": 408,
+   "to": 410,
+   "themes": [
+    "War"
+   ],
+   "facts": [
+    [
+     "By 408 Alaric was back in Italy besieging Rome; he offered to spare the city in return for the promise of an annual payment and a place in the empire's official military hierarchy.",
+     "https://www.britannica.com/event/Sack-of-Rome-410"
+    ],
+    [
+     "After the general Stilicho was killed in 408, Roman soldiers in the cities of Italy fell on the wives and children of the barbarian soldiers, killed them and plundered their property; according to the historian Zosimus, the relatives of the dead, about thirty thousand men, resolved to join Alaric.",
+     "https://tertullian.org/fathers/zosimus05_book5.htm"
+    ],
+    [
+     "Zosimus records that during the first siege famine was followed by pestilence and the dead filled the city, and that Rome bought Alaric off with five thousand pounds of gold, thirty thousand of silver, four thousand silk robes, three thousand scarlet fleeces and three thousand pounds of pepper. He adds that almost all the slaves in Rome, about forty thousand, then fled the city and joined the barbarians.",
+     "https://tertullian.org/fathers/zosimus05_book5.htm"
+    ],
+    [
+     "Alaric blockaded Rome again in 409 and lifted the blockade after proclaiming Attalus Western emperor. In 410 allies inside the city opened the gates for him on 24 August; his troops occupied the city for three days, plundered it and burned only a few buildings.",
+     "https://www.britannica.com/biography/Alaric"
+    ],
+    [
+     "In the preface to Book III of his Commentary on Ezekiel, Jerome, writing in Bethlehem, said that the shores of the East, of Egypt and of Africa were filled with the hosts of Rome's men-servants and maid-servants, and that men and women once noble and wealthy arrived in Bethlehem every day reduced to poverty.",
+     "https://ccel.org/ccel/schaff/npnf206.vii.iv.x.html"
+    ],
+    [
+     "The noblewoman Proba fled by sea to Africa with those dear to her; Jerome, writing to her granddaughter Demetrias, says Proba had seen from the sea the smoke of her native city and then found the shores of Africa even more cruel than those she had left.",
+     "https://www.ccel.org/ccel/schaff/npnf206.v.CXXX.html"
+    ],
+    [
+     "Alaric marched south planning to conquer Roman North Africa but died of illness soon after entering Calabria.",
+     "https://www.britannica.com/event/Sack-of-Rome-410"
+    ],
+    [
+     "Augustine of Hippo wrote The City of God (about 413 to 426) in response to pagan claims that the sack of Rome by barbarians in 410 was a consequence of ending pagan worship under Christian emperors.",
+     "https://www.britannica.com/topic/The-City-of-God"
+    ]
+   ],
+   "voices": [
+    {
+     "text": "Thus our Paulinus, bishop of Nola, who voluntarily abandoned vast wealth and became quite poor, though abundantly rich in holiness, when the barbarians sacked Nola, and took him prisoner, used silently to pray, as he afterwards told me, \"O Lord, let me not be troubled for gold and silver, for where all my treasure is Thou knowest.\"",
+     "who": "Paulinus, bishop of Nola in Campania, taken prisoner when the Goths who had sacked Rome went on to take Nola; his prayer as recorded by Augustine, bishop of Hippo in Africa, a fellow Christian bishop who says Paulinus told it to him (the words before the prayer are Augustine's)",
+     "date": "410 (written down about 413)",
+     "doc": "Augustine, The City of God, Book I, chapter 10, in Marcus Dods's translation (vol. 1, T. & T. Clark, Edinburgh, 1871)",
+     "url": "https://www.gutenberg.org/files/45304/45304-h/45304-h.htm",
+     "lic": "Public domain (Dods translation, 1871; Project Gutenberg ebook 45304)"
+    },
+    {
+     "text": "erige crinales lauros seniumque sacrati verticis in virides, Roma, refinge comas. aurea turrigero radient diademata cono, perpetuosque ignes aureus umbo vomat! abscondat tristem deleta iniuria casum: contemptus solidet vulnera clausa dolor. adversis solenne tuis sperare secunda: exemplo caeli ditia damna subis.",
+     "who": "Rutilius Claudius Namatianus, a noble from southern Gaul who had been secretary of state (magister officiorum) and prefect of the city of Rome, writing as a member of the imperial governing class some six or seven years after the sack, in his poem on his voyage home from Rome to Gaul. Plain gloss: raise your laurel crown, Rome, and make the grey hair of your sacred head green again; let golden diadems shine from your crown of towers and your golden shield-boss pour out unending fire. Let the wrong be wiped out and bury your sad fall; let pain, scorned, close and heal your wounds. It is your custom to hope for good fortune in adversity: like the heavens, you suffer losses that make you richer",
+     "date": "416 or 417",
+     "doc": "De reditu suo, Book I, lines 115-122 (Latin text as given on LacusCurtius; verse lines joined with spaces)",
+     "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Rutilius_Namatianus/text*.html",
+     "lic": "Public domain (Latin poem of about 416-417; LacusCurtius reproduces the Latin text of the Loeb edition of 1934). Quoted in the original Latin with the site's own gloss; a public-domain English verse translation (G. F. Savage-Armstrong, in C. H. Keene's edition, 1907) exists but has not yet been checked for quotation"
+    },
+    {
+     "text": "postquam Tuscus ager postquamque Aurelius agger, perpessus Geticas ense vel igne manus, non silvas domibus, non flumina ponte coercet, incerto satius credere vela mari.",
+     "who": "Rutilius Claudius Namatianus, on why he went home by sea. Plain gloss: since the Tuscan countryside and the Aurelian highway, having suffered the Gothic bands with sword or fire, no longer hold back the forests with houses or the rivers with bridges, it is better to trust one's sails to the uncertain sea",
+     "date": "416 or 417",
+     "doc": "De reditu suo, Book I, lines 39-42 (Latin text as given on LacusCurtius; verse lines joined with spaces)",
+     "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Rutilius_Namatianus/text*.html",
+     "lic": "Public domain (Latin poem of about 416-417; LacusCurtius reproduces the Latin text of the Loeb edition of 1934). Quoted in Latin with the site's own gloss"
+    }
+   ],
+   "witness": [
+    {
+     "text": "Whilst these things were happening in Jebus a dreadful rumour came from the West. Rome had been besieged and its citizens had been forced to buy their lives with gold. Then thus despoiled they had been besieged again so as to lose not their substance only but their lives. My voice sticks in my throat; and, as I dictate, sobs choke my utterance. The City which had taken the whole world was itself taken; nay more famine was beforehand with the sword and but few citizens were left to be made captives.",
+     "who": "Jerome, Christian scholar living in Bethlehem (Jebus is his name for Jerusalem), writing to Principia, who had been in Rome during the sack; Letter 127, section 12, in W. H. Fremantle's translation (Nicene and Post-Nicene Fathers, Series II, vol. 6, 1893, p. 257)",
+     "date": "about 412",
+     "url": "https://www.ccel.org/ccel/schaff/npnf206.v.CXXVII.html"
+    },
+    {
+     "text": "When the soldiers entered she is said to have received them without any look of alarm; and when they asked her for gold she pointed to her coarse dress to shew them that she had no buried treasure. However they would not believe in her self-chosen poverty, but scourged her and beat her with cudgels. She is said to have felt no pain but to have thrown herself at their feet and to have pleaded with tears for you, that you might not be taken from her, or owing to your youth have to endure what she as an old woman had no occasion to fear.",
+     "who": "Jerome, from Bethlehem, on what he had heard of the Roman widow Marcella, who died a few days after the sack; Letter 127 to Principia, section 13, in W. H. Fremantle's translation (Nicene and Post-Nicene Fathers, Series II, vol. 6, 1893, p. 257)",
+     "date": "about 412",
+     "url": "https://www.ccel.org/ccel/schaff/npnf206.v.CXXVII.html"
+    },
+    {
+     "text": "All the spoiling, then, which Rome was exposed to in the recent calamity—all the slaughter, plundering, burning, and misery—was the result of the custom of war. But what was novel, was that savage barbarians showed themselves in so gentle a guise, that the largest churches were chosen and set apart for the purpose of being filled with the people to whom quarter was given, and that in them none were slain, from them none forcibly dragged; that into them many were led by their relenting enemies to be set at liberty, and that from them none were led into slavery by merciless foes.",
+     "who": "Augustine, bishop of Hippo in North Africa, answering pagans who blamed Christianity for the fall of Rome; The City of God, Book I, chapter 7, in Marcus Dods's translation (T. & T. Clark, Edinburgh, 1871)",
+     "date": "about 413",
+     "url": "https://www.gutenberg.org/files/45304/45304-h/45304-h.htm"
+    }
+   ],
+   "official": [
+    {
+     "text": "He instructed them to state to the emperor, that the Barbarians wanted no preferments, nor did he now desire the provinces which he had previously chosen as his residence, but only the two Norica, which are situated on the extremity of the river Danube, are harassed by continual incursions, and yield to the treasury a very small revenue. Besides this he only demanded annually as much corn as the emperor should think proper to grant, and would remit the gold. And that a friendship and alliance should subsist between himself and the Romans, against every one that should rise to oppose the empire.",
+     "who": "Alaric, king of the Goths, in the terms he sent to the Emperor Honorius by the bishops of the Italian cities, as reported by Zosimus, a pagan Greek historian writing about a century later; the emperor's ministers refused them. New History, Book V, ch. 50, in the anonymous English translation of 1814 (London: J. Davis; Green and Chaplin), p. 171",
+     "date": "409",
+     "url": "https://archive.org/details/historyofcountzo00zosiuoft/page/171/mode/1up"
+    }
+   ],
+   "disputed": [
+    [
+     "Who let the Goths in? Procopius, writing in the 6th century, gives two stories: that Alaric presented three hundred well-born youths to Roman patricians, pretending they were slaves, and on a set day they killed the guards and opened the Salarian Gate, or, as 'they say', that the noblewoman Proba had her servants open the gates by night out of pity for the starving city. Britannica says only that unknown persons opened the gates; its Alaric entry calls them allies inside the city.",
+     [
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/3A*.html",
+      "https://www.britannica.com/event/Sack-of-Rome-410",
+      "https://www.britannica.com/biography/Alaric"
+     ]
+    ],
+    [
+     "How violent was the sack? Jerome, from Bethlehem, wrote of a city taken after famine, and of the old widow Marcella beaten for gold she did not have; Augustine spoke of slaughter, plundering, burning and misery, but stressed that the Goths spared those who fled to the great churches, and credited this to Christ's name. Britannica's accounts say the Goths raided the treasury and palaces but confined destruction to a handful of public buildings and treated the inhabitants humanely. Both Jerome and Augustine wrote from far away and from hearsay, and each had a religious argument to make.",
+     [
+      "https://www.ccel.org/ccel/schaff/npnf206.v.CXXVII.html",
+      "https://www.gutenberg.org/files/45304/45304-h/45304-h.htm",
+      "https://www.britannica.com/event/Sack-of-Rome-410",
+      "https://www.britannica.com/biography/Alaric"
+     ]
+    ],
+    [
+     "How long did it last? Britannica gives three days of plunder; Edward Gibbon (1781) wrote that the Goths left the city at the end of six days.",
+     [
+      "https://www.britannica.com/event/Sack-of-Rome-410",
+      "https://standardebooks.org/ebooks/edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire/text/chapter-31"
+     ]
+    ],
+    [
+     "Who was to blame? Pagans in Rome and Africa claimed that the city fell because Christian emperors had ended the worship of the old gods; Augustine wrote The City of God to answer them, arguing that Christianity had saved the city from total destruction. Zosimus, a pagan, wrote that by transgressing their ancient institutions the Romans had lost the divine aid that had saved the city before, and also blamed Honorius's ministers, who refused Alaric's moderate terms because of an oath never to make peace with him.",
+     [
+      "https://www.britannica.com/topic/The-City-of-God",
+      "https://archive.org/stream/historyofcountzo00zosiuoft/historyofcountzo00zosiuoft_djvu.txt",
+      "https://tertullian.org/fathers/zosimus05_book5.htm"
+     ]
+    ]
+   ],
+   "blind": "Almost every voice here belongs to a bishop, a scholar or a noble: Jerome and Augustine wrote from Bethlehem and Africa, Zosimus about a century later, Rutilius as a high official. The Goths themselves left no account; Alaric's terms survive only in a Roman historian's report. The forty thousand slaves who left Rome for the Gothic camp, the starving poor of the sieges and the barbarian families murdered in Italy's cities in 408 appear only as numbers or in passing, never in their own words.",
+   "reading": [
+    [
+     "Jerome, Letter 127 to Principia (trans. W. H. Fremantle, 1893; Christian Classics Ethereal Library)",
+     "https://www.ccel.org/ccel/schaff/npnf206.v.CXXVII.html"
+    ],
+    [
+     "Augustine, The City of God, vol. 1 (trans. Marcus Dods, 1871; Project Gutenberg)",
+     "https://www.gutenberg.org/files/45304/45304-h/45304-h.htm"
+    ],
+    [
+     "Zosimus, The History of Count Zosimus (English translation, London 1814; archive.org)",
+     "https://archive.org/stream/historyofcountzo00zosiuoft/historyofcountzo00zosiuoft_djvu.txt"
+    ],
+    [
+     "Procopius, History of the Wars, Book III (The Vandalic War), chapters 1-2 (Loeb, 1916; LacusCurtius)",
+     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/3A*.html"
+    ],
+    [
+     "Rutilius Namatianus, De reditu suo (Latin text and Loeb translation; LacusCurtius)",
+     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rutilius_Namatianus"
+    ],
+    [
+     "Sack of Rome, 410 (Encyclopaedia Britannica)",
+     "https://www.britannica.com/event/Sack-of-Rome-410"
+    ]
+   ],
+   "warn": "Rutilius is quoted in Latin, as printed on LacusCurtius from the Loeb edition of 1934 (in line 116 the manuscripts read 'recinge', which most editors correct to 'refinge'); the glosses are the site's own. An English verse translation by G. F. Savage-Armstrong was printed in C. H. Keene's edition of 1907, which dates the voyage to 416; others date it to 417. Zosimus was a pagan who blamed the Christian court for Rome's troubles, and his surviving history breaks off before the sack itself; the 1814 translation is anonymous. Jerome's report of famine and cannibalism and of Marcella's beating is hearsay sent to Bethlehem; Augustine's account is part of an argument for Christianity. Paulinus was captured at Nola in Campania, not in Rome, by the same Gothic army after it left the city.",
+   "note": "Research in progress: no words of an ordinary Roman, a slave or a Goth were found in a public-domain printing. Pelagius's Letter to Demetrias (about 413), which describes the panic in Rome at the sound of the Gothic trumpets and whose addressee fled to Africa, was not found in a checkable public-domain printing online. Orosius, Seven Books against the Pagans VII.39 (the story of the consecrated vessels carried to St Peter's under Gothic escort) is not quoted because no English translation published before 1931 was confirmed."
+  },
+  {
+   "id": "verden782",
+   "title": "The massacre of Verden",
+   "region": "Europe",
+   "where": "Verden on the Aller, near where the Aller joins the Weser, Lower Saxony, Germany; pin: the town of Verden (the exact place of the killings is not known)",
+   "lat": 52.92,
+   "lon": 9.23,
+   "from": 782,
+   "to": 782,
+   "themes": [
+    "Massacre",
+    "War",
+    "Uprising",
+    "Removal and dispossession"
+   ],
+   "facts": [
+    [
+     "Charlemagne's conquest of the Saxons took more than 30 years of campaigning, from 772 to 804, and added the land between the Rhine and the Elbe to his realm. Britannica describes the struggle as marked by pillaging, broken truces, hostage taking, mass killings, deportation of rebellious Saxons, draconian measures to compel acceptance of Christianity and occasional Frankish defeats.",
+     "https://www.britannica.com/biography/Charlemagne/Military-campaigns"
+    ],
+    [
+     "Einhard, Charlemagne's courtier and biographer, wrote that Frankish and Saxon lands met on open plain almost everywhere, so that murder, robbery and arson were constant on both sides, and that the Franks decided to stop answering with reprisals and make open war; he also wrote that the Saxons repeatedly broke their promises of submission.",
+     "https://www.gutenberg.org/cache/epub/48870/pg48870.txt"
+    ],
+    [
+     "In 782 the Saxons rose again after Widukind returned from Denmark. At the Süntel hills near Minden a Frankish force under Adalgis and Geilo attacked on its own, was surrounded and defeated, and Adalgis, Geilo, four counts and twenty nobles were killed with many of their men.",
+     "https://www.gutenberg.org/cache/epub/59577/pg59577.txt"
+    ],
+    [
+     "The Royal Frankish Annals, kept at Charlemagne's court, record under 782 that the king then came to the place where the Aller flows into the Weser, that the Saxons submitted and handed over 4,500 of the men who had chiefly carried out the rebellion to be killed, and that this was done; Widukind escaped to the Northmen. The later revised version of the annals adds that they were beheaded on one day at the king's order at a place on the Aller called Ferdun.",
+     "https://archive.org/stream/annalesregnifran00anna/annalesregnifran00anna_djvu.txt"
+    ],
+    [
+     "A capitulary for the Saxon lands, which the historian F. A. Ogg dated probably to the assembly at Paderborn in 780, laid down death for, among other things, burning the dead in the pagan way and for any Saxon who hid to avoid baptism and wished to remain a pagan.",
+     "https://www.gutenberg.org/cache/epub/39227/pg39227.txt"
+    ],
+    [
+     "Einhard wrote that the war ended in its thirty-third year, after Charlemagne took ten thousand people from both banks of the Elbe with their wives and children and settled them in groups across Germany and Gaul, on terms that the Saxons give up the worship of devils and their national rites, receive the Christian sacraments, and be joined to the Franks as one people.",
+     "https://www.gutenberg.org/cache/epub/48870/pg48870.txt"
+    ],
+    [
+     "In 1934 Heinrich Himmler, Alfred Rosenberg and Richard Walter Darré decided to find a site for a Nazi assembly place (Thingplatz) and chose one at Verden; the 'Sachsenhain' there, laid out with large boulders meant to number 4,500, was inaugurated on 21 June 1935 before about 10,000 members of the NSDAP, SA and SS, then used by the SS, and completed by 1945 with forced labourers and prisoners of the Neuengamme concentration camp. After 1945 the Protestant church took it over as a youth centre.",
+     "https://vielfalt-mediathek.de/wp-content/uploads/2024/12/Rechtsextremismus_Exkursionsbegleiter-Sachsenhain_Naturschutz-gegen-Rechtsextremismus.pdf"
+    ]
+   ],
+   "voices": [],
+   "witness": [
+    {
+     "text": "Quem cum primores eiusdem gentis adissent / Illud se ⟨facinus⟩ non commisisse probantes / Et rex auctores facti perquireret, una / Esse reum clamant Widukindum criminis huius / Et quos hortatu proprio sibi consotiavit. / Nec potuit tradi, quia rursus contulerat se / Ad Northmannorum patriam post proelia gesta. / Tradita sunt sane reliquorum bis duo ⟨regi⟩ / Milia quingentique viri, qui tam grave bellum / Illius contra Francos gessere suasu; / Hosque die cunctos rex decollaverat una / Iuxta Alaram fluvium, locus idem Ferdi vocatur.",
+     "who": "The 'Saxon Poet' (Poeta Saxo), an anonymous monk of Saxon descent writing about a century later, who calls the Saxons 'our people' and ends his poem by picturing Charlemagne leading the saved Saxons at the Last Judgement (Book V, verses 679–694, p. 71); his verses retell the Frankish court annals and are not an independent Saxon memory, so he is placed here as a later witness, not as a voice of those killed. Poeta Saxo, Annales de gestis Caroli magni imperatoris, Book II, verses 87–98 (year 782), ed. P. von Winterfeld, Monumenta Germaniae Historica, Poetae Latini aevi Carolini IV.1 (Berlin, 1899), pp. 20–21; ' / ' marks the end of a verse line; ⟨ ⟩ are the editor's brackets for words he supplied. Plain gloss: when the leaders of that people came to him, protesting that they had not committed this ⟨deed⟩, and the king sought the authors of it, they cried with one voice that Widukind was guilty of this crime, and those he had drawn to himself by his urging. He could not be handed over, for he had again gone to the land of the Northmen after the fighting. But of the rest, twice two thousand and five hundred men were handed over ⟨to the king⟩, who at his urging had waged so grievous a war against the Franks; and the king had all of them beheaded in one day beside the river Aller, at the place called Verden",
+     "date": "written about 888–891, on 782",
+     "url": "https://archive.org/details/PoetaeLatiniAeviCarolini4P1/page/n37/mode/1up",
+     "lic": "Public domain (Latin poem, 9th century; this edition 1899)"
+    },
+    {
+     "text": "If the yoke easy and the burden light of Christ had been preached to this most hard race, the Saxons, as carefully as the rendering of tithes was required, and the legal penalties for the very smallest faults, it may be that they would not have abhorred the sacraments of baptism. As to those who are sent to teach them, sint praedicatores non praedatores, let them preach, not prey.",
+     "who": "Alcuin of York, the Northumbrian scholar who headed Charlemagne's palace school, writing to Megenfrid, the king's treasurer (letter 69 in Browne's numbering, which follows Wattenbach and Dümmler's Monumenta Alcuiniana, 1873), on the forced conversion of the Saxons; English translation by G. F. Browne, Bishop of Bristol, Alcuin of York (London, SPCK, 1908), chapter XVII (Browne's italics for the Latin are not shown)",
+     "date": "autumn 796",
+     "url": "https://www.gutenberg.org/cache/epub/71904/pg71904.txt"
+    },
+    {
+     "text": "They were at once seized, collected at Verden, and massacred in cold blood. The letter of the law sanctioned this enormity; for in the recent Capitulary death had been fixed as the penalty for those who slew a royal official. And those who remember how Sepoys were treated after Cawnpore will find the execution at least intelligible. But in all ages the unbiassed moral sentiment of mankind has revolted from that logic which proscribes the rank and file of a rebellion equally with its leaders.",
+     "who": "The English historian H. W. C. Davis, Charlemagne (Charles the Great): the Hero of Two Nations (New York and London, Putnam, 1900), pp. 124–125. 'They' are the 4,500 men whom, in the preceding sentence, Davis says were pointed out to Charles as having voted in the Saxon councils for rebellion; his comparison is with the British reprisals after the Indian rising of 1857",
+     "date": "1900",
+     "url": "https://archive.org/details/cu31924028134546/page/n175/mode/1up"
+    }
+   ],
+   "official": [
+    {
+     "text": "Tunc omnes Saxones iterum convenientes subdiderunt se sub potestate supradicti domni regis et reddiderunt omnes malefactores illos, qui ipsud rebellium maxime terminaverunt, ad occidendum IIII D; quod ita et factum est, excepto Widochindo, qui fuga lapsus est partibus Nordmanniae.",
+     "who": "The Royal Frankish Annals (Annales regni Francorum), the court's own year-by-year record of Charlemagne's reign, original version, year 782 (ed. F. Kurze, MGH Scriptores rerum Germanicarum 6, Hanover 1895, p. 62). Plain gloss: then all the Saxons, gathering again, submitted to the power of the lord king and handed over all those evildoers who had chiefly carried out that rebellion, to be killed, 4,500 [IIII D in Roman numerals, the IIII with a bar over it]; and so it was done, except for Widukind, who had escaped by flight to the lands of the Northmen",
+     "date": "782 (annal written at the court within a few years)",
+     "url": "https://archive.org/details/annalesregnifran00anna/page/n85/mode/1up"
+    },
+    {
+     "text": "8. If any one of the race of the Saxons hereafter, concealed among them, shall have wished to hide himself unbaptized, and shall have scorned to come to baptism, and shall have wished to remain a pagan, let him be punished by death.",
+     "who": "Charlemagne's capitulary for the Saxon lands (Capitulatio de partibus Saxoniae), chapter 8, translated by Dana C. Munro (University of Pennsylvania Translations and Reprints, vol. VI no. 5, 1899) as reprinted in F. A. Ogg, A Source Book of Mediaeval History (New York, 1907), section 17",
+     "date": "issued about 780–785 by most datings; a later date, about 795, has been proposed",
+     "url": "https://www.gutenberg.org/cache/epub/39227/pg39227.txt"
+    },
+    {
+     "text": "Never was there a war more prolonged nor more cruel than this, nor one that required greater efforts on the part of the Frankish peoples. For the Saxons, like most of the races that inhabit Germany, are by nature fierce, devoted to the worship of demons and hostile to our religion, and they think it no dishonour to confound and transgress the laws of God and man.",
+     "who": "Einhard, Charlemagne's courtier and biographer, Life of Charlemagne, chapter 7, translated by A. J. Grant, Early Lives of Charlemagne (London, 1905); Einhard does not mention Verden",
+     "date": "written about 817–830",
+     "url": "https://www.gutenberg.org/cache/epub/48870/pg48870.txt"
+    }
+   ],
+   "disputed": [
+    [
+     "Did 4,500 really die, and were they killed at all? The original annal says the 4,500 were handed over 'ad occidendum' (to be killed) and the revised annal and the Saxon Poet say they were beheaded in one day. Some scholars, from the nineteenth century on and including the Catholic historian Karl Bauer writing in exile in Paris, argued that 'decollare' (behead) was a copyist's slip for 'delocare' (relocate), so that the men were deported; Wikipedia reports that these attempts have been generally rejected, and the original annal's 'ad occidendum' does not depend on that word. Bernard Bachrach holds that the figure is generally accepted by scholars and that the 4,500 were a small fraction of the able-bodied men in the region; Martin Lintzel (1938) thought it exaggerated, and the historian I. Rembold (2017) counts him among the few academic dissenters of the Nazi years; Matthias Becher suggests a much smaller number of executions alongside deportations. A 2022 civic-education guide on the Sachsenhain says the revenge is probably true but the number is not proven.",
+     [
+      "https://archive.org/stream/annalesregnifran00anna/annalesregnifran00anna_djvu.txt",
+      "https://en.wikipedia.org/wiki/Massacre_of_Verden",
+      "https://ora.ox.ac.uk/objects/uuid:237ac3f9-8eeb-4c52-a7bc-f228e0f7c8a8/files/m0fb97fbe562d28d4e683a84cf31eca52",
+      "https://vielfalt-mediathek.de/wp-content/uploads/2024/12/Rechtsextremismus_Exkursionsbegleiter-Sachsenhain_Naturschutz-gegen-Rechtsextremismus.pdf"
+     ]
+    ],
+    [
+     "Punishment of rebels or massacre? The Frankish annals present it as the punishment of evildoers who broke their submission and killed the king's men at the Süntel; Janet Nelson reads it as exemplary legal vengeance for those deaths, and Davis (1900) noted that the law of the time allowed it while calling it an enormity and a blunder. Alessandro Barbero calls it perhaps the greatest stain on Charlemagne's reputation, and Hodgkin (1897) wrote that Charles was 'evidently in a Berserk rage'. Alcuin, at court, criticised the forcing of tithes and baptism on the Saxons but did not write about Verden in the passage quoted.",
+     [
+      "https://en.wikipedia.org/wiki/Massacre_of_Verden",
+      "https://archive.org/stream/cu31924028134546/cu31924028134546_djvu.txt",
+      "https://www.gutenberg.org/cache/epub/59577/pg59577.txt",
+      "https://www.gutenberg.org/cache/epub/71904/pg71904.txt"
+     ]
+    ],
+    [
+     "When was the capitulary issued, and did Verden follow from it? Ogg (1907) dates it probably to 780, Hodgkin (1897) to 782 (with an 'apparently'), and Wikipedia's Saxon Wars article to 785; Yitzhak Hen has proposed a later date, about 795, which Wikipedia says has not won wide acceptance. Davis (1900) linked the executions to its death penalty for killing royal officials; the annals themselves give no legal ground beyond rebellion.",
+     [
+      "https://www.gutenberg.org/cache/epub/39227/pg39227.txt",
+      "https://www.gutenberg.org/cache/epub/59577/pg59577.txt",
+      "https://en.wikipedia.org/wiki/Saxon_Wars",
+      "https://en.wikipedia.org/wiki/Massacre_of_Verden"
+     ]
+    ],
+    [
+     "Memory and misuse: in the 1930s Alfred Rosenberg and others attacked Charlemagne as the 'Sachsenschlächter' (slaughterer of the Saxons) and Himmler, Rosenberg and Darré built the Sachsenhain as a Nazi cult site; by 1942 the regime had turned to celebrating Charlemagne, which the historian Ahasver von Brandt described as his official rehabilitation. The civic-education guide on the Sachsenhain says it is certain the executions did not take place on that site and that the exact place is unknown; the Europe Remembers site notes that neo-Nazis still gather there.",
+     [
+      "https://en.wikipedia.org/wiki/Massacre_of_Verden",
+      "https://vielfalt-mediathek.de/wp-content/uploads/2024/12/Rechtsextremismus_Exkursionsbegleiter-Sachsenhain_Naturschutz-gegen-Rechtsextremismus.pdf",
+      "https://www.europeremembers.com/pois/3117/sachsenhain-himmlers-legacy"
+     ]
+    ]
+   ],
+   "blind": "No word survives from the men killed at Verden, their families, or the Saxon leaders who handed them over; Widukind left nothing in writing, and the pagan Saxons' beliefs are known only through Frankish laws and chroniclers who wanted them abolished. The event itself is recorded only by Charlemagne's own court annals and texts that copy them. The only writer of Saxon descent, the Saxon Poet, wrote a century later as a Christian monk who versified those same annals and praised the king for saving his people; he is quoted here as a later witness, and the 'In their own words' section is empty. Frankish critics such as Alcuin wrote about the forced conversion, not about the executions. Modern memory of Verden was later shaped by German nationalists and the Nazi regime, who used the story for their own ends.",
+   "reading": [
+    [
+     "Annales regni Francorum, ed. F. Kurze (MGH Scriptores rerum Germanicarum 6, 1895, archive.org)",
+     "https://archive.org/stream/annalesregnifran00anna/annalesregnifran00anna_djvu.txt"
+    ],
+    [
+     "Einhard and the Monk of St Gall, Early Lives of Charlemagne, trans. A. J. Grant (1905, Project Gutenberg)",
+     "https://www.gutenberg.org/cache/epub/48870/pg48870.txt"
+    ],
+    [
+     "Thomas Hodgkin, The Life of Charlemagne (Charles the Great) (1897, Project Gutenberg)",
+     "https://www.gutenberg.org/cache/epub/59577/pg59577.txt"
+    ],
+    [
+     "H. W. C. Davis, Charlemagne (Charles the Great): the Hero of Two Nations (1900, archive.org)",
+     "https://archive.org/stream/cu31924028134546/cu31924028134546_djvu.txt"
+    ],
+    [
+     "F. A. Ogg (ed.), A Source Book of Mediaeval History (1907, Project Gutenberg), section 17: the capitulary for the Saxon lands",
+     "https://www.gutenberg.org/cache/epub/39227/pg39227.txt"
+    ],
+    [
+     "Nils Franke, Exkursionsbegleiter Sachsenhain (Förderverein Ökologische Freiwilligendienste, 2022, in German)",
+     "https://vielfalt-mediathek.de/wp-content/uploads/2024/12/Rechtsextremismus_Exkursionsbegleiter-Sachsenhain_Naturschutz-gegen-Rechtsextremismus.pdf"
+    ]
+   ],
+   "warn": "Two quotations are in Latin with the site's plain gloss, not a translation; no public-domain English translation of the Royal Frankish Annals was found (the English versions of 1970 and 1987 are in copyright). The Poeta Saxo is verse: ' / ' marks line ends, and his spelling (consotiavit) is kept. 'IIII D' is the annal's Roman numeral for 4,500. The Saxon Poet's account copies the Frankish annals, so it does not confirm them independently, and he writes as an admirer of Charlemagne. Davis's comparison with the Sepoys of 1857 is a British imperial historian's view of 1900. The Nazi-era 'Sachsenhain' is not the place of the executions, and the 4,500 stones there are a 1930s construction, not evidence.",
+   "note": "Research in progress: no words of the executed men, their families or any Saxon of 782 survive, so the 'In their own words' section is empty. No statement by a present-day government or public body on the Verden killings was found, so there is no 'today' quotation. The Annales Laubacenses and other minor annals that mention the killing were not read."
   }
  ],
  "themesNote": "Themes are the site's own tags, to help find related stories; they are not findings."
