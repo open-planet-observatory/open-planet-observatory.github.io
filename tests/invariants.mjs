@@ -80,6 +80,16 @@ for (const [sname, vp] of [['desktop', { width: 1280, height: 800 }], ['phone', 
   /* group pages: one card per menu item */
   const groups = await page.$$eval('.gn-g', gs => gs.map(g => g.dataset.g).filter(g => g !== 'play'));
   for (const g of groups) { const r = await page.evaluate(async g => { if (!window.__owlHub) return { err: 'no __owlHub' }; window.__owlHub(g); await new Promise(r => setTimeout(r, 900)); const pg = document.querySelector('#owlPage'); const cards = pg && !pg.hidden ? pg.querySelectorAll('.hub-c').length : -1; const items = document.querySelectorAll(`.gn-m[data-g="${g}"] button[role="menuitem"]:not(.gn-ov)`).length; return { cards, items }; }, g); await page.keyboard.press('Escape'); await page.waitForTimeout(400); rec(`${sname} group page ${g}`, r.cards === r.items && r.items > 0, r.err || `${r.cards} cards for ${r.items} items`); }
+  /* Untold history reading view (build/untold-pages.mjs, 7 Dec 2026): the front door lists every story and its filters work;
+     a story page carries its title, sections and sources; neither scrolls sideways */
+  { await page.goto(base + 'untold/', { waitUntil: 'load', timeout: 60000 });
+    const r = await page.evaluate(() => { const rows = document.querySelectorAll('#uL .u-row').length; const q = document.getElementById('uQ'); q.value = 'zzzz-no-such-story'; q.dispatchEvent(new Event('input')); const none = [...document.querySelectorAll('#uL .u-row')].every(li => li.hidden); q.value = ''; q.dispatchEvent(new Event('input'));
+      return { rows, start: document.querySelectorAll('.u-cards li').length, none, wide: document.documentElement.scrollWidth > innerWidth + 1 }; });
+    rec(`${sname} untold front door`, r.rows === untoldCount && r.start >= 1 && r.none && !r.wide, `${r.rows} rows (untold.json has ${untoldCount}), ${r.start} start-here, search filters=${r.none}, sideways=${r.wide}`);
+    const first = await page.$eval('#uL .u-row a', a => a.getAttribute('href'));
+    await page.goto(base + 'untold/' + first, { waitUntil: 'load', timeout: 60000 });
+    const s = await page.evaluate(() => ({ h1: (document.querySelector('h1') || {}).textContent || '', h2: document.querySelectorAll('.u-h').length, src: document.querySelectorAll('.u-facts sup a').length, canon: !!document.querySelector('link[rel=canonical]'), wide: document.documentElement.scrollWidth > innerWidth + 1 }));
+    rec(`${sname} untold story page`, s.h1.length > 3 && s.h2 >= 2 && s.src >= 1 && s.canon && !s.wide, `${first}: "${s.h1.slice(0, 40)}", ${s.h2} sections, ${s.src} footnotes, canonical=${s.canon}, sideways=${s.wide}`); }
   rec(`${sname} page errors`, errs.length === 0, errs.length ? errs.slice(0, 3).join(' | ') : 'none');
   await ctx.close();
 }
