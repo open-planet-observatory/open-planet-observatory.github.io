@@ -4,6 +4,7 @@
 // story at <out>/untold/<id>/index.html. No globe, no third-party script or font; every quotation and fact is shown exactly as
 // in the panel (verbatim text, its link and licence; the site's own footnoted summary). Returns the story addresses for the sitemap.
 import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
 import path from 'node:path';
 
 /* Stories shown first on the front door, in this order: the maintainer's choice (proposed 7 Dec 2026; change freely).
@@ -45,6 +46,7 @@ ${disp ? `<h2 class="u-h">Still disputed</h2><ul class="u-disp">${disp}</ul>` : 
    ?stats=off opts this browser out), counted under the page's own path */
 const STATS = `<script>(function(){var off=false;try{var q=new URLSearchParams(location.search).get('stats');if(q==='off')localStorage.setItem('skipgc','t');else if(q==='on')localStorage.removeItem('skipgc');off=localStorage.getItem('skipgc')==='t'}catch(e){}if(off||!/^(www\\.)?theowlmanac\\.com$/.test(location.hostname)||location.protocol!=='https:'||navigator.webdriver)return;var u=new URLSearchParams({p:location.pathname,t:document.title,s:[screen.width,screen.height,devicePixelRatio||1].join(','),r:document.referrer||'',q:location.search||'',rnd:Math.random().toString(36).slice(2)});var i=new Image();i.referrerPolicy='no-referrer-when-downgrade';i.src='https://owlmanac.goatcounter.com/count?'+u})();</script>`;
 
+let CSSV = ''; /* the stylesheet's content hash: Cloudflare lets browsers keep .css for 4 hours, so a changed file gets a new address */
 function shell({ title, description, canonical, ld, main, preview, depth, skip }) {
   const up = '../'.repeat(depth);
   return `<!doctype html>
@@ -63,7 +65,7 @@ ${preview ? '<meta name="robots" content="noindex,nofollow">\n' : ''}<meta prope
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${up}brand/owlmanac-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="${up}brand/owl-touch-180.png">
-<link rel="stylesheet" href="${up}untold/untold.css">
+<link rel="stylesheet" href="${up}untold/untold.css?v=${CSSV}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 <a class="u-skip" href="#main">${esc(skip)}</a>
@@ -82,7 +84,9 @@ export async function buildUntoldPages({ root, out, siteUrl, preview }) {
   const base = siteUrl.replace(/\/$/, '') + '/untold/';
   const dir = path.join(out, 'untold');
   await fs.mkdir(dir, { recursive: true });
-  await fs.copyFile(path.join(root, 'src', 'untold-pages.css'), path.join(dir, 'untold.css'));
+  const css = await fs.readFile(path.join(root, 'src', 'untold-pages.css'));
+  CSSV = crypto.createHash('sha256').update(css).digest('hex').slice(0, 10);
+  await fs.writeFile(path.join(dir, 'untold.css'), css);
   const N = S.length;
 
   /* ---- one page per story ---- */
