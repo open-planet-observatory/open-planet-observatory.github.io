@@ -45,7 +45,7 @@ ${disp ? `<h2 class="u-h">Still disputed</h2><ul class="u-disp">${disp}</ul>` : 
    ?stats=off opts this browser out), counted under the page's own path */
 const STATS = `<script>(function(){var off=false;try{var q=new URLSearchParams(location.search).get('stats');if(q==='off')localStorage.setItem('skipgc','t');else if(q==='on')localStorage.removeItem('skipgc');off=localStorage.getItem('skipgc')==='t'}catch(e){}if(off||!/^(www\\.)?theowlmanac\\.com$/.test(location.hostname)||location.protocol!=='https:'||navigator.webdriver)return;var u=new URLSearchParams({p:location.pathname,t:document.title,s:[screen.width,screen.height,devicePixelRatio||1].join(','),r:document.referrer||'',q:location.search||'',rnd:Math.random().toString(36).slice(2)});var i=new Image();i.referrerPolicy='no-referrer-when-downgrade';i.src='https://owlmanac.goatcounter.com/count?'+u})();</script>`;
 
-function shell({ title, description, canonical, ld, main, preview, depth }) {
+function shell({ title, description, canonical, ld, main, preview, depth, skip }) {
   const up = '../'.repeat(depth);
   return `<!doctype html>
 <html lang="en"><head>
@@ -66,8 +66,9 @@ ${preview ? '<meta name="robots" content="noindex,nofollow">\n' : ''}<meta prope
 <link rel="stylesheet" href="${up}untold/untold.css">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
+<a class="u-skip" href="#main">${esc(skip)}</a>
 <header class="u-top"><a class="u-brand" href="${up}untold/"><img src="${up}brand/owlmanac-96.png" alt="" width="28" height="28"><span>Untold history</span></a><nav class="u-nav"><a href="${up}untold/">All stories</a><a href="${up}#page=untold">The live globe</a></nav></header>
-<main class="u-main">${main}</main>
+<main class="u-main" id="main" tabindex="-1">${main}</main>
 <footer class="u-foot"><p>Untold history is part of <a href="${up}">The Owlmanac</a>, a free public observatory of open data for research and education: no ads, no cookies. The site does not rank or score these events.</p>
 <p>Spotted an error? <a href="https://github.com/open-planet-observatory/open-planet-observatory.github.io/issues" target="_blank" rel="noopener">Send a correction with its source</a> · <a href="mailto:hello@theowlmanac.com?subject=A%20story%20for%20Untold%20history">Suggest a story</a> · <a href="${up}#page=about">About the site</a></p></footer>
 ${preview ? '' : STATS}
@@ -101,7 +102,7 @@ ${body(s)}
 </article>`;
     const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.title, description: desc(s), url, inLanguage: 'en', isPartOf: { '@type': 'CollectionPage', name: NAME, url: base }, publisher: { '@type': 'Organization', name: 'The Owlmanac', url: siteUrl }, about: { '@type': 'Event', name: s.title, location: { '@type': 'Place', name: s.where, geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lon } } } };
     await fs.mkdir(path.join(dir, s.id), { recursive: true });
-    await fs.writeFile(path.join(dir, s.id, 'index.html'), shell({ title: `${s.title} · ${NAME}`, description: desc(s), canonical: url, ld, main, preview, depth: 2 }));
+    await fs.writeFile(path.join(dir, s.id, 'index.html'), shell({ title: `${s.title} · ${NAME}`, description: desc(s), canonical: url, ld, main, preview, depth: 2, skip: 'Skip to the story' }));
   }
 
   /* ---- the front door ---- */
@@ -122,12 +123,13 @@ ${start.length ? `<section class="u-start"><h2>Start here</h2><ul class="u-cards
 <label>Theme <select id="uT"><option value="">All themes</option>${themes.map(t => `<option>${esc(t)}</option>`).join('')}</select></label>
 <label>Order <select id="uO"><option value="old">Oldest first</option><option value="new">Newest first</option></select></label></form>
 <p class="u-small u-muted" id="uN" aria-live="polite">${N} of ${N} stories</p>
+<p class="u-empty u-small" id="uZ" hidden>Nothing matches. <button type="button" id="uC">Clear the search and filters</button></p>
 <ul class="u-list" id="uL">${S.map(row).join('')}</ul>
 <p class="u-small u-muted">${esc(D.themesNote || '')}</p></section>
-<script>(function(){var q=document.getElementById('uQ'),r=document.getElementById('uR'),e=document.getElementById('uE'),t=document.getElementById('uT'),o=document.getElementById('uO'),L=document.getElementById('uL'),n=document.getElementById('uN'),rows=[].slice.call(L.children);
-function go(){var Q=q.value.trim().toLowerCase(),k=0;rows.forEach(function(li){var ok=(!Q||li.dataset.q.indexOf(Q)>=0||li.textContent.toLowerCase().indexOf(Q)>=0)&&(!r.value||li.dataset.r===r.value)&&(!e.value||li.dataset.e===e.value)&&(!t.value||li.dataset.t.split('|').indexOf(t.value)>=0);li.hidden=!ok;if(ok)k++});n.textContent=k+' of '+rows.length+' stories';}
+<script>(function(){var q=document.getElementById('uQ'),r=document.getElementById('uR'),e=document.getElementById('uE'),t=document.getElementById('uT'),o=document.getElementById('uO'),L=document.getElementById('uL'),n=document.getElementById('uN'),z=document.getElementById('uZ'),rows=[].slice.call(L.children);document.getElementById('uC').onclick=function(){q.value='';r.value='';e.value='';t.value='';go();q.focus()};
+function go(){var Q=q.value.trim().toLowerCase(),k=0;rows.forEach(function(li){var ok=(!Q||li.dataset.q.indexOf(Q)>=0||li.textContent.toLowerCase().indexOf(Q)>=0)&&(!r.value||li.dataset.r===r.value)&&(!e.value||li.dataset.e===e.value)&&(!t.value||li.dataset.t.split('|').indexOf(t.value)>=0);li.hidden=!ok;if(ok)k++});n.textContent=k+' of '+rows.length+' stories';z.hidden=k>0;}
 o.onchange=function(){(o.value==='new'?rows.slice().reverse():rows).forEach(function(li){L.appendChild(li)})};[q,r,e,t].forEach(function(x){x.addEventListener('input',go);x.addEventListener('change',go)});})();</script>`;
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: NAME, url: base, description: 'History from below: events told in the words of the people they happened to, beside the official account and what is still disputed.', isPartOf: { '@type': 'WebSite', name: 'The Owlmanac', url: siteUrl }, hasPart: S.map(s => ({ '@type': 'Article', headline: s.title, url: base + s.id + '/' })) };
-  await fs.writeFile(path.join(dir, 'index.html'), shell({ title: NAME, description: `History from below: ${N} events told in the words of the people they happened to, beside the official account and what is still disputed. Every quotation checked against its source.`, canonical: base, ld, main, preview, depth: 1 }));
+  await fs.writeFile(path.join(dir, 'index.html'), shell({ title: NAME, description: `History from below: ${N} events told in the words of the people they happened to, beside the official account and what is still disputed.`, canonical: base, ld, main, preview, depth: 1, skip: 'Skip to the stories' }));
   return [base, ...S.map(s => base + s.id + '/')];
 }

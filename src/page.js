@@ -51,8 +51,15 @@
     if (cur && p && p.dataset.k !== cur) { open(p.dataset.k); html.classList.add('drawer-closed'); } }
   const body = document.getElementById('drawerBody'); if (body) new MutationObserver(sync).observe(body, { attributes: true, subtree: true, attributeFilter: ['data-on'] });
   const api = { open, close, isOpen: () => !!cur, current: () => cur, register(key, R) { REG[key] = R; sync(); }, esc };
-  /* links like theowlmanac.com/#page=untold open the page once the site and the page's module are ready */
-  if (window.__wantPage) { const want = window.__wantPage; let n = 0; const t = setInterval(() => { if (REG[want] && (window.__obs3d || n > 20)) { clearInterval(t); setTimeout(() => open(want), 400); } else if (++n > 60) clearInterval(t); }, 500); }
+  /* links like theowlmanac.com/#page=untold open the page as soon as it can be built: a registered page (Untold history,
+     Records…) or any panel as a plain full page (About). Until 7 Dec 2026 it waited for the 3D globe, about 12 s, while the
+     default Situations panel showed and the address read #panel=situations, and a panel without its own page (#page=about)
+     never opened. The globe, if it is still loading, is paused behind the page once it is ready. */
+  if (window.__wantPage) { const want = window.__wantPage; let n = 0;
+    const can = () => REG[want] || document.querySelector(`#drawerBody .panel[data-k="${want}"]`);
+    const t = setInterval(() => { if (can()) { clearInterval(t); if (cur !== want) { const solo = !REG[want]; open(want, solo ? { solo: true } : undefined); if (solo) html.classList.add('drawer-closed'); }
+        if (!viewer()) { let m = 0; const w = setInterval(() => { const v = viewer(); if (v) { clearInterval(w); if (cur && saved && saved.loop === undefined && !document.querySelector('#uni.on') && !html.classList.contains('moon-on')) { saved.loop = v.useDefaultRenderLoop; v.useDefaultRenderLoop = false; } } else if (++m > 120) clearInterval(w); }, 500); } }
+      else if (++n > 60) clearInterval(t); }, 100); }
   /* Reading pause (the maintainer, 4 Nov 2026): while the pointer rests on a right-hand panel (or a finger scrolls it), the globe beside
      it stops redrawing; it starts again the moment the pointer leaves the panel, the map is touched or the panel closes. It
      never touches the loop while a full page, the Solar System, the Moon or a game owns it. */
