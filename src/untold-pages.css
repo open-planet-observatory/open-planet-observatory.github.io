@@ -1,0 +1,64 @@
+/* Untold history reading view (build/untold-pages.mjs). System fonts only: nothing is fetched from another site.
+   overflow-wrap:anywhere: some notes and captions print bare web addresses, which must wrap on a phone (7 Dec 2026 live test). */
+:root{--bg:#0C141E;--panel:#121D2A;--panel-2:#1A2736;--ink:#E6ECF2;--ink-2:#AEBACA;--ink-3:#8593A5;--line:#273648;--gold:#D9A441;--link:#8DB8EE;
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#F6F3EC;--panel:#FFFFFF;--panel-2:#EFEAE0;--ink:#1B2430;--ink-2:#4A5566;--ink-3:#626C7A;--line:#D9D2C4;--gold:#8C600E;--link:#1F5FA8;color-scheme:light}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+.u-top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px max(16px,env(safe-area-inset-left));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.u-brand{display:flex;align-items:center;min-height:44px;gap:8px;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.01em}
+.u-brand img{border-radius:6px}
+.u-nav{display:flex;gap:14px;font-size:.9rem}.u-nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.u-main{overflow-wrap:anywhere;max-width:720px;margin:0 auto;padding:20px 16px 40px}
+h1{font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;margin:.2em 0 .3em;font-weight:700}
+h2{font-size:1.2rem;margin:1.6em 0 .5em}
+.u-lede{font-size:1.15rem;color:var(--ink-2);margin:0 0 14px}
+.u-eyebrow{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0}
+.u-small{font-size:.88rem}.u-muted{color:var(--ink-2)}
+.u-warn{border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);background:color-mix(in srgb,var(--gold) 9%,transparent);border-radius:10px;padding:10px 12px;font-size:.92rem;margin:12px 0}
+.u-grow{margin:0 0 10px;padding:8px 12px;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 8px 8px 0}
+.u-cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.u-cards a{display:flex;flex-direction:column;gap:4px;height:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none}
+.u-cards a:hover{border-color:var(--gold)}.u-cards b{font-family:var(--serif);font-size:1.08rem;line-height:1.25}
+.u-tools{display:flex;flex-wrap:wrap;gap:8px 12px;margin:0 0 6px}
+.u-tools label{display:flex;flex-direction:column;font-size:.78rem;color:var(--ink-2);gap:3px}
+.u-tools input,.u-tools select{font:inherit;font-size:.95rem;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:40px}
+.u-tools input{min-width:min(100%,240px)}
+.u-list{list-style:none;padding:0;margin:0}
+.u-row a{display:grid;grid-template-columns:7.5em 1fr;gap:2px 12px;padding:10px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.u-row a:hover b{text-decoration:underline}
+.u-yr{grid-row:span 2;font-size:.85rem;color:var(--gold);font-variant-numeric:tabular-nums;padding-top:2px}
+.u-row small{color:var(--ink-3);font-size:.8rem}
+@media (max-width:520px){.u-row a{grid-template-columns:1fr}.u-yr{grid-row:auto}}
+.u-where{color:var(--ink-2);margin:0 0 6px}
+.u-themes{margin:0 0 4px;display:flex;flex-wrap:wrap;gap:6px}
+.u-chip{font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--ink-2)}
+.u-h{font-size:1.05rem;margin:1.5em 0 .4em;color:var(--ink)}
+.u-tag{font-weight:400;font-size:.75rem;color:var(--ink-3);margin-left:6px}
+.u-q{margin:8px 0 14px;padding:0 0 0 14px;border-left:3px solid var(--gold)}.u-q.u-off{border-left-color:var(--ink-3)}
+.u-q blockquote{margin:0;font-family:var(--serif);font-size:1.08rem;line-height:1.6}
+.u-q figcaption{font-size:.82rem;color:var(--ink-2);margin-top:5px}
+.u-note{border-left:3px solid var(--ink-3);padding-left:10px}
+.u-facts sup,.u-disp sup{font-size:.7em;margin-left:1px}
+.u-disp{padding-left:1.2em}.u-disp li{margin:0 0 .5em}
+.u-actions{margin:22px 0 10px}
+.u-btn{display:inline-block;padding:9px 14px;border-radius:999px;border:1px solid var(--gold);color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+.u-btn:hover{background:color-mix(in srgb,var(--gold) 15%,transparent)}
+.u-cite{margin:10px 0;font-size:.9rem}.u-cite summary{cursor:pointer;color:var(--link);min-height:44px;display:flex;align-items:center;list-style-position:inside}.u-cite summary::-webkit-details-marker{margin-right:6px}
+.u-pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 0}
+.u-pn a{display:flex;flex-direction:column;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-size:.92rem;line-height:1.3}
+.u-pn a[rel=next]{text-align:right}.u-pn small{color:var(--ink-3);font-size:.75rem;margin-bottom:3px}
+.u-foot{overflow-wrap:anywhere;max-width:720px;margin:0 auto;padding:18px 16px max(30px,env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-2)}
+/* tap targets at least 44 px tall on a phone without changing the line spacing (7 Dec 2026 live test): the padding is
+   cancelled by an equal negative margin, so links inside sentences keep their place */
+.u-foot a{display:inline-block;padding:12px 1px;margin:-12px -1px}
+.u-skip{position:absolute;left:-9999px;top:6px;z-index:20;padding:10px 14px;border-radius:8px;background:var(--panel);color:var(--ink);border:2px solid var(--gold);font-weight:600;text-decoration:none}
+.u-skip:focus{left:max(12px,env(safe-area-inset-left))}
+.u-empty{margin:10px 0;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}
+.u-empty button{font:inherit;color:var(--link);background:none;border:0;padding:10px 4px;margin:-10px 0;cursor:pointer;text-decoration:underline}
+main:focus{outline:none}
+@media print{.u-top,.u-pn,.u-actions,.u-foot,.u-tools{display:none}body{background:#fff;color:#000}a{color:#000}}
