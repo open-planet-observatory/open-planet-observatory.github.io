@@ -77,11 +77,47 @@ moonLinks();const mh=document.getElementById('moonHost');if(mh)new MutationObser
 function starAt(sp){const im=sp.querySelector('img');if(!im||!im.naturalWidth)return null;const ph=/phone/.test(im.currentSrc||'');const fx=ph?.965:.996,fy=ph?.031:.071;
  const ox=parseFloat(getComputedStyle(im).objectPosition)/100;const W=innerWidth,H=innerHeight,w=im.naturalWidth,h=im.naturalHeight,k=Math.max(W/w,H/h);return [(W-w*k)*(isNaN(ox)?.62:ox)+fx*w*k,(H-h*k)*.5+fy*h*k]}
 function emblem(sp){const box=sp.querySelector('.mark3d');if(!box)return null;let stop=null,dead=false;import('./assets/emblem/emblem.js').then(m=>{if(!dead)stop=m.mountEmblem(box,{star:()=>starAt(sp)})}).catch(e=>console.warn('emblem',e));return()=>{dead=true;if(stop)stop()}}
+/* ---------- "What brings you here?" (10 Dec 2026; calmer first visit, step 3; the maintainer chose the four and their presets) ----------
+   Just looking: the Calm globe, the starter questions, no side panel and no tour offer opening by itself.
+   Teach or learn: the Calm globe with the Classroom open, and a pointer to the Untold history reading pages.
+   Research: the Full globe with Situations open, as the site has always started.
+   Play: opens the Play hub and changes nothing else (the hub and the games belong to the games files; this only asks for it).
+   The choice is kept in this browser only (localStorage "owl-why") and never sent anywhere. A returning visitor still gets
+   the welcome screen, with the last choice marked. "Start with" in the layer list has a button that brings the screen back.
+   It presses existing switches through OwlView (src/startview.js), OwlAsk (src/ask.js) and the panel opener; no layer code changes. */
+const WHY_KEY='owl-why',WHYS={look:'Just looking',teach:'Teach or learn',research:'Research',play:'Play'};
+function whyGet(){try{const v=localStorage.getItem(WHY_KEY);return WHYS[v]?v:''}catch(e){return ''}}
+/* wait for part of the page to exist, then act; act anyway after the limit so a slow start still gets its preset */
+function whyWhen(ok,fn,ms=20000,t0=Date.now()){let r=false;try{r=ok()}catch(e){}if(r||Date.now()-t0>ms)fn();else setTimeout(()=>whyWhen(ok,fn,ms,t0),200)}
+function whyView(v){whyWhen(()=>window.OwlView,()=>{const V=window.OwlView;if(!V||V.get()===v)return; /* already so: leave startview's own first-run watcher alone */
+  whyWhen(()=>V.calmOff.every(id=>document.getElementById('chip-'+id)),()=>V.set(v))})}
+function whyUntold(){const p=document.querySelector('#drawerBody .panel[data-k="classroom"]');if(!p||p.querySelector('.why-untold'))return;
+ const d=document.createElement('p');d.className='why-untold';d.innerHTML='<b>Teaching history?</b> <a href="untold/">Untold history</a> has its own reading pages: events told in the words of the people they happened to, each beside the official account and its sources.';p.prepend(d)}
+function whyApply(k){window.__owlNoOffer=k==='look'||k==='play'; /* neither gets the tour offer opening over it by itself */const O=()=>window.__obs&&window.__obs.openPanel;
+ if(k==='look'){whyView('calm');whyWhen(()=>window.OwlAsk,()=>window.OwlAsk&&window.OwlAsk.hide(false));whyWhen(()=>window.__opsCloseDrawer,()=>{if(!window.__opsCloseDrawer)return;window.__opsCloseDrawer();
+   /* the address still says #panel=situations from start-up: clear it, or a reload would open that panel again */
+   try{if(/^#panel=/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}catch(e){}})}
+ else if(k==='teach'){whyView('calm');whyWhen(()=>O()&&window.OwlPage,()=>{if(O()){window.__obs.openPanel('classroom');whyUntold()}})}
+ else if(k==='research'){whyView('full');whyWhen(O,()=>{if(O()&&innerWidth>860)window.__obs.openPanel('situations')})}
+ else if(k==='play')whyWhen(()=>O()&&window.OwlPage&&document.querySelector('.gn-g[data-g="play"]'),()=>dispatchEvent(new Event('obs:hub')))}
+function whyWire(sp,go){const last=whyGet();const bs=[...sp.querySelectorAll('[data-why]')];
+ bs.forEach(b=>{if(b.dataset.why===last){b.classList.add('last');b.setAttribute('aria-current','true');const t=document.createElement('small');t.className='spw-last';t.textContent='Your last choice';b.appendChild(t)}
+  b.addEventListener('click',()=>{const k=b.dataset.why;try{localStorage.setItem(WHY_KEY,k)}catch(e){}go();whyApply(k);whySwitch()})});
+ /* a returning visitor lands on the last choice; a new one on the question itself, so no answer looks chosen for them */
+ const h=sp.querySelector('.sp-why h2');if(h)h.tabIndex=-1;const f=bs.find(b=>b.dataset.why===last)||h||sp.querySelector('.go');if(f)f.focus({preventScroll:true})}
+/* the visible switch: one line in the layer list's "Start with" box (made by src/startview.js) */
+function whySwitch(){const sv=document.querySelector('#ops-rail .sv-box');if(!sv)return false;let b=sv.querySelector('.why-back');
+ if(!b){b=document.createElement('button');b.type='button';b.className='why-back';b.onclick=()=>window.OwlSplash&&window.OwlSplash.show();sv.appendChild(b)}
+ const k=whyGet();b.textContent=k?'You chose “'+WHYS[k]+'”. Change':'Choose what brings you here';return true}
+{let n=0;const t=setInterval(()=>{if(whySwitch()||++n>120)clearInterval(t)},500)}
+/* a "Just looking" visitor who comes back in the same browser session (no welcome screen) still gets no tour offer by itself */
+if(whyGet()==='look')window.__owlNoOffer=true;
 function wire(sp,again){let gone=false;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;const em=emblem(sp);
  const go=()=>{if(gone)return;gone=true;try{sessionStorage.setItem('owl-splash','1')}catch(e){}sp.classList.add('out');document.documentElement.classList.remove('owl-splash-on');sp.setAttribute('aria-hidden','true');setTimeout(()=>{sp.remove();if(em)em()},rm?0:800);document.removeEventListener('keydown',key)};
  const key=e=>{if(e.key==='Escape')go()};
  if(again)sp.classList.add('ready');else document.addEventListener('obs:globe-ready',()=>{sp.classList.add('ready')},{once:true});
- sp.querySelector('.go')?.addEventListener('click',go);document.addEventListener('keydown',key);sp.querySelector('.go')?.focus({preventScroll:true});
+ sp.querySelector('.go')?.addEventListener('click',go);document.addEventListener('keydown',key);
+ whyWire(sp,go);
  /* the starting points wait for the page behind to be ready enough, then run */
  const when=(ok,fn,t0=Date.now())=>{if(ok())fn();else if(Date.now()-t0<20000)setTimeout(()=>when(ok,fn,t0),200)};
  sp.querySelectorAll('[data-sp]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.sp;go();

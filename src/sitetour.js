@@ -72,6 +72,7 @@
   function offer() { let seen = false; try { seen = localStorage.getItem('site-tour-offer') === '1'; } catch (e) { } if (seen || /sky=/.test(location.hash) || document.querySelector('#uni.on,.st-card')) return;
     let noticeUp = false; try { noticeUp = localStorage.getItem('obs-notice') !== '1'; } catch (e) { }
     if (html.classList.contains('owl-splash-on') || noticeUp) { setTimeout(offer, 1500); return; } /* wait for the intro and the research-only notice to be gone */
+    if (window.__owlNoOffer) return; /* "Just looking" or "Play" on the welcome screen (10 Dec 2026): nothing opens by itself; the tour stays in the header */
     const c = document.createElement('div'); c.className = 'st-offer st-card'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-label', 'Tour Site');
     c.innerHTML = '<h3>New here?</h3><p>Take the one-minute tour of the site: what it is, what each part does, and how to read it.</p><div class="st-row"><span class="st-sp"></span><button class="st-skip">No thanks</button><button class="st-next">Tour Site</button></div>';
     document.body.appendChild(c); const done = () => { try { localStorage.setItem('site-tour-offer', '1'); } catch (e) { } c.remove(); };
