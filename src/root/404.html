@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- The "not found" page (10 Dec 2026). Cloudflare Pages and GitHub Pages both serve a root 404.html, with a real 404
+     status, for any address that has no file. Before this, a wrong address returned the globe app with a 200.
+     Self-contained on purpose: it is shown at any depth (/a/b/c), so every address in it starts at the site root; no
+     script from another site, no visit counted, never indexed. The globe's own views are hash routes on "/" (#page=...),
+     which are not separate addresses and are not affected. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · The Owlmanac</title>
+<link rel="icon" href="/brand/owl-icon.svg">
+<style>
+:root{--bg:#0C141E;--panel:#121D2A;--ink:#E6ECF2;--ink-2:#AEBACA;--line:#273648;--gold:#D9A441;--link:#8DB8EE;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#F6F3EC;--panel:#FFFFFF;--ink:#1B2430;--ink-2:#4A5566;--line:#D9D2C4;--gold:#8C600E;--link:#1F5FA8;color-scheme:light}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17px;line-height:1.6}
+main{width:100%;max-width:560px;overflow-wrap:anywhere}
+.brand{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);text-decoration:none;font-weight:700}
+.brand img{border-radius:6px}
+h1{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:clamp(1.8rem,6vw,2.4rem);line-height:1.15;margin:18px 0 10px}
+p{margin:0 0 14px}
+.addr{color:var(--ink-2);font-size:.92rem}
+.addr code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+li a{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);text-decoration:none}
+li a b{color:var(--link)}
+li a span{color:var(--ink-2);font-size:.9rem}
+li a:hover,li a:focus-visible{border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.small{margin-top:22px;color:var(--ink-2);font-size:.9rem}
+.small a{display:inline-block;padding:12px 0}
+a{color:var(--link)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/"><img src="/brand/owlmanac-96.png" alt="" width="28" height="28"><span>The Owlmanac</span></a>
+<h1>That page is not here</h1>
+<p>The address may have been mistyped, or the page may have moved.</p>
+<p class="addr" id="addr" hidden>You asked for <code id="path"></code></p>
+<ul>
+<li><a href="/"><b>The Observatory</b><span>Live open data on a 3D globe</span></a></li>
+<li><a href="/untold/"><b>Untold history</b><span>Every story, with search</span></a></li>
+</ul>
+<p class="small">If a link on this site brought you here, please tell us: <a href="mailto:hello@theowlmanac.com">hello@theowlmanac.com</a>.</p>
+</main>
+<script>
+/* show the address that was asked for (as text, never as markup); nothing is sent anywhere */
+(function(){try{var p=decodeURIComponent(location.pathname);if(p&&p!=='/'&&p!=='/404.html'){document.getElementById('path').textContent=p.length>120?p.slice(0,120)+'…':p;document.getElementById('addr').hidden=false}}catch(e){}})();
+</script>
+</body>
+</html>
