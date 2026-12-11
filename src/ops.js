@@ -104,10 +104,12 @@ $('#drawerClose').onclick=closeDrawer;
 document.addEventListener('click',e=>{if(e.target.closest('button[data-layer]')&&innerWidth<=860){closeDrawer();return}const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const p=PANELS.find(([k,,s])=>k===id||s.includes('#'+id));if(p){e.preventDefault();openPanel(p[0]);if(id!==p[0]){const t=document.getElementById(id);if(t)setTimeout(()=>t.scrollIntoView({block:'start'}),0)}}else if(id==='map-sec'){e.preventDefault();if(innerWidth<=860)closeDrawer()}});
 // "Show on map" buttons scroll to #map-sec in the logbook; here they should close the drawer on phones only
 const hp=(location.hash.match(/panel=(\w+)/)||[])[1];
+// a visitor whose last answer to "What brings you here?" was "Just looking" (src/owlmanac.js, localStorage "owl-why") starts with no panel
+let justLooking=false;try{justLooking=localStorage.getItem('owl-why')==='look'}catch(e){}
 // a #page= link (the Untold reading pages' "See it on the live globe", "About the site") starts on that section instead of
 // Situations, so the address and the panel never flash to #panel=situations first (7 Dec 2026 live test); page.js expands it
 const wp=window.__wantPage&&PANELS.some(p=>p[0]===window.__wantPage)?window.__wantPage:'';
-if(wp){window.__pgBack=true;try{openPanel(wp)}finally{window.__pgBack=false}}else if(hp&&PANELS.some(p=>p[0]===hp))openPanel(hp);else if(innerWidth>860)openPanel('situations');else closeDrawer();
+if(wp){window.__pgBack=true;try{openPanel(wp)}finally{window.__pgBack=false}}else if(hp&&PANELS.some(p=>p[0]===hp))openPanel(hp);else if(innerWidth>860&&!justLooking)openPanel('situations');else closeDrawer();
 if(innerWidth<=860)html.classList.add('rail-closed');
 
 // regions
