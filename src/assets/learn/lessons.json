@@ -3144,6 +3144,2063 @@
    }
   },
   {
+   "id": "seasons",
+   "topic": "Space",
+   "icon": "☀",
+   "teacher": {
+    "goals": [
+     "Seasons come from Earth's tilted axis, not from its distance to the Sun.",
+     "The tilt and the yearly trip around the Sun act together: the axis keeps pointing the same way, so each hemisphere takes its turn leaning toward the Sun.",
+     "Older learners: test a counterfactual by changing one thing only (the tilt), and say what a lighting model can and cannot tell you."
+    ],
+    "discuss": [
+     "If the tilt were zero, what would still change during the year, and what would not?",
+     "Earth is nearest the Sun in early January. What does that tell you about the 'closer means hotter' idea?",
+     "The model view shows where sunlight falls. What would you need to add before you could say anything about temperature?"
+    ],
+    "uses": "The globe's real day and night sides, and the model sunlight view (June, December, an equinox, no tilt, a planet on its side), which is labelled 'Model, not live' while it is on. Today's Sun position and day lengths are worked out in the browser.",
+    "ngss": [
+     [
+      "1-ESS1-2",
+      "Make observations at different times of year to relate the amount of daylight to the time of year."
+     ],
+     [
+      "5-ESS1-2",
+      "Represent data in graphical displays to reveal patterns of daily changes in length and direction of shadows, day and night, and the seasonal appearance of some stars in the night sky."
+     ],
+     [
+      "MS-ESS1-1",
+      "Develop and use a model of the Earth-sun-moon system to describe the cyclic patterns of lunar phases, eclipses of the sun and moon, and seasons."
+     ]
+    ],
+    "thanks": {
+     "text": "The no-tilt comparison was suggested by Space Atlas, which publishes a free two-page worksheet for doing the same test offline with a lamp and a ball (grades 5 to 8).",
+     "label": "Space Atlas: Earth Seasons, Test a No-Tilt Earth",
+     "url": "https://spaceatlasedu.org/assets/handouts/earth-seasons-no-tilt.html"
+    }
+   },
+   "levels": {
+    "k2": {
+     "title": "Why is it summer here and winter there?",
+     "mins": 8,
+     "steps": [
+      {
+       "say": "Hello, explorer! This is our Earth, right now. One side is bright. That is day. One side is dark. That is night.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The Earth spins like a top. But it does not stand up straight. It leans a little, and it always leans the same way.",
+       "act": []
+      },
+      {
+       "say": "Let's pretend it is June. Now the top of the Earth leans toward the Sun. The top half gets lots of light. The days there are long, and it is summer.",
+       "act": [
+        [
+         "sun",
+         "june"
+        ],
+        [
+         "sunSide",
+         40,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Now let's pretend it is December. The top of the Earth leans away from the Sun. Look! Now the bottom half gets more light. It is summer down there, and winter at the top.",
+       "act": [
+        [
+         "sun",
+         "december"
+        ],
+        [
+         "sunSide",
+         -40,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Back to today, for real. Right now the Sun is shining most on the {sun.side} half of the Earth.",
+       "live": "sun",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "tf",
+       "q": "The Earth leans to one side as it spins.",
+       "ok": true,
+       "why": "Yes! The Earth is tilted. That lean is why we have seasons.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "It is summer because the Earth moves closer to the Sun.",
+       "ok": false,
+       "why": "No. How far away the Sun is does not make the seasons. The lean of the Earth does.",
+       "src": [
+        "NASA Space Place: What Causes the Seasons?",
+        "https://spaceplace.nasa.gov/seasons/en/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "When the top of the Earth leans toward the Sun, what season is it at the top?",
+       "a": [
+        "Summer",
+        "Winter",
+        "Night"
+       ],
+       "ok": 0,
+       "why": "Leaning toward the Sun brings summer.",
+       "src": [
+        "NASA Space Place: What Causes the Seasons?",
+        "https://spaceplace.nasa.gov/seasons/en/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "sunSide",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g35": {
+     "title": "Why do we have seasons?",
+     "mins": 12,
+     "steps": [
+      {
+       "say": "This is Earth right now, lit by the real Sun. Find the line between day and night, then look at the two poles. Today the Sun is straight overhead at {sun.lat} {sun.side} of the equator.",
+       "live": "sun",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Earth spins around a line called its axis. The axis is tilted 23.4 degrees, and as Earth travels around the Sun it keeps pointing the same way in space.",
+       "act": []
+      },
+      {
+       "say": "Model view: June. The north end of the axis leans toward the Sun. The Sun is overhead north of the equator, the Arctic is in daylight right round the clock, and the northern half of the world has summer.",
+       "act": [
+        [
+         "sun",
+         "june"
+        ],
+        [
+         "sunSide",
+         45,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Model view: December. Earth is now on the other side of the Sun. The axis has not moved, so the north end leans away. The Sun is overhead south of the equator and the southern half has summer.",
+       "act": [
+        [
+         "sun",
+         "december"
+        ],
+        [
+         "sunSide",
+         -45,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Model view: an equinox, in March or September. Neither end leans toward the Sun. The Sun is over the equator, and day and night are nearly the same length everywhere.",
+       "act": [
+        [
+         "sun",
+         "equinox"
+        ],
+        [
+         "sunSide",
+         0,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Back to today's real sunlight. At 40 degrees north the Sun is up for about {sun.n40} today. At 40 degrees south it is up for about {sun.s40}.",
+       "live": "sun",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "What causes Earth's seasons?",
+       "a": [
+        "Earth's tilted axis",
+        "Earth moving closer to and farther from the Sun",
+        "The Moon blocking some sunlight"
+       ],
+       "ok": 0,
+       "why": "NASA: Earth's tilted axis causes the seasons. Distance from the Sun is not the cause.",
+       "src": [
+        "NASA Space Place: What Causes the Seasons?",
+        "https://spaceplace.nasa.gov/seasons/en/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "How much is Earth's axis tilted?",
+       "a": [
+        "About 23 degrees",
+        "Not at all",
+        "90 degrees"
+       ],
+       "ok": 0,
+       "why": "NASA gives 23.4 degrees.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "Earth is closest to the Sun in January.",
+       "ok": true,
+       "why": "True, and January is winter in the north. So being closer cannot be what makes summer.",
+       "src": [
+        "NASA Space Place: What Causes the Seasons?",
+        "https://spaceplace.nasa.gov/seasons/en/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "On the June solstice, where is the Sun straight overhead at noon?",
+       "a": [
+        "On the Tropic of Cancer, north of the equator",
+        "On the equator",
+        "At the North Pole"
+       ],
+       "ok": 0,
+       "why": "The Sun is directly over the Tropic of Cancer, at 23.5 degrees north, on the June solstice.",
+       "src": [
+        "U.S. National Weather Service: The Seasons, the Equinox, and the Solstices",
+        "https://www.weather.gov/cle/seasons"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "sunDay40",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g68": {
+     "title": "Test a no-tilt Earth",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Start with a prediction. If Earth's axis stood straight up, with no tilt at all, would the north and the south still have opposite seasons? Decide, and say why, before you go on.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The control: the real tilt, 23.4 degrees, in June. Note which pole is in the light, and how much of each hemisphere is on the day side.",
+       "act": [
+        [
+         "sun",
+         "june"
+        ],
+        [
+         "sunSide",
+         30,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Same Earth, same tilt, six months later. The favoured hemisphere has switched. The axis has not moved: Earth has gone round to the other side of the Sun, so the other end now leans toward it.",
+       "act": [
+        [
+         "sun",
+         "december"
+        ],
+        [
+         "sunSide",
+         -30,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Now change one thing only: set the tilt to zero. This is that Earth on every day of the year. The day and night line runs through both poles, the Sun is always over the equator, and June and December look exactly the same.",
+       "act": [
+        [
+         "sun",
+         "notilt"
+        ],
+        [
+         "sunSide",
+         0,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "So what made the opposite seasons? Not the place in the orbit by itself: with no tilt, the two places look alike. It takes the tilt and the orbit together.",
+       "act": [
+        [
+         "sun",
+         "notilt"
+        ],
+        [
+         "fly",
+         0,
+         89,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "What about distance? Earth is nearest the Sun in early January, and about 6.8 percent more sunlight reaches it then than in July. That is true for the whole planet at once, so it cannot give the north and south opposite seasons. A no-tilt Earth would keep that small yearly change.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Back to today's real sunlight. The Sun is overhead at {sun.lat} {sun.side} of the equator. At 40 degrees north it is up for about {sun.n40}; at 40 degrees south, about {sun.s40}. Does that fit your reasoning?",
+       "live": "sun",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "In the no-tilt model, how did June and December compare?",
+       "a": [
+        "They looked the same: neither hemisphere was favoured",
+        "The north was favoured in June and the south in December, as now",
+        "It was dark everywhere in December"
+       ],
+       "ok": 0,
+       "why": "With no tilt, neither pole ever leans toward the Sun, so the pattern of sunlight is the same all year. NASA: Earth's tilt causes our yearly cycle of seasons.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Earth is nearest the Sun in early January. Why is that winter in the Northern Hemisphere?",
+       "a": [
+        "The north end of Earth's axis is tilted away from the Sun then",
+        "The Sun gives out less light in January",
+        "The Northern Hemisphere is farther from the Sun than the Southern"
+       ],
+       "ok": 0,
+       "why": "The seasons come from the tilt. The U.S. Naval Observatory calls the effect of the changing distance too weak to cause them.",
+       "src": [
+        "U.S. Naval Observatory: The Seasons and the Earth's Orbit",
+        "https://aa.usno.navy.mil/faq/seasons_orbit"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "About how much more sunlight reaches Earth in January than in July?",
+       "a": [
+        "About 7 percent",
+        "About 50 percent",
+        "None: it is exactly the same"
+       ],
+       "ok": 0,
+       "why": "NASA: about 6.8 percent more incoming solar radiation reaches Earth in January than in July.",
+       "src": [
+        "NASA: Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+        "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "In a fair test of the no-tilt idea, you should change the tilt and the lamp's position at the same time.",
+       "ok": false,
+       "why": "Change one thing only. If two things change, you cannot tell which one made the difference."
+      },
+      {
+       "t": "live",
+       "id": "sunDay40",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "adult": {
+     "title": "What if? Tilt as a dial",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Earth today, in real sunlight. The Sun is overhead at {sun.lat} {sun.side} of the equator; through the year that point swings between 23.4 degrees north and 23.4 degrees south. That swing is the seasons.",
+       "live": "sun",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Turn the tilt down to zero. This is a permanent equinox: the Sun over the equator all year, the day and night line through both poles, and no astronomical seasons. It is a model of where light falls, and says nothing about what climate such a planet would have.",
+       "act": [
+        [
+         "sun",
+         "notilt"
+        ],
+        [
+         "sunSide",
+         0,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Now turn it the other way, to a planet tipped on its side. Uranus is tilted 97.77 degrees. At its solstice one pole faces the Sun: one hemisphere in unbroken daylight, the other in the dark.",
+       "act": [
+        [
+         "sun",
+         "sidewaysN"
+        ],
+        [
+         "sunSide",
+         0,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Half an orbit later the other pole takes its turn. On Uranus an orbit lasts about 84 Earth years, and NASA describes the dark half of the planet as plunged into a 21-year-long winter.",
+       "act": [
+        [
+         "sun",
+         "sidewaysS"
+        ],
+        [
+         "sunSide",
+         0,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Earth's own tilt is not fixed. Over the last million years it has varied between 22.1 and 24.5 degrees, in a cycle of about 41,000 years. The greater the tilt, the more extreme the seasons.",
+       "act": [
+        [
+         "sun",
+         "june"
+        ],
+        [
+         "sunSide",
+         30,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Distance plays a smaller part. Earth's orbit is slightly oval, and about 6.8 percent more solar radiation arrives in January, at its nearest, than in July. That falls on both hemispheres at once, which is why it cannot produce opposite seasons.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "What the model leaves out: air, oceans, clouds, ice and everything else that turns sunlight into weather. It moves one light. Treat each view as a question about geometry, not a forecast.",
+       "act": []
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "How far is Uranus's axis tilted?",
+       "a": [
+        "About 98 degrees",
+        "About 23 degrees",
+        "0 degrees"
+       ],
+       "ok": 0,
+       "why": "NASA gives a tilt of 97.77 degrees: Uranus orbits on its side.",
+       "src": [
+        "NASA: Uranus facts",
+        "https://science.nasa.gov/uranus/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "How long does NASA say the dark winter on one half of Uranus lasts?",
+       "a": [
+        "21 years",
+        "21 days",
+        "84 years"
+       ],
+       "ok": 0,
+       "why": "A 21-year-long, dark winter, in an orbit of about 84 Earth years.",
+       "src": [
+        "NASA: Uranus facts",
+        "https://science.nasa.gov/uranus/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Over the last million years, Earth's tilt has varied between…",
+       "a": [
+        "22.1 and 24.5 degrees",
+        "0 and 45 degrees",
+        "23.4 and 97.8 degrees"
+       ],
+       "ok": 0,
+       "why": "Between 22.1 and 24.5 degrees, in a cycle of about 41,000 years. It is 23.4 degrees now.",
+       "src": [
+        "NASA: Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+        "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "A greater axial tilt makes a planet's seasons more extreme.",
+       "ok": true,
+       "why": "NASA: the greater Earth's axial tilt angle, the more extreme our seasons are.",
+       "src": [
+        "NASA: Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+        "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Why can't Earth's changing distance from the Sun explain the seasons?",
+       "a": [
+        "It changes the sunlight for both hemispheres at once, and Earth is nearest in the northern winter",
+        "The distance never changes",
+        "The Sun is too far away for distance to matter at all"
+       ],
+       "ok": 0,
+       "why": "Earth is nearest the Sun in early January. The U.S. Naval Observatory calls the distance effect too weak to cause the seasons.",
+       "src": [
+        "U.S. Naval Observatory: The Seasons and the Earth's Orbit",
+        "https://aa.usno.navy.mil/faq/seasons_orbit"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "sunDay40",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "whatif-moon",
+   "topic": "Space",
+   "icon": "○",
+   "teacher": {
+    "goals": [
+     "The Moon does things for Earth: its pull raises most of the tide, and it steadies the wobble of Earth's axis.",
+     "Take one thing away (the Moon) and reason about what would change and what would stay, keeping to what the evidence supports.",
+     "Older learners: the Earth and Moon are still changing each other. The Moon is moving away and has lengthened Earth's day."
+    ],
+    "discuss": [
+     "Which changes on a Moonless Earth would you notice in one night, and which would take thousands of years?",
+     "The Sun is far more massive than the Moon. Why does the Moon still raise the bigger tide?",
+     "NASA says the Moon steadies Earth's wobble. How does that connect to the Seasons lesson, where the tilt sets the seasons?"
+    ],
+    "uses": "The globe's real day and night sides, the Moon view, and tonight's Moon phase worked out in the browser. Nothing in this lesson is a simulation of a Moonless Earth: the steps reason from sourced facts, and say where they stop.",
+    "ngss": [
+     [
+      "1-ESS1-1",
+      "Use observations of the sun, moon, and stars to describe patterns that can be predicted."
+     ],
+     [
+      "MS-ESS1-1",
+      "Develop and use a model of the Earth-sun-moon system to describe the cyclic patterns of lunar phases, eclipses of the sun and moon, and seasons."
+     ],
+     [
+      "MS-ESS1-2",
+      "Develop and use a model to describe the role of gravity in the motions within galaxies and the solar system."
+     ]
+    ]
+   },
+   "levels": {
+    "k2": {
+     "title": "What if there were no Moon?",
+     "mins": 8,
+     "steps": [
+      {
+       "say": "Hello, explorer! Here is our Earth, right now. Today we play a pretend game: what if there were no Moon?",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "First, meet the Moon. It goes round and round the Earth. Tonight's Moon is a {moon.name}.",
+       "live": "moonPhase",
+       "act": [
+        [
+         "moon"
+        ]
+       ]
+      },
+      {
+       "say": "With no Moon, the night sky would have stars, but no Moon to look for. Nights would be darker.",
+       "act": [
+        [
+         "closeMoon"
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         180
+        ]
+       ]
+      },
+      {
+       "say": "The Moon also pulls on the sea. Its pull makes the water at the beach go up and down. We call that the tide.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "With no Moon, the tide would be much smaller. The Sun pulls on the sea too, but only about half as hard.",
+       "act": []
+      },
+      {
+       "say": "So the Moon is a helper! Look for it tonight, and tell someone one thing it does for the Earth.",
+       "act": [
+        [
+         "moon"
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "tf",
+       "q": "The Moon pulls on the sea and helps make the tide.",
+       "ok": true,
+       "why": "Yes! Tides come from the pull of the Moon and the Sun on the sea.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Which pulls harder on the sea to make tides?",
+       "a": [
+        "The Moon",
+        "The Sun",
+        "The stars"
+       ],
+       "ok": 0,
+       "why": "The Moon. The Sun's pull on the tide is about half as strong.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "With no Moon, nights would be brighter.",
+       "ok": false,
+       "why": "No. The Moon shines with light from the Sun. Take it away and the night is darker."
+      },
+      {
+       "t": "live",
+       "id": "moonLooks",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g35": {
+     "title": "What if Earth had no Moon?",
+     "mins": 12,
+     "steps": [
+      {
+       "say": "This is Earth right now, in real sunlight. Our question today: what would be different if Earth had no Moon? Make a list of your guesses before you go on.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Here is what we would be missing. The Moon is about 384,400 kilometres away on average. Tonight it is a {moon.name}, {moon.lit}% lit.",
+       "live": "moonPhase",
+       "act": [
+        [
+         "moon"
+        ]
+       ]
+      },
+      {
+       "say": "First loss: moonlight. No phases, no full Moon, and no eclipses, because an eclipse needs the Moon to line up with the Sun and the Earth.",
+       "act": [
+        [
+         "moonLit",
+         false
+        ]
+       ]
+      },
+      {
+       "say": "Second: the tides. Tides come from the pull of the Moon and the Sun on the oceans. The Moon is the stronger of the two, because it is so much closer.",
+       "act": [
+        [
+         "closeMoon"
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "With no Moon there would still be tides, from the Sun alone. The Sun's pull on the tide is about half the Moon's, so high tide would be lower and low tide not so low.",
+       "act": []
+      },
+      {
+       "say": "Third, and slowest: the wobble. NASA says the Moon steadies the wobble of Earth's axis, which has kept our climate less changeable. Without it, Earth would wobble more.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "fly",
+         0,
+         89,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "So a Moonless Earth is darker at night, has smaller tides, and is less steady. Tonight, find the real Moon and think about the work it is doing.",
+       "act": [
+        [
+         "moon"
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "What causes the ocean's tides?",
+       "a": [
+        "The pull of the Moon and the Sun",
+        "The wind",
+        "Earth's tilt"
+       ],
+       "ok": 0,
+       "why": "NOAA: tides result from the gravitational attraction of the Sun and Moon.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "With no Moon, what would happen to the tides?",
+       "a": [
+        "They would be smaller, raised by the Sun alone",
+        "They would stop completely",
+        "They would be bigger"
+       ],
+       "ok": 0,
+       "why": "The Sun would still raise tides. Its tide-generating force is about half that of the Moon.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "The Moon helps keep Earth's wobble steady.",
+       "ok": true,
+       "why": "NASA: the Moon stabilizes our planet's wobble, which has made the climate less variable.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "About how far away is the Moon, on average?",
+       "a": [
+        "384,400 kilometres",
+        "3,844 kilometres",
+        "384 million kilometres"
+       ],
+       "ok": 0,
+       "why": "NASA gives an average of 238,855 miles, or 384,400 kilometres.",
+       "src": [
+        "NASA: Moon facts",
+        "https://science.nasa.gov/moon/facts/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "moonNextFull",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g68": {
+     "title": "Take away the Moon: what changes?",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "A thought experiment. Remove the Moon and change nothing else. Predict three effects, and sort them: seen in one night, seen in a day at the beach, seen only over thousands of years.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The thing we are removing: the Moon, on average 384,400 kilometres away, turning once for each trip around Earth so the same side always faces us. Tonight it is a {moon.name}.",
+       "live": "moonPhase",
+       "act": [
+        [
+         "moon"
+        ],
+        [
+         "moonLit",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "One night: no moonlight, no phases, no eclipses of the Sun or the Moon. These follow directly from the geometry; there is nothing to block the Sun and nothing for Earth's shadow to fall on.",
+       "act": [
+        [
+         "moonLit",
+         false
+        ]
+       ]
+      },
+      {
+       "say": "One day at the beach: the tide. The Sun is 27 million times more massive than the Moon, but it is 390 times farther away, and the tide-raising force falls off with the cube of the distance. Result: the Sun's tide-generating force is about half the Moon's.",
+       "act": [
+        [
+         "closeMoon"
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "So a Moonless Earth keeps a tide, from the Sun alone, roughly half the size of the Moon's.",
+       "act": []
+      },
+      {
+       "say": "Thousands of years: the axis. NASA says that without the Moon's gravity Earth would wobble more violently on its axis. In the Seasons lesson the tilt sets the seasons, so a tilt that wanders means seasons that change.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "fly",
+         0,
+         89,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The other direction of time: the Moon's pull is also slowing Earth's spin, and the Moon is moving away at about 3.78 centimetres a year. The Earth and Moon have been changing each other all along.",
+       "act": [
+        [
+         "moon"
+        ]
+       ]
+      },
+      {
+       "say": "Check your predictions. Which did you get, which did you miss, and which claims here could you test yourself with a lamp and two balls?",
+       "act": [
+        [
+         "closeMoon"
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "The Sun is far more massive than the Moon. Why does the Moon raise the bigger tide?",
+       "a": [
+        "The Moon is much closer, and tide-raising force falls off steeply with distance",
+        "The Moon is made of heavier rock",
+        "The Sun's gravity does not reach the oceans"
+       ],
+       "ok": 0,
+       "why": "NOAA: the Sun is 390 times farther from Earth than the Moon, so its tide-generating force is about half the Moon's.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "What does NASA say would happen to Earth's axis without the Moon?",
+       "a": [
+        "Earth would wobble more violently",
+        "The axis would stand straight up",
+        "Nothing would change"
+       ],
+       "ok": 0,
+       "why": "NASA: without the Moon's gravity, Earth would wobble more violently on its axis, drastically altering the climate.",
+       "src": [
+        "NASA: 10 Things: What We Learn About Earth by Studying the Moon",
+        "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "About how fast is the Moon moving away from Earth?",
+       "a": [
+        "About 4 centimetres a year",
+        "About 4 metres a year",
+        "About 4 kilometres a year"
+       ],
+       "ok": 0,
+       "why": "NASA: about 1.5 inches (3.78 centimetres) each year.",
+       "src": [
+        "NASA: 10 Things: What We Learn About Earth by Studying the Moon",
+        "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "With no Moon, Earth's oceans would have no tide at all.",
+       "ok": false,
+       "why": "The Sun raises a tide too. Its tide-generating force is about half that of the Moon.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "moonLit",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "adult": {
+     "title": "What if? An Earth without its Moon",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Earth today, in real sunlight. The counterfactual: delete the Moon. It is a useful question because the answers arrive on very different timescales, and because part of the answer is that Earth would not be the planet it is.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The Moon: an average of 384,400 kilometres away, tidally locked so one hemisphere always faces Earth, and, NASA says, likely formed after a Mars-sized body collided with Earth several billion years ago. Tonight: {moon.name}, {moon.lit}% lit.",
+       "live": "moonPhase",
+       "act": [
+        [
+         "moon"
+        ],
+        [
+         "moonLit",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Immediate: no moonlight, no phases, no eclipses. And smaller tides. NOAA gives the Sun's tide-generating force as about half the Moon's: 27 million times the mass, but 390 times the distance, and the force falls with the cube of distance.",
+       "act": [
+        [
+         "closeMoon"
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Slow: the axis. NASA credits the Moon with keeping Earth's tilt in check, and says that without its gravity Earth would wobble more violently, drastically altering the climate. A more exaggerated tilt would mean more extreme seasons.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "fly",
+         0,
+         89,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Slower still: the day. The Moon's pull raises a torque that slows Earth's rotation. NIST says the early Earth's day may have been as little as four hours, and that the receding Moon stretched it to the 24 hours we know. Today the Moon recedes at about 3.78 centimetres a year.",
+       "act": [
+        [
+         "moon"
+        ]
+       ]
+      },
+      {
+       "say": "A caution from the same NIST page: the slowing is a long-term trend, and over shorter spans other effects can temporarily outweigh the Moon's drag. One cause rarely acts alone.",
+       "act": []
+      },
+      {
+       "say": "What this lesson cannot tell you: what life, weather or climate on a Moonless Earth would be like. The sources support tides, tilt stability and day length. Anything past that is speculation, however confident it sounds.",
+       "act": [
+        [
+         "closeMoon"
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "How does NOAA compare the Sun's tide-generating force with the Moon's?",
+       "a": [
+        "About half",
+        "About the same",
+        "About 27 million times greater"
+       ],
+       "ok": 0,
+       "why": "About half. The Sun is 27 million times more massive but 390 times farther away.",
+       "src": [
+        "NOAA Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "According to NIST, how short may a day have been on the early Earth?",
+       "a": [
+        "As little as four hours",
+        "About 23 hours",
+        "About 40 hours"
+       ],
+       "ok": 0,
+       "why": "NIST: as little as four hours. The receding Moon stretched the day to the 24 hours we know today.",
+       "src": [
+        "NIST: What Determines the Length of the Day?",
+        "https://www.nist.gov/node/1901611"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "The Moon is slowly moving away from Earth.",
+       "ok": true,
+       "why": "NASA: about 1.5 inches (3.78 centimetres) each year.",
+       "src": [
+        "NASA: 10 Things: What We Learn About Earth by Studying the Moon",
+        "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "What does NASA say the Moon does for Earth's axis?",
+       "a": [
+        "Stabilizes its wobble",
+        "Tilts it further each year",
+        "Nothing: the Sun controls the axis"
+       ],
+       "ok": 0,
+       "why": "NASA: the Moon stabilizes our planet's wobble, which has made the climate less variable.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "moonNextFull",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "whatif-spin",
+   "topic": "Space",
+   "icon": "↻",
+   "teacher": {
+    "goals": [
+     "Day and night come from Earth's spin: one turn takes 23.9 hours.",
+     "Change one thing (the speed of the spin) and say what follows for the length of the day and for which parts of Earth are lit.",
+     "Older learners: the spin also bends the winds, and real planets show the extremes: Jupiter turns in 9.9 hours, Venus takes 243 Earth days."
+    ],
+    "discuss": [
+     "In the time-lapse the line between day and night moves west. Which way must the ground be turning?",
+     "If the day were 12 hours long, what would you change about school, sleep and meals?",
+     "The one-side-lit view shows where the light falls. What would you need to know before saying how hot or cold each side would be?"
+    ],
+    "uses": "The model sunlight view, labelled 'Model, not live' while it is on: a time-lapse of the real spin (one day every 24 seconds), a spin twice as fast (one day every 12 seconds), and an Earth that keeps one side facing the Sun. The light moves; the clouds, weather and temperatures do not. Today's day length is worked out in the browser.",
+    "ngss": [
+     [
+      "1-ESS1-1",
+      "Use observations of the sun, moon, and stars to describe patterns that can be predicted."
+     ],
+     [
+      "5-ESS1-2",
+      "Represent data in graphical displays to reveal patterns of daily changes in length and direction of shadows, day and night, and the seasonal appearance of some stars in the night sky."
+     ],
+     [
+      "MS-ESS1-1",
+      "Develop and use a model of the Earth-sun-moon system to describe the cyclic patterns of lunar phases, eclipses of the sun and moon, and seasons."
+     ]
+    ]
+   },
+   "levels": {
+    "k2": {
+     "title": "What if the Earth spun faster? Or stopped?",
+     "mins": 8,
+     "steps": [
+      {
+       "say": "Hello, explorer! Here is our Earth, right now. One side is bright: that is day. One side is dark: that is night.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The Earth spins like a top. One spin is one day. Watch! We have made it quick, so a whole day goes by while you count to 24.",
+       "act": [
+        [
+         "sun",
+         "spinDay"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Now let's pretend the Earth spins twice as fast. Day and night zoom by! You would go to bed, and the Sun would come up again much sooner.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Now let's pretend the Earth keeps one side to the Sun. This side has day all the time. It never gets dark here.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         30
+        ]
+       ]
+      },
+      {
+       "say": "And on the other side it is night all the time. The Sun never comes up.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         150
+        ]
+       ]
+      },
+      {
+       "say": "Back to the real Earth. It spins just right for us: a day to play, and a night to sleep.",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "tf",
+       "q": "We have day and night because the Earth spins.",
+       "ok": true,
+       "why": "Yes! The Earth turns around once each day.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "If the Earth spun faster, a day would be…",
+       "a": [
+        "Shorter",
+        "Longer",
+        "The same"
+       ],
+       "ok": 0,
+       "why": "A faster spin means each turn takes less time, so each day is shorter."
+      },
+      {
+       "t": "mc",
+       "q": "If one side of the Earth always faced the Sun, what would the other side have?",
+       "a": [
+        "Night all the time",
+        "Day all the time",
+        "Rainbows"
+       ],
+       "ok": 0,
+       "why": "The far side would never turn toward the Sun, so it would stay dark."
+      },
+      {
+       "t": "live",
+       "id": "sunSide",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g35": {
+     "title": "What if Earth spun twice as fast, or not at all?",
+     "mins": 12,
+     "steps": [
+      {
+       "say": "This is Earth right now, lit by the real Sun. The line between day and night is moving, but too slowly to see: Earth takes 23.9 hours to spin once.",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Model view: a time-lapse of the real spin. One second here is one hour, so a whole day passes in 24 seconds. The day and night line sweeps west because the ground is turning east.",
+       "act": [
+        [
+         "sun",
+         "spinDay"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Model view: an Earth spinning twice as fast. A day and a night together would last about 12 hours. The Sun would rise, cross the sky and set in about half the time it does now.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "A real fast spinner: Jupiter. It is far bigger than Earth, yet it turns once in about 9.9 hours, the shortest day in the solar system.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Model view: an Earth that keeps one side facing the Sun. Here it is always day, and the Sun stays in the same part of the sky.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         30
+        ]
+       ]
+      },
+      {
+       "say": "The other side of the same Earth: night that never ends. The model shows only where the light falls. It does not show how hot or cold each side would get.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         150
+        ]
+       ]
+      },
+      {
+       "say": "A real slow spinner: Venus takes 243 Earth days to turn once, and it spins backwards, so the Sun rises in the west. Now back to today's real sunlight: at 40 degrees north the Sun is up for about {sun.n40} today.",
+       "live": "sun",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "How long does Earth take to spin once?",
+       "a": [
+        "23.9 hours",
+        "12 hours",
+        "365 days"
+       ],
+       "ok": 0,
+       "why": "NASA: Earth completes one rotation every 23.9 hours.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Which planet has the shortest day in the solar system?",
+       "a": [
+        "Jupiter",
+        "Earth",
+        "Venus"
+       ],
+       "ok": 0,
+       "why": "NASA: Jupiter has the shortest day in the solar system, about 9.9 hours.",
+       "src": [
+        "NASA: Jupiter facts",
+        "https://science.nasa.gov/jupiter/facts/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "On Venus the Sun rises in the west.",
+       "ok": true,
+       "why": "NASA: Venus spins backward compared to Earth, so the Sun would rise in the west and set in the east.",
+       "src": [
+        "NASA: Venus facts",
+        "https://science.nasa.gov/venus/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "If Earth spun twice as fast, about how long would one day and night last?",
+       "a": [
+        "About 12 hours",
+        "About 48 hours",
+        "About 24 hours"
+       ],
+       "ok": 0,
+       "why": "Twice the speed means half the time for each turn: half of 23.9 hours is about 12 hours.",
+       "src": [
+        "NASA: Earth facts",
+        "https://science.nasa.gov/earth/facts/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "sunDay40",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g68": {
+     "title": "Change the spin: a fast Earth and a stopped Earth",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Earth now, in real sunlight. One rotation takes 23.9 hours. Predict: if the spin doubled, what would change besides the length of the day? And what would 'stopped' even mean?",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The control: the real spin as a time-lapse, one hour per second. Watch which way the day and night line moves over the ground, and work out which way the ground itself is turning.",
+       "act": [
+        [
+         "sun",
+         "spinDay"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Change one thing: double the spin. Day and night now take about 12 hours together. At the equator the ground moves at almost 1,040 miles an hour today; doubling the spin would double that.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "The spin also steers the weather. Different parts of Earth move at different speeds, so air travelling a long way is deflected: to the right in the Northern Hemisphere, to the left in the Southern. That is the Coriolis effect, and it is why big storms spin.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         -60,
+         25,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Now the stopped Earth. The simplest version keeps one side facing the Sun: permanent day here, with the Sun fixed in the sky.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         30
+        ]
+       ]
+      },
+      {
+       "say": "And permanent night here. The Moon already does this with Earth: it turns once for each trip around us, so the same side always faces Earth.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         150
+        ]
+       ]
+      },
+      {
+       "say": "A harder version: an Earth with no spin at all would not keep one side to the Sun. As it went round its orbit the Sun would creep across the sky once a year: about six months of light, then six of dark. The model here shows only the simpler case.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         90
+        ]
+       ]
+      },
+      {
+       "say": "Real planets cover the range. Jupiter turns in about 9.9 hours. Venus takes 243 Earth days, longer than its 225-day year. Back to real sunlight: the Sun is up for about {sun.n40} at 40 degrees north today.",
+       "live": "sun",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "About how fast is the ground moving at the equator because of Earth's spin?",
+       "a": [
+        "Almost 1,040 miles an hour",
+        "About 104 miles an hour",
+        "About 67,000 miles an hour"
+       ],
+       "ok": 0,
+       "why": "NOAA SciJinks: standing on the equator, you are travelling almost 1,040 miles per hour.",
+       "src": [
+        "NOAA SciJinks: What Is the Coriolis Effect?",
+        "https://scijinks.gov/coriolis"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Which way does the Coriolis effect deflect moving air in the Northern Hemisphere?",
+       "a": [
+        "To the right",
+        "To the left",
+        "Straight up"
+       ],
+       "ok": 0,
+       "why": "NOAA: because the Earth rotates on its axis, circulating air is deflected toward the right in the Northern Hemisphere and toward the left in the Southern.",
+       "src": [
+        "NOAA Ocean Service: Currents, The Coriolis Effect",
+        "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "A day on Venus is longer than a year on Venus.",
+       "ok": true,
+       "why": "NASA: Venus takes 243 Earth days to rotate once and only 225 Earth days to orbit the Sun.",
+       "src": [
+        "NASA: Venus facts",
+        "https://science.nasa.gov/venus/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Which way do storms spin in the Northern Hemisphere?",
+       "a": [
+        "Counterclockwise",
+        "Clockwise",
+        "They do not spin"
+       ],
+       "ok": 0,
+       "why": "NOAA SciJinks: storms in the Northern Hemisphere spin counterclockwise; those in the Southern Hemisphere spin clockwise.",
+       "src": [
+        "NOAA SciJinks: What Is the Coriolis Effect?",
+        "https://scijinks.gov/coriolis"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "In the time-lapse, the day and night line moves west because the ground turns east.",
+       "ok": true,
+       "why": "The Sun stays put while the ground turns east under it, so over the ground the sunlight moves west. It is the same reason the Sun rises in the east."
+      },
+      {
+       "t": "live",
+       "id": "sunDay40",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "adult": {
+     "title": "What if? Spin as a dial",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Earth today, in real sunlight. One rotation: 23.9 hours. Treat that number as a dial and turn it both ways. The Sun is overhead at {sun.lat} {sun.side} of the equator; the model keeps that fixed and changes only the spin.",
+       "live": "sun",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Reference: the real spin, compressed to one hour per second. The terminator sweeps west at the rate the ground turns east, which at the equator is almost 1,040 miles an hour.",
+       "act": [
+        [
+         "sun",
+         "spinDay"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Dial up: twice the spin. A solar day of about 12 hours and an equator moving at twice the speed. Jupiter shows the extreme in our own system: about 9.9 hours, the shortest day of any planet.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         0,
+         15,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Rotation is also why winds curve. NOAA: because the Earth rotates, circulating air is deflected right in the Northern Hemisphere and left in the Southern. No rotation, no deflection. How a faster spin would rearrange the weather is a modelling question this page cannot answer.",
+       "act": [
+        [
+         "sun",
+         "spinFast"
+        ],
+        [
+         "fly",
+         -60,
+         25,
+         38000000
+        ]
+       ]
+      },
+      {
+       "say": "Dial down, all the way to a planet that keeps one face to the Sun. The geometry is simple: one hemisphere in permanent day, one in permanent night, and a ring of permanent twilight between them.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         90
+        ]
+       ]
+      },
+      {
+       "say": "Earth has run this dial already. NIST says the early Earth's day may have been as little as four hours, and that the Moon's tidal torque lengthened it to today's. The Moon itself is the finished case: locked, one side always toward us.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         150
+        ]
+       ]
+      },
+      {
+       "say": "Venus is the slow end among the planets: 243 Earth days per rotation, backwards, against a 225-day year, so that sunrise to sunset takes 117 Earth days.",
+       "act": [
+        [
+         "sun",
+         "spinStop"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000,
+         30
+        ]
+       ]
+      },
+      {
+       "say": "What the model leaves out: everything but light. No air, no oceans, no heat moving from the day side to the night side. It answers where the Sun shines, and nothing about what that would do. Back to the real Earth: about {sun.n40} of daylight at 40 degrees north today.",
+       "live": "sun",
+       "act": [
+        [
+         "sun",
+         "today"
+        ],
+        [
+         "sunSide",
+         15,
+         38000000
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "How long does one rotation of Venus take?",
+       "a": [
+        "243 Earth days",
+        "24.3 hours",
+        "225 Earth days"
+       ],
+       "ok": 0,
+       "why": "NASA: 243 Earth days, longer even than a Venus year of 225 Earth days.",
+       "src": [
+        "NASA: Venus facts",
+        "https://science.nasa.gov/venus/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "How long is a day on Jupiter?",
+       "a": [
+        "About 9.9 hours",
+        "About 24 hours",
+        "About 99 hours"
+       ],
+       "ok": 0,
+       "why": "NASA: about 9.9 hours, the shortest day in the solar system.",
+       "src": [
+        "NASA: Jupiter facts",
+        "https://science.nasa.gov/jupiter/facts/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "According to NIST, what has had by far the biggest influence on Earth's rotation rate over its history?",
+       "a": [
+        "The Moon",
+        "Earthquakes",
+        "The Sun's brightness"
+       ],
+       "ok": 0,
+       "why": "NIST: the Moon has been by far the biggest influence on Earth's rotation rate, through a torque that slows the rotation.",
+       "src": [
+        "NIST: What Determines the Length of the Day?",
+        "https://www.nist.gov/node/1901611"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "The Coriolis deflection of winds is caused by Earth's rotation.",
+       "ok": true,
+       "why": "NOAA: because the Earth rotates on its axis, circulating air is deflected toward the right in the Northern Hemisphere and toward the left in the Southern Hemisphere.",
+       "src": [
+        "NOAA Ocean Service: Currents, The Coriolis Effect",
+        "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "On Venus, how long does NASA say it takes from sunrise to sunset?",
+       "a": [
+        "117 Earth days",
+        "12 hours",
+        "243 Earth days"
+       ],
+       "ok": 0,
+       "why": "NASA: 117 Earth days from one sunrise to sunset, because Venus spins so slowly and backwards.",
+       "src": [
+        "NASA: Venus facts",
+        "https://science.nasa.gov/venus/facts/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "sunDay40",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "weather",
    "topic": "Weather and climate",
    "icon": "⚡",
