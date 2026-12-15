@@ -43,6 +43,9 @@ h2{font-size:1.2rem;margin:1.6em 0 .5em}
 .u-q blockquote{margin:0;font-family:var(--serif);font-size:1.08rem;line-height:1.6}
 .u-q figcaption{font-size:.82rem;color:var(--ink-2);margin-top:5px}
 .u-note{border-left:3px solid var(--ink-3);padding-left:10px}
+.u-hook{font-family:var(--serif);font-size:1.3rem;line-height:1.5;margin:18px 0 6px;font-weight:600}
+.u-story p{font-family:var(--serif);font-size:1.08rem;line-height:1.7;margin:0 0 14px}
+.u-hook sup,.u-story sup{font-family:var(--sans);font-size:.62em;margin-left:1px}.u-hook sup a,.u-story sup a{text-decoration:none}
 .u-facts sup,.u-disp sup{font-size:.7em;margin-left:1px}
 .u-disp{padding-left:1.2em}.u-disp li{margin:0 0 .5em}
 .u-actions{margin:22px 0 10px}

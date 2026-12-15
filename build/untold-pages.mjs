@@ -19,20 +19,22 @@ const fy = y => y < 0 ? `${-y} BC` : String(y);
 const yrs = s => s.from === s.to ? fy(s.from) : s.from < 0 && s.to < 0 ? `${-s.from}–${-s.to} BC` : `${fy(s.from)}–${fy(s.to)}`;
 const ERAS = [['ancient', 'Ancient (before 500)', -1e5, 499], ['medieval', 'Medieval (500–1449)', 500, 1449], ['early', 'Early modern (1450–1799)', 1450, 1799], ['c19', 'The 1800s', 1800, 1899], ['c20', 'The 1900s and after', 1900, 1e5]];
 const eraOf = s => (ERAS.find(e => s.from >= e[2] && s.from <= e[3]) || ERAS[ERAS.length - 1])[0];
-/* the page description: the start of the site's own footnoted summary, cut at a word near 160 characters */
-const desc = s => { const t = (s.facts || []).map(f => f[0]).join(' ').replace(/\s+/g, ' ').trim(); if (t.length <= 160) return t; const c = t.slice(0, 157); return c.slice(0, c.lastIndexOf(' ')) + '…'; };
+/* the page description: the story's hook if it has one, else the start of the site's own footnoted summary, cut at a word near 160 characters */
+const desc = s => { const t = (s.hook && s.hook.length ? s.hook : s.facts || []).map(f => f[0]).join(' ').replace(/\s+/g, ' ').trim(); if (t.length <= 160) return t; const c = t.slice(0, 157); return c.slice(0, c.lastIndexOf(' ')) + '…'; };
 
 const WARN = `<div class="u-warn" role="note"><b>Viewer discretion advised.</b> These stories include killings, famine and forced removal, told partly in the words of the people it happened to and of those who did it. Every quotation is checked word for word against the copy linked beside it; every fact in the site's own summaries is footnoted.</div>`;
 
 /* one story, the same sections and order as the panel's card (src/untold.js) */
 function body(s) {
   const cites = [], cite = u => { let i = cites.indexOf(u); if (i < 0) { cites.push(u); i = cites.length - 1; } return `<sup><a ${A(u)} title="${esc(dom(u))}">${i + 1}</a></sup>`; };
+  const sent = ([t, us]) => `${esc(t)}${[].concat(us).map(cite).join('<sup>,</sup>')}`;
+  const hook = (s.hook || []).map(sent).join(' '), story = (s.story || []).map(par => `<p>${par.map(sent).join(' ')}</p>`).join('');
   const facts = (s.facts || []).map(([t, u]) => `${esc(t)}${cite(u)}`).join(' ');
   const voice = v => `<figure class="u-q"><blockquote dir="auto">${esc(v.text)}</blockquote><figcaption>${esc(v.who)}, ${esc(v.date)}. <a ${A(v.url)}>${esc(v.doc)}</a> · ${esc(v.lic)}</figcaption></figure>`;
   const fig = o => `<figure class="u-q u-off"><blockquote dir="auto">${esc(o.text)}</blockquote><figcaption>${esc(o.who)}, ${esc(o.date)}. <a ${A(o.url)}>Source</a></figcaption></figure>`;
   const sec = (h, arr, f) => { const L = arr ? [].concat(arr) : []; return L.length ? `<h2 class="u-h">${h}</h2>${L.map(f).join('')}` : ''; };
   const disp = (s.disputed || []).map(([t, us]) => `<li>${esc(t)} ${us.map(cite).join('')}</li>`).join('');
-  const out = `${sec('In their own words', s.voices, voice)}${sec('Outside witnesses at the time', s.witness, fig)}
+  const out = `${hook ? `<p class="u-hook">${hook}</p>` : ''}${story ? `<h2 class="u-h">The story <span class="u-tag">the site's own retelling, every sentence footnoted</span></h2><div class="u-story">${story}</div>` : ''}${sec('In their own words', s.voices, voice)}${sec('Outside witnesses at the time', s.witness, fig)}
 ${s.warn ? `<p class="u-small u-muted">${esc(s.warn)}</p>` : ''}${s.note ? `<p class="u-small u-note"><b>Note:</b> ${esc(s.note)}</p>` : ''}
 ${sec('The official account at the time', s.official, fig)}${sec('The colonial press at the time', s.press, fig)}${sec("The state's position today", s.today, fig)}
 <h2 class="u-h">What the record shows <span class="u-tag">the site's own summary, every sentence footnoted</span></h2><p class="u-facts">${facts}</p>

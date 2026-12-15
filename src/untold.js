@@ -18,6 +18,10 @@
   const inEra = (s, e) => { const E = ERAS.find(x => x[0] === e); return !E || (s.from >= E[2] && s.from <= E[3]); };
   function card(s) {
     const cites = [], cite = u => { let i = cites.indexOf(u); if (i < 0) { cites.push(u); i = cites.length - 1; } return `<sup><a ${A(u)} title="${esc(dom(u))}">${i + 1}</a></sup>`; };
+    /* the opening (the maintainer, 14 Dec 2026): a two-sentence hook and a short story in the site's own words, every sentence
+       footnoted to a source already on the card; the direct accounts follow unchanged */
+    const sent = ([t, us]) => `${esc(t)}${[].concat(us).map(cite).join('<sup>,</sup>')}`;
+    const hook = (s.hook || []).map(sent).join(' '), story = (s.story || []).map(par => `<p>${par.map(sent).join(' ')}</p>`).join('');
     const facts = s.facts.map(([t, u]) => `${esc(t)}${cite(u)}`).join(' ');
     const voices = s.voices.map(v => `<figure class="ut-q"><blockquote dir="auto">${esc(v.text)}</blockquote><figcaption>${esc(v.who)}, ${esc(v.date)}. <a ${A(v.url)}>${esc(v.doc)}</a> · ${esc(v.lic)}</figcaption></figure>`).join('');
     const fig = o => `<figure class="ut-q ut-off"><blockquote dir="auto">${esc(o.text)}</blockquote><figcaption>${esc(o.who)}, ${esc(o.date)}. <a ${A(o.url)}>Source</a></figcaption></figure>`;
@@ -25,6 +29,7 @@
     const disp = (s.disputed || []).map(([t, us]) => `<li>${esc(t)} ${us.map(cite).join('')}</li>`).join('');
     return `<article class="ut-card" id="ut-${esc(s.id)}" data-id="${esc(s.id)}">
       <header><span class="ut-reg">${esc(s.region)} · ${esc(yrs(s))}</span><h3>${esc(s.title)}</h3><p class="small muted">${esc(s.where)} <button class="more" data-ut-go="${esc(s.id)}">Show on globe</button></p></header>
+      ${hook ? `<p class="ut-hook">${hook}</p>` : ''}${story ? `<h4 class="ut-h">The story <span class="ut-tag">the site's own retelling, every sentence footnoted</span></h4><div class="ut-story">${story}</div>` : ''}
       ${voices ? `<h4 class="ut-h">In their own words</h4>${voices}` : ''}${wit ? `<h4 class="ut-h">Outside witnesses at the time</h4>${wit}` : ''}
       ${s.warn ? `<p class="small muted">${esc(s.warn)}</p>` : ''}${s.note ? `<p class="small ut-note"><b>Note:</b> ${esc(s.note)}</p>` : ''}
       ${off ? `<h4 class="ut-h">The official account at the time</h4>${off}` : ''}${press ? `<h4 class="ut-h">The colonial press at the time</h4>${press}` : ''}${today ? `<h4 class="ut-h">The state's position today</h4>${today}` : ''}

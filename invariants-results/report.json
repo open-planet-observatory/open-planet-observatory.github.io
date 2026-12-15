@@ -1,5 +1,5 @@
 {
- "at": "2026-11-11T23:58:09.116Z",
+ "at": "2026-12-15T04:11:01.459Z",
  "results": [
   {
    "browser": "chromium",
@@ -78,8 +78,8 @@
    "size": "desktop",
    "group": "invariants",
    "name": "desktop economy",
-   "ok": false,
-   "note": "22 economy cards (need ≥ 5); load failure shown: \"Pay vs pricesThe ILO earnings figures did not load this time\"",
+   "ok": true,
+   "note": "22 economy cards (need ≥ 5); note: \"Pay vs pricesThe ILO earnings figures did not load this time\"",
    "errors": []
   },
   {
@@ -115,7 +115,7 @@
    "group": "invariants",
    "name": "desktop library",
    "ok": true,
-   "note": "201 Library rows (need ≥ 150)",
+   "note": "211 Library rows (need ≥ 150)",
    "errors": []
   },
   {
@@ -124,7 +124,7 @@
    "group": "invariants",
    "name": "desktop classroom",
    "ok": true,
-   "note": "10 Classroom missions (lessons.json has 10) (need ≥ 10)",
+   "note": "13 Classroom missions (lessons.json has 13) (need ≥ 13)",
    "errors": []
   },
   {
@@ -133,7 +133,7 @@
    "group": "invariants",
    "name": "desktop untold",
    "ok": true,
-   "note": "45 Untold stories (untold.json has 45) (need ≥ 45)",
+   "note": "93 Untold stories (untold.json has 93) (need ≥ 93)",
    "errors": []
   },
   {
@@ -142,7 +142,7 @@
    "group": "invariants",
    "name": "desktop changes",
    "ok": true,
-   "note": "20 change-log entries (need ≥ 5)",
+   "note": "63 change-log entries (need ≥ 5)",
    "errors": []
   },
   {
@@ -214,7 +214,7 @@
    "group": "invariants",
    "name": "desktop group page world",
    "ok": true,
-   "note": "4 cards for 4 items",
+   "note": "5 cards for 5 items",
    "errors": []
   },
   {
@@ -241,7 +241,7 @@
    "group": "invariants",
    "name": "desktop group page skyt",
    "ok": true,
-   "note": "4 cards for 4 items",
+   "note": "5 cards for 5 items",
    "errors": []
   },
   {
@@ -260,6 +260,33 @@
    "name": "desktop group page site",
    "ok": true,
    "note": "6 cards for 6 items",
+   "errors": []
+  },
+  {
+   "browser": "chromium",
+   "size": "desktop",
+   "group": "invariants",
+   "name": "desktop untold front door",
+   "ok": true,
+   "note": "93 rows (untold.json has 93), 6 start-here, search filters=true, nothing-matches line=true, sideways=false",
+   "errors": []
+  },
+  {
+   "browser": "chromium",
+   "size": "desktop",
+   "group": "invariants",
+   "name": "desktop untold story page",
+   "ok": true,
+   "note": "babylon587/: \"The fall of Jerusalem and the Babylonian\", 5 sections, 6 footnotes, canonical=true, skip link=#main",
+   "errors": []
+  },
+  {
+   "browser": "chromium",
+   "size": "desktop",
+   "group": "invariants",
+   "name": "desktop untold pages fit the width",
+   "ok": true,
+   "note": "93 story pages at 1280 px; scroll sideways: none",
    "errors": []
   },
   {
@@ -348,8 +375,8 @@
    "size": "phone",
    "group": "invariants",
    "name": "phone economy",
-   "ok": false,
-   "note": "22 economy cards (need ≥ 5); load failure shown: \"Pay vs pricesThe ILO earnings figures did not load this time\"",
+   "ok": true,
+   "note": "22 economy cards (need ≥ 5); note: \"Pay vs pricesThe ILO earnings figures did not load this time\"",
    "errors": []
   },
   {
@@ -385,7 +412,7 @@
    "group": "invariants",
    "name": "phone library",
    "ok": true,
-   "note": "201 Library rows (need ≥ 150)",
+   "note": "211 Library rows (need ≥ 150)",
    "errors": []
   },
   {
@@ -394,7 +421,7 @@
    "group": "invariants",
    "name": "phone classroom",
    "ok": true,
-   "note": "10 Classroom missions (lessons.json has 10) (need ≥ 10)",
+   "note": "13 Classroom missions (lessons.json has 13) (need ≥ 13)",
    "errors": []
   },
   {
@@ -403,7 +430,7 @@
    "group": "invariants",
    "name": "phone untold",
    "ok": true,
-   "note": "45 Untold stories (untold.json has 45) (need ≥ 45)",
+   "note": "93 Untold stories (untold.json has 93) (need ≥ 93)",
    "errors": []
   },
   {
@@ -412,7 +439,7 @@
    "group": "invariants",
    "name": "phone changes",
    "ok": true,
-   "note": "20 change-log entries (need ≥ 5)",
+   "note": "63 change-log entries (need ≥ 5)",
    "errors": []
   },
   {
@@ -484,7 +511,7 @@
    "group": "invariants",
    "name": "phone group page world",
    "ok": true,
-   "note": "4 cards for 4 items",
+   "note": "5 cards for 5 items",
    "errors": []
   },
   {
@@ -511,7 +538,7 @@
    "group": "invariants",
    "name": "phone group page skyt",
    "ok": true,
-   "note": "4 cards for 4 items",
+   "note": "5 cards for 5 items",
    "errors": []
   },
   {
@@ -530,6 +557,33 @@
    "name": "phone group page site",
    "ok": true,
    "note": "6 cards for 6 items",
+   "errors": []
+  },
+  {
+   "browser": "chromium",
+   "size": "phone",
+   "group": "invariants",
+   "name": "phone untold front door",
+   "ok": true,
+   "note": "93 rows (untold.json has 93), 6 start-here, search filters=true, nothing-matches line=true, sideways=false",
+   "errors": []
+  },
+  {
+   "browser": "chromium",
+   "size": "phone",
+   "group": "invariants",
+   "name": "phone untold story page",
+   "ok": true,
+   "note": "babylon587/: \"The fall of Jerusalem and the Babylonian\", 5 sections, 6 footnotes, canonical=true, skip link=#main",
+   "errors": []
+  },
+  {
+   "browser": "chromium",
+   "size": "phone",
+   "group": "invariants",
+   "name": "phone untold pages fit the width",
+   "ok": true,
+   "note": "93 story pages at 390 px; scroll sideways: none",
    "errors": []
   },
   {
