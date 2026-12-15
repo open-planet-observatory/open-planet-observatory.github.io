@@ -5,6 +5,14 @@
 // real direction, worked out in the browser with Astronomy Engine (the Moon's IAU rotation model; checked against the
 // libration to 0.03°). "Earth from the Moon" puts the camera above Tranquility Base, looking at Earth where it hangs in
 // that sky right now, at its true size, phase and rotation.
+//
+// "Move the Moon round its orbit" (15 Dec 2026) is a MODEL, not data. An educator asked: what would the Moon look like
+// tonight if you could move it to the other side of Earth? The slider puts the Moon anywhere on its orbit, as an angle
+// from the Sun seen from Earth (0° new, 90° first quarter, 180° full, 270° last quarter), and lights it as the Sun would
+// there. The Moon keeps the same face to Earth, so only the Sun's direction changes: it stays at tonight's height above
+// the lunar equator and moves round in longitude. While the model is on, a label over the view and the panel both say
+// "Model, not live", with a button back to tonight's Moon; closing the Moon view also switches it off. The percentage lit
+// is geometry only: (1 - cos angle) / 2.
 (function () {
   const html = document.documentElement, O = window.__obs || {}; if (!html.classList.contains('ops')) return;
   const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -12,7 +20,7 @@
   const EARTH_TEX = 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=BlueMarble_ShadedRelief_Bathymetry&STYLES=&CRS=EPSG:4326&BBOX=-90,-180,90,180&WIDTH=1024&HEIGHT=512&FORMAT=image/jpeg';
   const KIND = { sea: ['Sea', '#9fc3ff'], crater: ['Crater', '#f2e6c9'], mountain: ['Mountains', '#f0c27a'], other: ['Other feature', '#d8d0c0'], landing: ['Landing & impact sites', '#7fe0a0'] };
   let relief = null, reliefShader = null;
-  let V = null, host = null, ui = null, feats = null, featsInfo = null, open = false, lit = true, showNames = true, allOn = false, allPick = null, allState = '', earthEnt = null, pick = null, lastAx = null, lastT = 0;
+  let V = null, host = null, ui = null, feats = null, featsInfo = null, open = false, lit = true, showNames = true, allOn = false, allPick = null, allState = '', earthEnt = null, pick = null, lastAx = null, lastT = 0, model = null /* degrees round the orbit from the Sun, or null for the real Moon */;
   const A = () => window.Astronomy, C = () => window.Cesium;
   // A textured sphere lit only from one side by the Sun, so it shows a true phase (Cesium's own entity shading always adds
   // light from the viewer, which would hide the night side). The sunlight direction is given in the sphere's own frame.
@@ -30,9 +38,13 @@
   function axes(body, t) { const r = A().RotationAxis(body, t), N = [r.north.x, r.north.y, r.north.z], a = r.ra * 15 * Math.PI / 180, Q = [-Math.sin(a), Math.cos(a), 0], NQ = cr(N, Q), W = r.spin * Math.PI / 180;
     const X = [0, 1, 2].map(i => Q[i] * Math.cos(W) + NQ[i] * Math.sin(W)); return { X, Y: cr(N, X), Z: N }; }
   const toFixed = (v, f) => [dot(v, f.X), dot(v, f.Y), dot(v, f.Z)];
-  function state() { const now = Date.now(); if (lastAx && now - lastT < 1500) return lastAx; const t = A().MakeTime(new Date(now)), m = A().GeoMoon(t), s = A().GeoVector('Sun', t, true);
+  function state() { const r = realState(); if (model === null) return r;
+    /* the model: same face to Earth, same solar latitude, Sun moved in longitude to where it would be at this angle */
+    const e = r.earthDir, lonE = Math.atan2(e[1], e[0]), latS = Math.asin(Math.max(-1, Math.min(1, r.sunDir[2]))), lonS = lonE + Math.PI - model * Math.PI / 180;
+    return Object.assign({}, r, { sunDir: [Math.cos(latS) * Math.cos(lonS), Math.cos(latS) * Math.sin(lonS), Math.sin(latS)], frac: (1 - Math.cos(model * Math.PI / 180)) / 2 }); }
+  function realState() { const now = Date.now(); if (lastAx && now - lastT < 1500) return lastAx; const t = A().MakeTime(new Date(now)), m = A().GeoMoon(t), s = A().GeoVector('Sun', t, true);
     const M = axes('Moon', t), E = axes('Earth', t); const em = [-m.x, -m.y, -m.z], AU = 149597870.7, dkm = Math.hypot(m.x, m.y, m.z) * AU;
-    lastAx = { earthDir: nrm(toFixed(em, M)), sunDir: nrm(toFixed([s.x - m.x, s.y - m.y, s.z - m.z], M)), earthAxes: [toFixed(E.X, M), toFixed(E.Y, M), toFixed(E.Z, M)], distKm: dkm, frac: A().Illumination('Moon', t).phase_fraction };
+    lastAx = { earthDir: nrm(toFixed(em, M)), sunDir: nrm(toFixed([s.x - m.x, s.y - m.y, s.z - m.z], M)), earthAxes: [toFixed(E.X, M), toFixed(E.Y, M), toFixed(E.Z, M)], distKm: dkm, frac: A().Illumination('Moon', t).phase_fraction, elong: A().MoonPhase(t) };
     lastT = now; return lastAx; }
 
   function earthPos() { const s = state(), d = s.distKm * 1000; return new (C().Cartesian3)(s.earthDir[0] * d, s.earthDir[1] * d, s.earthDir[2] * d); }
@@ -66,6 +78,11 @@
     // the panel: what this is, the two buttons, and where the data come from
     ui = document.createElement('div'); ui.className = 'mg-ui glass'; ui.innerHTML = `<div class="mg-h"><b>The Moon</b><button class="mg-x" aria-label="Back to Earth" title="Back to Earth">×</button></div>
       <p class="mg-s" id="mgState"></p>
+      <div class="mg-dial"><label for="mgDialR">Move the Moon round its orbit <i>model</i></label>
+        <input type="range" id="mgDialR" min="0" max="360" step="1" value="0" aria-describedby="mgDialT">
+        <div class="mg-ticks" aria-hidden="true"><span>New</span><span>First qtr</span><span>Full</span><span>Last qtr</span><span>New</span></div>
+        <div class="mg-row"><button class="chip" id="mgOpp" aria-pressed="false" title="A model: tonight's Moon moved half way round its orbit, to the opposite side of Earth"><span>Other side of Earth</span></button><button class="chip" id="mgTonight" hidden><span>Back to tonight’s Moon</span></button></div>
+        <p class="mg-s" id="mgDialT">Slide to see how the Moon would look from Earth anywhere on its orbit. A model, not tonight’s sky.</p></div>
       <div class="mg-row"><button class="chip" id="mgEarth" aria-pressed="false"><span>Earth from the Moon</span></button></div>
       <div class="mg-row"><button class="chip" id="mgAll" aria-pressed="false" title="Advanced: every name the IAU has adopted on the Moon, about 9,000, including the lettered craters around the big ones. They appear as you zoom in."><span>All names (advanced)</span></button></div>
       <div class="mg-row"><button class="chip" id="mgLit" aria-pressed="false" title="Light the whole Moon evenly, night side and far side included. Not how it looks right now: the real Sun lights only half."><span>☀ Light the dark side</span></button><button class="chip" id="mgNames" aria-pressed="true"><span>Names</span></button></div>
@@ -75,6 +92,11 @@
       <p class="mg-src">Surface: NASA LRO WAC mosaic (<a href="https://trek.nasa.gov/moon/" target="_blank" rel="noopener">Moon Trek</a>). Names: <a href="https://planetarynames.wr.usgs.gov/" target="_blank" rel="noopener">IAU Gazetteer of Planetary Nomenclature</a> (USGS), <span id="mgFeat">loading…</span> Sun and Earth positions: Astronomy Engine, in your browser.</p>`;
     host.appendChild(ui); host.appendChild(credits);
     ui.querySelector('.mg-x').onclick = () => closeMoon();
+    ui.querySelector('#mgDialR').oninput = e => setModel(+e.currentTarget.value);
+    ui.querySelector('#mgOpp').onclick = () => setModel('opposite');
+    ui.querySelector('#mgTonight').onclick = () => setModel(null);
+    modelTag = document.createElement('div'); modelTag.id = 'mgModel'; modelTag.hidden = true; modelTag.setAttribute('role', 'status'); modelTag.setAttribute('aria-live', 'polite');
+    modelTag.innerHTML = '<span><b>Model, not live</b> <span class="mm-t"></span></span><button type="button">Tonight’s Moon</button>'; modelTag.querySelector('button').onclick = () => setModel(null); host.appendChild(modelTag);
     ui.querySelector('#mgLit').onclick = e => { lit = !lit; e.currentTarget.setAttribute('aria-pressed', !lit); setLight(); };
     ui.querySelector('#mgNames').onclick = e => { showNames = !showNames; e.currentTarget.setAttribute('aria-pressed', showNames); if (pick) pick.show = showNames; if (allPick) allPick.show = showNames && allOn; };
     ui.querySelector('#mgRelief').onclick = async e => { const b = e.currentTarget, on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on);
@@ -98,7 +120,25 @@
     setInterval(() => { if (open) { lastAx = null; setLight(); status(); } }, 30000);
     loadNames();
   }
+  // ----- the model: the Moon moved round its orbit -----
+  const phaseName = a => { a = ((a % 360) + 360) % 360; const near = (x) => Math.abs(((a - x + 540) % 360) - 180) <= 6; return near(0) ? 'new Moon' : near(90) ? 'first quarter' : near(180) ? 'full Moon' : near(270) ? 'last quarter' : a < 90 ? 'waxing crescent' : a < 180 ? 'waxing gibbous' : a < 270 ? 'waning gibbous' : 'waning crescent'; };
+  let modelTag = null;
+  /* the Moon view runs under the site header, whose height changes with the window: keep the label just below it */
+  function placeTag() { if (!modelTag || modelTag.hidden || !host) return; const top = document.getElementById('ops-top'), h = host.getBoundingClientRect(); const y = top ? Math.max(0, top.getBoundingClientRect().bottom - h.top) : 0; modelTag.style.top = Math.round(y + 8) + 'px'; }
+  addEventListener('resize', placeTag);
+  /* v: degrees from the Sun (0 new … 180 full), 'opposite' for tonight's place plus half an orbit, or null for the real Moon */
+  function setModel(v) { if (!V) return false; const r = realState(), real = ((r.elong % 360) + 360) % 360;
+    if (v === 'opposite') v = (real + 180) % 360; model = (v === null || v === undefined || !isFinite(v)) ? null : ((+v % 360) + 360) % 360;
+    if (model !== null && !lit) { lit = true; const b = ui.querySelector('#mgLit'); if (b) b.setAttribute('aria-pressed', 'false'); } /* the model is about sunlight: the evenly lit view steps aside */
+    const opp = model !== null && Math.abs(((model - real - 180 + 540) % 360) - 180) < 1.5, sl = ui.querySelector('#mgDialR'), t = ui.querySelector('#mgDialT'), pct = Math.round((model === null ? r.frac : (1 - Math.cos(model * Math.PI / 180)) / 2) * 100);
+    if (sl) sl.value = String(Math.round(model === null ? real : model)); ui.querySelector('#mgOpp').setAttribute('aria-pressed', String(opp)); ui.querySelector('#mgTonight').hidden = model === null;
+    const txt = model === null ? '' : (opp ? 'Tonight’s Moon moved to the other side of Earth' : 'The Moon moved to ' + Math.round(model) + '° round its orbit from the Sun') + ': ' + pct + '% lit, a ' + phaseName(model) + '.';
+    if (t) t.textContent = model === null ? 'Slide to see how the Moon would look from Earth anywhere on its orbit. A model, not tonight’s sky.' : 'Model, not live. ' + txt + ' Tonight’s real Moon is ' + Math.round(r.frac * 100) + '% lit.';
+    if (modelTag) { modelTag.hidden = model === null; modelTag.querySelector('.mm-t').textContent = txt; placeTag(); }
+    ui.querySelector('.mg-h b').textContent = model === null ? 'The Moon' : 'The Moon · model';
+    setLight(); status(); try { V.scene.requestRender(); } catch (e) { } document.dispatchEvent(new CustomEvent('owl:moonmodel', { detail: { on: model !== null, angle: model } })); return true; }
   function status() { const s = state(), el = ui && ui.querySelector('#mgState'); if (!el) return;
+    if (model !== null) { el.textContent = `Model, not live: from Earth this Moon would be ${Math.round(s.frac * 100)}% lit. Drag to turn, scroll or pinch to zoom.`; return; }
     el.textContent = `Seen from Earth the Moon is ${Math.round(s.frac * 100)}% lit · Earth is ${Math.round(s.distKm).toLocaleString('en-US')} km away. Drag to turn, scroll or pinch to zoom.`; }
   function card(f) { const el = ui.querySelector('#mgCard'); if (!f) { el.hidden = true; return; }
     const [n, k, t, d, lat, lon, id, mission] = f; const ll = `${Math.abs(lat).toFixed(2)}° ${lat >= 0 ? 'N' : 'S'}, ${Math.abs(lon).toFixed(2)}° ${lon >= 0 ? 'E' : 'W'}`;
@@ -158,7 +198,7 @@
     if (!window.Cesium || !window.Astronomy) return; if (O.closeUniverse && document.querySelector('#uni.on')) { try { O.closeUniverse(); } catch (e) { } }
     if (!V) build(); const g = window.__obs3d; if (g && g.setMoonView) { try { g.setMoonView(false); } catch (e) { } }
     open = true; host.hidden = false; html.classList.add('moon-on'); if (g) g.viewer.useDefaultRenderLoop = false; V.useDefaultRenderLoop = true; V.resize();
-    lastAx = null; setLight(); status(); ui.querySelector('#mgEarth').setAttribute('aria-pressed', 'false'); card(null); homeView();
+    lastAx = null; setModel(null); ui.querySelector('#mgEarth').setAttribute('aria-pressed', 'false'); card(null); homeView();
     const b = document.getElementById('zmoon'); if (b) b.setAttribute('aria-pressed', 'true'); try { if (O.setSlim) O.setSlim(true); } catch (e) { }
   }
   function zoom(frac) { if (!V) return; if (earthMode) { lens(frac > 0 ? 1 - frac * .8 : 1 - frac * .8); return; } const Cc = C(), h = Cc.Cartesian3.distance(V.camera.positionWC, Cc.Cartesian3.ZERO) - 1737400; frac > 0 ? V.camera.zoomIn(Math.max(0, h * frac)) : V.camera.zoomOut(h * -frac); }
@@ -172,9 +212,9 @@
           horizontalOrigin: Cc.HorizontalOrigin.CENTER, verticalOrigin: Cc.VerticalOrigin.CENTER, distanceDisplayCondition: new Cc.DistanceDisplayCondition(0, Math.max(6e4, d * 6000)), id: { mf: f } }); }
       allPick.show = allOn && showNames; allState = 'done'; if (b) b.textContent = `All names (+${n.toLocaleString('en-US')})`; }
     catch (e) { allState = ''; if (b) b.textContent = 'All names (did not load)'; } }
-  function closeMoon() { if (!open) return; open = false; if (earthMode) { try { setControls(false); V.camera.frustum.fov = C().Math.toRadians(60); } catch (e) { } } host.hidden = true; html.classList.remove('moon-on'); if (V) V.useDefaultRenderLoop = false; const g = window.__obs3d; if (g) { g.viewer.useDefaultRenderLoop = true; g.viewer.resize(); }
+  function closeMoon() { if (!open) return; if (model !== null) setModel(null); open = false; if (earthMode) { try { setControls(false); V.camera.frustum.fov = C().Math.toRadians(60); } catch (e) { } } host.hidden = true; html.classList.remove('moon-on'); if (V) V.useDefaultRenderLoop = false; const g = window.__obs3d; if (g) { g.viewer.useDefaultRenderLoop = true; g.viewer.resize(); }
     const b = document.getElementById('zmoon'); if (b) b.setAttribute('aria-pressed', 'false'); }
-  O.openMoon = openMoon; O.closeMoon = closeMoon; O.moonOpen = () => open; window.__moonGlobe = { open: openMoon, close: closeMoon, viewer: () => V, state, names: () => feats };
+  O.openMoon = openMoon; O.closeMoon = closeMoon; O.moonOpen = () => open; window.__moonGlobe = { open: openMoon, close: closeMoon, viewer: () => V, state, names: () => feats, model: setModel, modelState: () => (V ? { angle: model, real: ((realState().elong % 360) + 360) % 360, frac: state().frac, realFrac: realState().frac, sunDir: state().sunDir, realSunDir: realState().sunDir, name: phaseName(model === null ? realState().elong : model) } : null) };
   // the ☾ Moon pill beside ⊕ Earth; ⊕ Earth (and Esc) bring you back
   function pill() { const z = document.getElementById('zearth'); if (!z) return false; if (document.getElementById('zmoon')) return true;
     const b = document.createElement('button'); b.id = 'zmoon'; b.className = 'zuni zmoon'; b.setAttribute('aria-pressed', 'false'); b.title = 'The Moon: its own globe with seas, craters and landing sites, and Earth seen from it';
