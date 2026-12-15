@@ -34,7 +34,7 @@ function body(s) {
   const fig = o => `<figure class="u-q u-off"><blockquote dir="auto">${esc(o.text)}</blockquote><figcaption>${esc(o.who)}, ${esc(o.date)}. <a ${A(o.url)}>Source</a></figcaption></figure>`;
   const sec = (h, arr, f) => { const L = arr ? [].concat(arr) : []; return L.length ? `<h2 class="u-h">${h}</h2>${L.map(f).join('')}` : ''; };
   const disp = (s.disputed || []).map(([t, us]) => `<li>${esc(t)} ${us.map(cite).join('')}</li>`).join('');
-  const out = `${hook ? `<p class="u-hook">${hook}</p>` : ''}${story ? `<h2 class="u-h">The story <span class="u-tag">the site's own retelling, every sentence footnoted</span></h2><div class="u-story">${story}</div>` : ''}${sec('In their own words', s.voices, voice)}${sec('Outside witnesses at the time', s.witness, fig)}
+  const out = `${hook ? `<p class="u-hook">${hook}</p>` : ''}${story ? `<h2 class="u-h">What happened <span class="u-tag">the site's own retelling, every sentence footnoted</span></h2><div class="u-story">${story}</div>` : ''}${sec('In their own words', s.voices, voice)}${sec('Outside witnesses at the time', s.witness, fig)}
 ${s.warn ? `<p class="u-small u-muted">${esc(s.warn)}</p>` : ''}${s.note ? `<p class="u-small u-note"><b>Note:</b> ${esc(s.note)}</p>` : ''}
 ${sec('The official account at the time', s.official, fig)}${sec('The colonial press at the time', s.press, fig)}${sec("The state's position today", s.today, fig)}
 <h2 class="u-h">What the record shows <span class="u-tag">the site's own summary, every sentence footnoted</span></h2><p class="u-facts">${facts}</p>
