@@ -74,7 +74,7 @@
     'sky:iss': ['When the International Space Station and China’s Tiangong cross your sky and are bright enough to see.', () => null],
     eclipses: ['Every solar and lunar eclipse worked out in your browser: where the shadow falls, the live shadow on the globe, the Saros families and the famous eclipses of the past.', () => { try { const L = window.OwlEclipse && window.OwlEclipse.list(new Date(), 1); const e = L && L[0]; return e ? `Next: ${e.type} ${e.kind} eclipse, ${e.t.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}` : null; } catch (x) { return null; } }],
     'sky:events': ['The next meteor shower peaks and the eclipses you can see from where you are.', () => null],
-    classroom: ['Thirteen missions on the live globe for ages 6 to adult, with class mode, worksheets with answer keys and a warm-up question every day. Free, with no accounts.', () => '10 missions · 4 age levels'],
+    classroom: ['Fourteen missions on the live globe for ages 6 to adult, with class mode, worksheets with answer keys and a warm-up question every day. Free, with no accounts.', () => '10 missions · 4 age levels'],
     history: ['Space, earthquakes, storms and science on this date in past years, from Wikipedia and the USGS.', () => null],
     records: ['The highest, deepest, largest and farthest, with every rival definition side by side and new records as agencies declare them.', () => { const e = document.querySelector('#featRec small'); return e ? e.textContent.trim().slice(0, 80) : null; }],
     untold: ['History from below: events told in the words of the people they happened to, beside the official account and what is still disputed.', () => null],

@@ -5201,6 +5201,635 @@
    }
   },
   {
+   "id": "whatif-moonside",
+   "topic": "Space",
+   "icon": "◐",
+   "teacher": {
+    "goals": [
+     "The Sun always lights half of the Moon. The phase we see depends on where the Moon is on its orbit, compared with the Sun and the Earth.",
+     "Predict a phase from the positions of Sun, Earth and Moon, then test the prediction in a model.",
+     "Phases are not Earth's shadow. Earth's shadow reaches the Moon only during a lunar eclipse."
+    ],
+    "discuss": [
+     "Before the model: tonight's Moon is where it is. Move it half way round its orbit. Draw what you expect to see, and say why.",
+     "If Earth's shadow made the phases, what shape would the dark part have, and when in the month would the Moon be darkest? Does that match what you see?",
+     "The model changes one thing, the Moon's place on its orbit. What stays the same, and what does the model leave out?"
+    ],
+    "uses": "The Moon view with real sunlight, and its 'Move the Moon round its orbit' slider, which is labelled 'Model, not live' while it is on: tonight's Moon, the same Moon on the other side of Earth, and any place on the orbit. Tonight's phase and the model's percentages are worked out in the browser from geometry.",
+    "ngss": [
+     [
+      "1-ESS1-1",
+      "Use observations of the sun, moon, and stars to describe patterns that can be predicted."
+     ],
+     [
+      "MS-ESS1-1",
+      "Develop and use a model of the Earth-sun-moon system to describe the cyclic patterns of lunar phases, eclipses of the sun and moon, and seasons."
+     ]
+    ],
+    "thanks": {
+     "text": "The question in this lesson was suggested by Space Atlas, which uses it with students: predict the phase from the Sun, Earth and Moon geometry, then test the prediction in a model."
+    }
+   },
+   "levels": {
+    "k2": {
+     "title": "What if we moved the Moon?",
+     "mins": 8,
+     "steps": [
+      {
+       "say": "Hello, explorer! This is the Moon, the way it looks tonight. Tonight's Moon is a {moon.name}.",
+       "live": "moonFlip",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "moon"
+        ],
+        [
+         "moonLit",
+         false
+        ],
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "The Moon does not make its own light. The Sun shines on it. One half of the Moon is always in sunshine, like a ball next to a lamp.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Now a pretend game. What if we picked up the Moon and put it on the other side of the Earth? Guess: would we see more of the bright half, or less?",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Let's try it! This is a pretend Moon, on the other side of the Earth. Look how it changed. Was your guess right?",
+       "act": [
+        [
+         "moonAt",
+         "opposite"
+        ]
+       ]
+      },
+      {
+       "say": "Slide it all the way round. Sometimes we see the whole bright half. That is a full Moon. Sometimes we see none of it. That is a new Moon.",
+       "act": [
+        [
+         "moonAt",
+         180
+        ]
+       ]
+      },
+      {
+       "say": "Back to the real Moon. Go and look for it tonight, and tell someone which way the Sun is shining on it.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "tf",
+       "q": "The Moon makes its own light.",
+       "ok": false,
+       "why": "No. Moonlight is sunlight that bounces off the Moon.",
+       "src": [
+        "NASA: Moon Phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "How much of the Moon does the Sun light up?",
+       "a": [
+        "Half of it, always",
+        "All of it",
+        "None of it"
+       ],
+       "ok": 0,
+       "why": "The Sun always lights one half of the Moon. We just do not always see all of that half.",
+       "src": [
+        "NASA Space Place: What Are the Moon's Phases?",
+        "https://spaceplace.nasa.gov/moon-phases/en/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "The Moon looks different on different nights because it moves around the Earth.",
+       "ok": true,
+       "why": "Yes! As the Moon goes around the Earth, we see more or less of its bright half.",
+       "src": [
+        "NASA Space Place: What Are the Moon's Phases?",
+        "https://spaceplace.nasa.gov/moon-phases/en/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "moonLooks",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g35": {
+     "title": "What if the Moon were on the other side of Earth?",
+     "mins": 12,
+     "steps": [
+      {
+       "say": "This is tonight's real Moon, seen from Earth: a {moon.name}, {moon.lit}% lit. Remember that shape.",
+       "live": "moonFlip",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "moon"
+        ],
+        [
+         "moonLit",
+         false
+        ],
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Two facts to work with. The Moon makes no light of its own, and the Sun always lights one half of it. What changes from night to night is how much of that lit half is turned toward us.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Now predict. Leave the Sun and the Earth where they are, and move the Moon half way round its orbit, to the other side of Earth. Draw the Moon you expect to see. Bigger or smaller? Lit on the same side or the other?",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Test it. This is a model: tonight's Moon, moved to the other side of Earth. It would be about {flip.lit}% lit, a {flip.name}. The part that was dark tonight is the part that is bright now.",
+       "live": "moonFlip",
+       "act": [
+        [
+         "moonAt",
+         "opposite"
+        ]
+       ]
+      },
+      {
+       "say": "Move the model Moon to the far side of Earth from the Sun. We look at the whole lit half: a full Moon. A full Moon rises around sunset and sets around sunrise.",
+       "act": [
+        [
+         "moonAt",
+         180
+        ]
+       ]
+      },
+      {
+       "say": "Move it round toward the Sun's side. The lit half faces away from us and the side facing Earth is dark: a new Moon.",
+       "act": [
+        [
+         "moonAt",
+         0
+        ]
+       ]
+      },
+      {
+       "say": "Half way between: we see half of the lit half. This is called first quarter.",
+       "act": [
+        [
+         "moonAt",
+         90
+        ]
+       ]
+      },
+      {
+       "say": "Back to tonight's real Moon. The whole cycle of phases takes about 29.5 days. Look tonight, and predict what you will see in a week.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "Why does the Moon show phases?",
+       "a": [
+        "As it orbits Earth, we see different amounts of its sunlit half",
+        "Earth's shadow covers part of it",
+        "Clouds hide part of it"
+       ],
+       "ok": 0,
+       "why": "NASA: the Moon is always half-lit by the Sun; how much of that half we can see changes as the Moon orbits Earth.",
+       "src": [
+        "NASA: Moon Phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "About how long does the cycle of phases take?",
+       "a": [
+        "29.5 days",
+        "7 days",
+        "365 days"
+       ],
+       "ok": 0,
+       "why": "NASA: the cycle repeats about once a month, every 29.5 days.",
+       "src": [
+        "NASA: Moon Phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "A full Moon rises around sunset.",
+       "ok": true,
+       "why": "NASA: a full Moon rises around sunset and sets around sunrise.",
+       "src": [
+        "NASA: Moon Phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "During a new Moon, the side of the Moon facing Earth is dark.",
+       "ok": true,
+       "why": "NASA Space Place: during the new Moon, the side facing Earth is dark.",
+       "src": [
+        "NASA Space Place: What Are the Moon's Phases?",
+        "https://spaceplace.nasa.gov/moon-phases/en/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "moonFlip",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "g68": {
+     "title": "Move the Moon: predict the phase, then test it",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Tonight's real Moon: a {moon.name}, {moon.lit}% lit. Sketch three dots for Sun, Earth and Moon that would give this view. Which side of the Moon is the Sun on?",
+       "live": "moonFlip",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "moon"
+        ],
+        [
+         "moonLit",
+         false
+        ],
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "A common explanation says the dark part of the Moon is Earth's shadow. Hold that idea up as a hypothesis. If it were true, what would happen to the phase when the Moon goes to the far side of Earth from the Sun, right where a shadow would point?",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Now your own prediction from the geometry. Sun and Earth stay put. Move tonight's Moon half way round its orbit, to the other side of Earth. Write down the percentage lit and which side is bright.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "Test. The model moves tonight's Moon to the other side of Earth: about {flip.lit}% lit, a {flip.name}. The lit share and the dark share have swapped. Nothing about a shadow was needed, only where the Moon sits compared with the Sun.",
+       "live": "moonFlip",
+       "act": [
+        [
+         "moonAt",
+         "opposite"
+        ]
+       ]
+      },
+      {
+       "say": "Now the place where Earth's shadow would point: the Moon opposite the Sun. The shadow hypothesis predicts the darkest Moon here. The model, and the sky, show the brightest: a full Moon.",
+       "act": [
+        [
+         "moonAt",
+         180
+        ]
+       ]
+      },
+      {
+       "say": "And the Moon on the Sun's side of Earth, where no shadow of Earth could possibly reach it: dark. This is the new Moon. The far side is fully lit and the near side is not.",
+       "act": [
+        [
+         "moonAt",
+         0
+        ]
+       ]
+      },
+      {
+       "say": "The quarters: 90 degrees round, we see half of the lit half. Step through 90 and 270 and note which side is bright each time. Seen from the Northern Hemisphere, a growing crescent is lit on the right.",
+       "act": [
+        [
+         "moonAt",
+         90
+        ]
+       ]
+      },
+      {
+       "say": "So when does Earth's shadow matter? Only in a lunar eclipse. Back to tonight's real Moon. What the model leaves out: the Moon's changing distance, its slight tilt and wobble, and the time of night you would have to be awake to see each phase.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "When does Earth's shadow affect how the Moon looks?",
+       "a": [
+        "Only during a lunar eclipse",
+        "Every night, causing the phases",
+        "Only at new Moon"
+       ],
+       "ok": 0,
+       "why": "NASA: the only time Earth's shadow affects our view of the Moon is during a lunar eclipse.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "How much of the Moon is lit by the Sun at first quarter?",
+       "a": [
+        "Half, as always",
+        "A quarter",
+        "All of it"
+       ],
+       "ok": 0,
+       "why": "NASA: the Moon is always half-lit by the Sun. At first quarter we see half of that lit half.",
+       "src": [
+        "NASA: Moon Phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "The Moon orbits Earth in 27.3 days. How long does the cycle of phases take?",
+       "a": [
+        "29.5 days",
+        "27.3 days",
+        "24 hours"
+       ],
+       "ok": 0,
+       "why": "NASA: 27.3 days to complete a revolution, but 29.5 days to go from new Moon to new Moon.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "People in different countries see different phases of the Moon on the same night.",
+       "ok": false,
+       "why": "NASA: everyone sees the same phases of the Moon. From the other hemisphere the view is upside down.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "In the model, the Moon opposite the Sun was the darkest.",
+       "ok": false,
+       "why": "It was the brightest: a full Moon. That is the opposite of what the shadow idea predicts."
+      },
+      {
+       "t": "live",
+       "id": "moonFlip",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    },
+    "adult": {
+     "title": "What if? The Moon on the other side of Earth",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Tonight's real Moon: {moon.name}, {moon.lit}% lit. A counterfactual with a checkable answer: keep the Sun and Earth fixed, and move the Moon half an orbit. Commit to a prediction before going on.",
+       "live": "moonFlip",
+       "act": [
+        [
+         "only",
+         []
+        ],
+        [
+         "moon"
+        ],
+        [
+         "moonLit",
+         false
+        ],
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "The reasoning needs two facts only. The Moon is always half-lit by the Sun, and our view of that half changes as the Moon orbits. The lit fraction we see depends on one angle: how far round the orbit the Moon is from the Sun, as seen from Earth.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      },
+      {
+       "say": "The test. Tonight's Moon, moved to the other side of Earth: about {flip.lit}% lit, a {flip.name}. Adding half an orbit swaps the lit and dark shares, so the two percentages add up to 100.",
+       "live": "moonFlip",
+       "act": [
+        [
+         "moonAt",
+         "opposite"
+        ]
+       ]
+      },
+      {
+       "say": "The same model disposes of the commonest wrong explanation. If phases were Earth's shadow, the Moon would be darkest opposite the Sun. Put it there and it is full. Earth's shadow touches the Moon only in a lunar eclipse.",
+       "act": [
+        [
+         "moonAt",
+         180
+        ]
+       ]
+      },
+      {
+       "say": "On the Sun's side of Earth the near side is dark: new Moon. NASA notes that the Moon does not usually pass directly between Earth and the Sun. The model ignores that detail.",
+       "act": [
+        [
+         "moonAt",
+         0
+        ]
+       ]
+      },
+      {
+       "say": "Position also fixes the clock. A full Moon, opposite the Sun, rises around sunset and sets around sunrise. A first-quarter Moon rises around midday and sets around the middle of the night. Move the Moon and you move when it is up.",
+       "act": [
+        [
+         "moonAt",
+         90
+        ]
+       ]
+      },
+      {
+       "say": "One more wrinkle: the orbit takes 27.3 days but the phases take 29.5, because Earth has moved on round the Sun in the meantime and the Moon must travel a little further to line up again.",
+       "act": [
+        [
+         "moonAt",
+         270
+        ]
+       ]
+      },
+      {
+       "say": "Back to tonight's real Moon. What the model leaves out: the orbit's tilt and oval shape, the Moon's wobble, and Earth itself, so it cannot show an eclipse. It answers one question: which part of the Moon the Sun lights, seen from here.",
+       "act": [
+        [
+         "moonAt",
+         "tonight"
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "When is the only time Earth's shadow affects our view of the Moon?",
+       "a": [
+        "During a lunar eclipse",
+        "At new Moon",
+        "In the crescent phases"
+       ],
+       "ok": 0,
+       "why": "NASA: the only time Earth's shadow affects our view of the Moon is during a lunar eclipse.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "The Moon completes an orbit in 27.3 days. How long is it from one new Moon to the next?",
+       "a": [
+        "29.5 days",
+        "27.3 days",
+        "25.1 days"
+       ],
+       "ok": 0,
+       "why": "NASA: 27.3 days to complete a revolution, but 29.5 days to go from new Moon to new Moon.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "When does a first-quarter Moon rise?",
+       "a": [
+        "Around midday",
+        "Around sunset",
+        "Around midnight"
+       ],
+       "ok": 0,
+       "why": "NASA: a first-quarter Moon rises around midday and sets around the middle of the night.",
+       "src": [
+        "NASA: Moon Phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "At new Moon, the far side of the Moon is fully lit.",
+       "ok": true,
+       "why": "NASA: when the far side is fully lit and the near side is dark, we call this a new Moon.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "Everyone on Earth sees the same phase of the Moon on a given night.",
+       "ok": true,
+       "why": "NASA: yes, everyone sees the same phases of the Moon, though the view is upside down from the other hemisphere.",
+       "src": [
+        "NASA: Top Moon Questions",
+        "https://science.nasa.gov/moon/top-moon-questions/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "moonFlip",
+       "src": [
+        "Worked out in your browser with Astronomy Engine",
+        "https://github.com/cosinekitty/astronomy"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "weather",
    "topic": "Weather and climate",
    "icon": "⚡",
