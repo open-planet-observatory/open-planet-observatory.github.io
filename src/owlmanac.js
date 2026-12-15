@@ -126,6 +126,7 @@ function wire(sp,again){let gone=false;const rm=matchMedia('(prefers-reduced-mot
   else if(k==='net')when(()=>window.OwlNetStatus&&window.OwlPage,()=>window.OwlNetStatus.open()); /* 18 Nov 2026: Internet & cloud status as a starting point */
   else if(k==='new')when(()=>window.__obs&&window.__obs.openPanel&&window.OwlPage,()=>{window.__obs.openPanel('changes');window.OwlPage.open('changes',{solo:true})});
   else if(k==='class')when(()=>window.__obs&&window.__obs.openPanel&&window.OwlPage,()=>window.__obs.openPanel('classroom'));
+  else if(k==='why'){window.__owlNoOffer=true;when(()=>window.OwlPitch&&window.OwlPage&&window.__obs&&window.__obs.openPanel,()=>window.OwlPitch.open())} /* 15 Dec 2026: the site's own pitch page (src/pitch.js) */
   else{const M=window.OwlMusic;if(k==='fly'){if(M&&M.start&&!M.on){M.start(true);window.__owlTempMusic=true}}/* start the score inside the click, where browsers allow sound; the flight hands it back afterwards */else if(M&&M.autoOn)M.autoOn();
    when(()=>window.__obs&&window.__obs.openUniverse,()=>window.__obs.openUniverse(k==='fly'?'flight':'tour'))}}))}
 const sp=document.getElementById('owlSplash');if(sp)wire(sp,false);
