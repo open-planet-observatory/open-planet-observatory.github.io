@@ -23,6 +23,46 @@
   let host = null, timer = 0, flt = 'all', last = '';
   const grp = s => s[7] || 'Other services';
   const dot = c => `<i class="ns-dot ns-${c}" aria-hidden="true"></i>`;
+  /* ---------- Outages on a flat map (the maintainer, 17 Dec 2026) ----------
+     The same marks as the globe's outage layer (src/netout.js): a pulsing ring where an IODA detection was still running
+     when collected, a plain ring where it ended in the last 24 hours, a diamond where Cloudflare Radar confirmed an outage in
+     the last 7 days. Marks sit at the middle of each country; countries are not shaded, because neither source says how much
+     of a country was cut off. Tapping a mark shows its note and a button down to that country's lines in the lists below. */
+  function mapSec(NO, RO, IO) { if (!NO || !window.d3 || !(window.__obs || {}).countries) return '';
+    if (!IO && !RO.length) return '';
+    const n = NO.marks().length;
+    return `<section class="ns-g ns-mapsec"><h3>Outages on the map <span class="ns-n">${n ? n + (n === 1 ? ' country' : ' countries') : 'none to draw'}</span></h3>
+      ${n ? `<p class="small muted">Each mark sits at the middle of the country; it does not show where in the country the outage was, or how much of it was cut off. Hover or tap a mark for its note.</p>
+      <div class="ns-map"><svg role="img" aria-label="World map of the countries with a measured internet outage"></svg><div class="ns-maptip" hidden></div></div>
+      <div class="ns-mapkey"><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><circle r="9" class="k-pulse"/><circle r="3.9" class="k-dot"/></svg>IODA detection still running when collected</span><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><circle r="4.9" class="k-ring"/></svg>IODA detection that ended (last 24 hours)</span><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0,-10.5L10.5,0L0,10.5L-10.5,0Z" class="k-dia"/></svg>Outage Cloudflare confirmed (last 7 days)</span></div>`
+      : `<p class="small muted">${IO && !NO.fresh() ? 'The detection list is too old to draw, and Cloudflare lists no outage that names a country.' : 'No country has a detected or confirmed outage in these lists right now.'}</p>`}</section>`; }
+  function drawMap(h) { const box = h.querySelector('.ns-map'), NO = window.OwlNetOut, d3 = window.d3, O = window.__obs; if (!box || !NO || !d3 || !O || !O.countries) return;
+    const W = box.clientWidth && box.clientWidth < 600 ? 560 : 960, H = W / 2, pr = d3.geoNaturalEarth1().fitExtent([[4, 4], [W - 4, H - 4]], { type: 'Sphere' }), pa = d3.geoPath(pr);
+    const svg = d3.select(box).select('svg').attr('viewBox', `0 0 ${W} ${H}`);
+    svg.append('path').datum({ type: 'Sphere' }).attr('class', 'nm-sea').attr('d', pa);
+    svg.append('path').datum(d3.geoGraticule10()).attr('class', 'nm-grat').attr('d', pa);
+    svg.append('g').selectAll('path').data(O.countries).join('path').attr('class', 'nm-land').attr('d', pa);
+    const tip = box.querySelector('.ns-maptip'); let pinned = null;
+    const below = W < 960; if (below) { tip.classList.add('below'); box.after(tip); } /* a phone's map is too small to float a note over */
+    const rowOf = k => h.querySelector(`.inc[data-cc~="${k.code}"]`);
+    function show(k, el) { const r = box.getBoundingClientRect(), m = el.getBoundingClientRect();
+      tip.innerHTML = NO.tipHtml(k) + (rowOf(k) ? '<br><button type="button" class="btn ns-go">See it in the list ↓</button>' : '');
+      tip.hidden = false; if (below) { tip.style.left = tip.style.top = ''; } else { const x = m.left - r.left + m.width / 2, y = m.top - r.top + m.height / 2, tw = tip.offsetWidth, th = tip.offsetHeight;
+      /* beside the mark when it fits, otherwise above or below it, never on top of it (on a phone it rarely fits beside) */
+      let L, T; if (x + 16 + tw <= r.width - 4) { L = x + 16; T = y - 12; } else if (x - 16 - tw >= 4) { L = x - 16 - tw; T = y - 12; }
+      else { L = x - tw / 2; T = y + 16 + th <= r.height - 4 ? y + 16 : y - 16 - th; }
+      tip.style.left = Math.max(4, Math.min(r.width - tw - 4, L)) + 'px'; tip.style.top = Math.max(4, Math.min(r.height - th - 4, T)) + 'px'; }
+      const go = tip.querySelector('.ns-go'); if (go) go.onclick = () => { const row = rowOf(k); if (!row) return; row.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+        h.querySelectorAll('.inc.ns-flash').forEach(x => x.classList.remove('ns-flash')); h.querySelectorAll(`.inc[data-cc~="${k.code}"]`).forEach(x => x.classList.add('ns-flash')); tip.hidden = true; pinned = null; }; }
+    const sel = svg.append('g').selectAll('g.no').data(NO.marks(), k => k.code).join('g').attr('class', 'no').attr('tabindex', 0).attr('role', 'button').attr('aria-label', k => k.name)
+      .attr('transform', k => { const p = pr([k.lon, k.lat]); return p ? `translate(${p[0]},${p[1]})` : null; });
+    NO.mark2d(sel);
+    sel.on('pointerenter', function (e, k) { if (!pinned) show(k, this); })
+      .on('pointerleave', e => { if (!pinned && !tip.contains(e.relatedTarget)) tip.hidden = true; })
+      .on('click', function (e, k) { e.stopPropagation(); pinned = k; show(k, this); })
+      .on('keydown', function (e, k) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pinned = k; show(k, this); } });
+    tip.addEventListener('pointerleave', e => { if (!pinned && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('g.no'))) tip.hidden = true; });
+    svg.on('click', () => { pinned = null; tip.hidden = true; }); }
   function draw(force) { if (!host || !host.isConnected) { clearInterval(timer); host = null; return; }
     const D = window.DIS || {}, S = D.services || [], E = D.errors || [];
     const sig = (D.asOf || '') + '|' + S.length + '|' + flt + '|' + ((D.radar || {}).asOf || '') + '|' + ((D.ioda || {}).asOf || '') + '|' + ((D.radarTrends || {}).asOf || ''); if (!force && sig === last) return; last = sig; /* redraw only when the data or the filter changed, so reading is not interrupted */
@@ -48,8 +88,9 @@
       ${S.length ? `<section class="ns-g"><h3>${dot('bad')}Reporting a problem <span class="ns-n">${nB}</span></h3>${nB ? groups.map(badBlock).join('') : `<p class="ns-clear">No problem is reported${flt === 'all' ? ' by any status page that was read' : ' in this group'}.</p>`}</section>
       ${noteRows.length ? `<section class="ns-g"><h3>${dot('off')}Advisories and maintenance <span class="ns-n">${noteRows.length}</span></h3><p class="small muted">Items a company posts on its status page that it words as an advisory, a notice or planned maintenance. They are not counted as problems.</p><div class="sg-list">${noteRows.join('')}</div></section>` : ''}
       <section class="ns-g"><h3>${dot('ok')}Reporting no problem <span class="ns-n">${nOK}</span></h3>${nOK ? groups.map(okBlock).join('') : '<p class="small muted">None in this group.</p>'}</section>` : ''}
-      ${RO.length ? `<section class="ns-g"><h3>Measured outages, last 7 days <span class="ns-n">${RO.length}</span></h3><p class="small muted">Outages Cloudflare has confirmed from its own traffic measurements and listed in its Radar Outage Center, in Cloudflare's words. These are independent of the companies' own reports above.</p><div class="sg-list">${RO.map(o => `<div class="inc ${o[4] ? '' : 'red'}"><b>${esc([o[0], o[1]].filter(Boolean).join(' · ') || 'Location not given')}${o[2] ? ' <span class="ns-n">' + esc(o[2].replace(/_/g, ' ').toLowerCase()) + '</span>' : ''}</b><span class="meta">${esc(o[3] ? o[3] + ' UTC' : '')}${o[4] ? ' to ' + esc(o[4]) + ' UTC' : o[3] ? ' · no end time given' : ''}${o[6] ? ` · <a href="${esc(o[6])}" target="_blank" rel="noopener">source ↗</a>` : ''}</span>${o[7] ? `<span class="body">${esc(o[7])}</span>` : ''}${o[5] ? `<span class="body">${esc(o[5])}</span>` : ''}</div>`).join('')}</div>${window.owlSrc ? window.owlSrc('radar', { t: (D.radar || {}).asOf }) : ''}</section>` : ''}
-      ${IO ? `<section class="ns-g"><h3>Detected outages by country, last 24 hours <span class="ns-n">${IOE.length}</span></h3>${NO.fresh() ? `<p class="small muted">Automated detections by IODA at Georgia Tech, which watches routing, probing and traffic signals for every country. A line here means one signal dropped; it is not a confirmed outage, and small places trigger more often. Also on the globe: People &amp; systems &gt; Internet outages by country.</p><div class="sg-list">${IOE.map(e => `<div class="inc ${e[5] ? 'yellow' : ''}"><b>${esc(e[1])} <span class="ns-n">${e[5] ? 'still running when collected' : 'ended'}</span></b><span class="meta">${esc(NO.sig(e[4]))} · from ${esc(NO.fmtT(e[2]))} · ${esc(NO.len(e[3]))}${e[5] ? ' so far' : ''} · <a href="https://ioda.inetintel.cc.gatech.edu/country/${esc(e[0])}" target="_blank" rel="noopener">IODA ↗</a></span></div>`).join('') || '<p class="small">IODA lists no country-level outage in the last 24 hours.</p>'}</div>` : `<p class="small muted">The last list is from ${esc(NO.fmtT(IO.asOf))}, more than ${NO.staleHours} hours ago, so it is not shown.</p>`}${window.owlSrc ? window.owlSrc('ioda', { t: IO.asOf, b: 'Automated detections; not every one is a real outage, and local or mobile-only outages can be missed.' }) : ''}</section>` : ''}
+      ${mapSec(NO, RO, IO)}
+      ${RO.length ? `<section class="ns-g"><h3>Measured outages, last 7 days <span class="ns-n">${RO.length}</span></h3><p class="small muted">Outages Cloudflare has confirmed from its own traffic measurements and listed in its Radar Outage Center, in Cloudflare's words. These are independent of the companies' own reports above.</p><div class="sg-list">${RO.map(o => `<div class="inc ${o[4] ? '' : 'red'}" data-cc="${esc((Array.isArray(o[8]) ? o[8] : []).join(' '))}"><b>${esc([o[0], o[1]].filter(Boolean).join(' · ') || 'Location not given')}${o[2] ? ' <span class="ns-n">' + esc(o[2].replace(/_/g, ' ').toLowerCase()) + '</span>' : ''}</b><span class="meta">${esc(o[3] ? o[3] + ' UTC' : '')}${o[4] ? ' to ' + esc(o[4]) + ' UTC' : o[3] ? ' · no end time given' : ''}${o[6] ? ` · <a href="${esc(o[6])}" target="_blank" rel="noopener">source ↗</a>` : ''}</span>${o[7] ? `<span class="body">${esc(o[7])}</span>` : ''}${o[5] ? `<span class="body">${esc(o[5])}</span>` : ''}</div>`).join('')}</div>${window.owlSrc ? window.owlSrc('radar', { t: (D.radar || {}).asOf }) : ''}</section>` : ''}
+      ${IO ? `<section class="ns-g"><h3>Detected outages by country, last 24 hours <span class="ns-n">${IOE.length}</span></h3>${NO.fresh() ? `<p class="small muted">Automated detections by IODA at Georgia Tech, which watches routing, probing and traffic signals for every country. A line here means one signal dropped; it is not a confirmed outage, and small places trigger more often. Also on the globe: People &amp; systems &gt; Internet outages by country.</p><div class="sg-list">${IOE.map(e => `<div class="inc ${e[5] ? 'yellow' : ''}" data-cc="${esc(e[0])}"><b>${esc(e[1])} <span class="ns-n">${e[5] ? 'still running when collected' : 'ended'}</span></b><span class="meta">${esc(NO.sig(e[4]))} · from ${esc(NO.fmtT(e[2]))} · ${esc(NO.len(e[3]))}${e[5] ? ' so far' : ''} · <a href="https://ioda.inetintel.cc.gatech.edu/country/${esc(e[0])}" target="_blank" rel="noopener">IODA ↗</a></span></div>`).join('') || '<p class="small">IODA lists no country-level outage in the last 24 hours.</p>'}</div>` : `<p class="small muted">The last list is from ${esc(NO.fmtT(IO.asOf))}, more than ${NO.staleHours} hours ago, so it is not shown.</p>`}${window.owlSrc ? window.owlSrc('ioda', { t: IO.asOf, b: 'Automated detections; not every one is a real outage, and local or mobile-only outages can be missed.' }) : ''}</section>` : ''}
       ${window.OwlNetTrends ? window.OwlNetTrends.html() : ''}
       ${notRead.length ? `<section class="ns-g"><h3>${dot('off')}Not read this time <span class="ns-n">${notRead.length}</span></h3><p class="small">${esc(notRead.join(' · '))}</p><p class="small muted">Their pages did not answer or changed format. Nothing is assumed about them, and an older answer is never shown as current.</p></section>` : ''}
       <section class="ns-g ns-how small"><h3>How to read this</h3>
@@ -60,6 +101,7 @@
       </section>
       ${window.owlSrc ? window.owlSrc('status', { t: D.asOf, b: 'Self-reported, often late; a clean page is not proof of no fault.' }) : ''}
     </div></div>`;
+    try { drawMap(host); } catch (e) { console.warn('netstatus map', e); }
     host.querySelectorAll('.ns-chip').forEach(b => b.onclick = () => { flt = b.dataset.f; draw(true); });
     if (window.OwlNetTrends) window.OwlNetTrends.wire(host);
     const sc2 = host.querySelector('.pg-gen'); if (sc2 && keep) sc2.scrollTop = keep; }
@@ -105,5 +147,12 @@
 .ns-banner{margin:0 0 14px;border:1px solid rgb(224 160 48 / .5);border-radius:16px;background:linear-gradient(135deg,rgb(224 160 48 / .12),rgb(10 14 22 / .5));padding:12px 44px 12px 16px;position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}.ns-banner[hidden]{display:none}
 .ns-banner .nb-t{display:flex;flex-direction:column;gap:2px;min-width:220px}.ns-banner .nb-t span{font-size:.76rem;color:var(--ink-3)}.ns-banner ul{margin:0;padding:0 0 0 18px;flex:1 1 320px;font-size:.86rem;line-height:1.5}.ns-banner .nb-more{font-size:.78rem;color:var(--ink-3)}
 .ns-banner .nb-x{position:absolute;top:8px;right:10px;border:0;background:transparent;color:var(--ink-2);font-size:1.2rem;cursor:pointer;line-height:1}
+.ns-map{position:relative;margin:8px 0 6px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgb(10 14 22 / .35)}.ns-map>svg{display:block;width:100%;height:auto}
+.ns-map .nm-sea{fill:rgb(20 32 52 / .55)}.ns-map .nm-grat{fill:none;stroke:rgb(255 255 255 / .06);stroke-width:.6}.ns-map .nm-land{fill:rgb(150 165 185 / .28);stroke:rgb(10 14 22 / .7);stroke-width:.5}
+.ns-map g.no{cursor:pointer;outline:none}.ns-map g.no:focus-visible .no-hit{stroke:#fff3e0;stroke-width:1.5}
+.ns-maptip{position:absolute;z-index:2;max-width:280px;padding:7px 10px;border-radius:8px;font-size:.76rem;line-height:1.4;background:rgb(10 14 22 / .94);color:#fff3e0;border:1px solid rgb(255 179 71 / .45)}.ns-maptip .ns-go{margin-top:6px;font-size:.76rem}.ns-maptip.below{position:static;max-width:none;margin:0 0 8px;font-size:.82rem}
+.ns-mapkey{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.78rem;color:var(--ink-2)}.ns-mapkey span{display:inline-flex;align-items:center;gap:6px}.ns-mapkey svg{width:20px;height:20px;flex:none}
+.ns-mapkey .k-pulse{fill:none;stroke:rgba(255,179,71,.45);stroke-width:2}.ns-mapkey .k-dot{fill:rgba(255,179,71,.95)}.ns-mapkey .k-ring{fill:none;stroke:rgba(255,179,71,.75);stroke-width:1.6}.ns-mapkey .k-dia{fill:none;stroke:rgba(255,236,200,.95);stroke-width:1.6}
+.ns-page .inc.ns-flash{outline:2px solid #ffb347;outline-offset:2px;transition:outline-color 2s}
 .ns-clear{font-weight:600}.ns-how p{line-height:1.6;max-width:78ch}`; document.head.appendChild(st);
 })();

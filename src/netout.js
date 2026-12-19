@@ -25,11 +25,13 @@ function centres(){if(CEN)return CEN;CEN={};const d3=window.d3,F=O.countries||[]
 // confirmed and described; they get a diamond around the country's mark. Entries that name only a network have no place to draw.
 const RADAR_STALE_H=3;
 const radar=()=>{const R=(window.DIS||{}).radar;if(!R||!Array.isArray(R.outages)||!R.asOf||(Date.now()-Date.parse(R.asOf))/36e5>RADAR_STALE_H)return[];return R.outages.filter(o=>Array.isArray(o[8])&&o[8].length)};
+/* the note shown for a country's mark: the same words on the globe, the 2D map and the status page map */
+function tipHtml(k){return `<b>${esc(k.name)}</b><br>${k.rad.slice(0,2).map(o=>`Cloudflare Radar: ${esc([o[2].replace(/_/g,' ').toLowerCase(),o[7]].filter(Boolean).join(' · ')||'outage')}. From ${esc(o[3])} UTC${o[4]?' to '+esc(o[4])+' UTC':', no end time given'}.<br>`).join('')}${k.ev.slice(0,3).map(e=>`${e[5]?'Still running when collected':'Ended'}: ${esc(SIG(e[4]))}. From ${esc(fmtT(e[2]))}, ${esc(len(e[3]))}${e[5]?' so far':''}.`).join('<br>')}${k.ev.length?'<br><span style="opacity:.75">Automated detection by IODA, not a confirmed outage.</span>':''}`}
 function marks(){const I=data(),C=centres(),by=new Map();
  if(I&&fresh())for(const e of I.events){const k=C[e[0]];if(!k)continue;const m=by.get(e[0])||{code:e[0],name:e[1],lon:k[0],lat:k[1],on:0,ev:[],rad:[]};m.on=m.on||e[5];m.ev.push(e);by.set(e[0],m)}
  for(const o of radar())for(const code of o[8]){const k=C[code];if(!k)continue;const m=by.get(code)||{code,name:(o[8].length===1&&o[0])||A2[code]||code,lon:k[0],lat:k[1],on:0,ev:[],rad:[]};m.rad.push(o);by.set(code,m)}
  return[...by.values()]}
-O.addLayer({id:'netout',name:'Internet outages by country (measured)',color:'--c-netout',shape:'circle',count:'3D only',on:false,group:'People & systems'});
+const G2=O.addLayer({id:'netout',name:'Internet outages by country (measured)',color:'--c-netout',shape:'circle',count:'',on:false,group:'People & systems'});
 html.style.setProperty('--c-netout','#ffb347');
 const chip=()=>document.getElementById('chip-netout');{const b=chip();if(b)b.title='Countries where IODA (Georgia Tech) detected an internet outage in the last 24 hours. Automated detections, not confirmed outages. A pulsing ring was still running when collected.'}
 const isOn=()=>{const c=chip();return !!c&&c.getAttribute('aria-pressed')==='true'};
@@ -61,7 +63,7 @@ function layer(viewer,C){const scene=viewer.scene,host=viewer.container,cv=docum
    else{ctx.strokeStyle=`rgba(${col},.6)`;ctx.lineWidth=1.5*dpr;ctx.beginPath();ctx.arc(x,y,r*.7,0,6.3);ctx.stroke()}
    S.push([x/dpr,y/dpr,k])}
   if(mx>=0){let best=null,bd=324;for(const s of S){const d=(s[0]-mx)**2+(s[1]-my)**2;if(d<bd){bd=d;best=s}}
-   if(best){const k=best[2];tip.innerHTML=`<b>${esc(k.name)}</b><br>${k.rad.slice(0,2).map(o=>`Cloudflare Radar: ${esc([o[2].replace(/_/g,' ').toLowerCase(),o[7]].filter(Boolean).join(' · ')||'outage')}. From ${esc(o[3])} UTC${o[4]?' to '+esc(o[4])+' UTC':', no end time given'}.<br>`).join('')}${k.ev.slice(0,3).map(e=>`${e[5]?'Still running when collected':'Ended'}: ${esc(SIG(e[4]))}. From ${esc(fmtT(e[2]))}, ${esc(len(e[3]))}${e[5]?' so far':''}.`).join('<br>')}${k.ev.length?'<br><span style="opacity:.75">Automated detection by IODA, not a confirmed outage.</span>':''}`;
+   if(best){const k=best[2];tip.innerHTML=tipHtml(k);
     tip.style.left=Math.max(4,Math.min(cv.clientWidth-270,best[0]+14))+'px';tip.style.top=Math.max(4,best[1]-10)+'px';tip.hidden=false}else tip.hidden=true}else tip.hidden=true}
  scene.postRender.addEventListener(()=>{try{draw()}catch(e){/* never stop the globe's render loop */}});
  host.addEventListener('pointermove',e=>{if(!on)return;const r=host.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});host.addEventListener('pointerleave',()=>{mx=my=-1});
@@ -70,11 +72,36 @@ function sync(){const g=window.__obs3d,C=window.Cesium;const on=isOn();
  let lg=document.getElementById('lg-netout');const c=chip();if(on&&!lg&&c){lg=document.createElement('div');lg.id='lg-netout';lg.className='wx-legend fc-legend';c.after(lg)}
  if(lg){lg.hidden=!on;if(on)lg.innerHTML=legend()}
  const ct=c&&c.querySelector('.ct');if(ct&&on){const n=marks().length;ct.textContent=n?n+' shown':'none now'}
+ if(on){try{build2d()}catch(e){console.warn('netout 2d',e)}}
  if(!g||!C){if(on)setTimeout(sync,800);return}
  if(!on){if(L)L.set(false);return}
  if(!L)L=layer(g.viewer,C);L.set(true)}
 new MutationObserver(ms=>{if(ms.some(x=>x.target.id==='chip-netout'))sync()}).observe(document.body,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
 setInterval(()=>{if(isOn())sync()},12e4);
-window.OwlNetOut={data,fresh,marks,sig:SIG,len,fmtT,stats:()=>L&&L.stats(),staleHours:STALE_H};
+
+// ----- 2D map (the maintainer, 17 Dec 2026: the outages on a flat map too). The same marks as on the globe, in the map's
+// SVG: a pulsing ring for an IODA detection still running when collected, a plain ring for one that ended, a diamond for an
+// outage Cloudflare confirmed. Each mark sits at the middle of the country; it does not say where in the country it was.
+const reduce2=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const DIA='M0,-10.5L10.5,0L0,10.5L-10.5,0Z';
+function mark2d(sel){/* sel: a d3 selection of <g> joined to marks() */
+ sel.selectAll('*').remove();
+ sel.filter(k=>k.rad.length).append('path').attr('class','no-dia').attr('d',DIA);
+ sel.filter(k=>k.ev.length&&k.on&&!reduce2).append('circle').attr('class','no-pulse').attr('r',7);
+ sel.filter(k=>k.ev.length&&k.on).append('circle').attr('class','no-dot').attr('r',3.9);
+ sel.filter(k=>k.ev.length&&!k.on).append('circle').attr('class','no-ring').attr('r',4.9);
+ sel.filter(k=>!k.ev.length).append('circle').attr('class','no-dot sm').attr('r',2.2);
+ sel.append('circle').attr('class','no-hit').attr('r',12)}
+let M2=[],sel2=null;
+function build2d(){if(!G2||!window.d3)return;M2=marks();
+ sel2=G2.selectAll('g.no').data(M2,k=>k.code).join('g').attr('class','no');mark2d(sel2);
+ if(O.bindTip)O.bindTip(sel2,tipHtml);if(O.place)O.place(sel2,k=>[k.lon,k.lat])}
+if(O.onRender)O.onRender(()=>{if(sel2&&O.place)O.place(sel2,k=>[k.lon,k.lat])});
+{const st=document.createElement('style');st.textContent=`g.no .no-dia{fill:none;stroke:rgba(255,236,200,.95);stroke-width:1.6}
+g.no .no-dot{fill:rgba(255,179,71,.95)}g.no .no-dot.sm{fill:rgba(255,236,200,.95)}g.no .no-ring{fill:none;stroke:rgba(255,179,71,.75);stroke-width:1.6}
+g.no .no-pulse{fill:none;stroke:rgba(255,179,71,.8);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:noPulse 1.6s ease-out infinite}
+g.no .no-hit{fill:transparent;stroke:none}
+@keyframes noPulse{from{transform:scale(.8);opacity:.85}to{transform:scale(2.7);opacity:0}}`;document.head.appendChild(st)}
+window.OwlNetOut={data,fresh,marks,tipHtml,mark2d,sig:SIG,len,fmtT,stats:()=>L&&L.stats(),staleHours:STALE_H};
 if(isOn())sync();
 })();
