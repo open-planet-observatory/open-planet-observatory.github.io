@@ -21,6 +21,9 @@ function centres(){if(CEN)return CEN;CEN={};const d3=window.d3,F=O.countries||[]
   /* a country in several pieces: use its largest piece, so the ring sits on the mainland */
   if(g.type==='MultiPolygon'){let best=null,ba=-1;for(const co of g.coordinates){const p={type:'Polygon',coordinates:co},a=d3.geoArea(p);if(a>ba){ba=a;best=p}}g=best}
   const k=d3.geoCentroid(g);if(isFinite(k[0])&&isFinite(k[1]))CEN[c]=k}return CEN}
+/* the outline of a country by its two-letter code, for the status page map's shading (19 Dec 2026); null for places too small
+   to have a shape in the site's country set */
+let SHP=null;function shape(code){if(!SHP){SHP=new Map((O.countries||[]).map(f=>[f.properties&&f.properties.name,f]))}const f=SHP.get(A2[code]);return f&&f.geometry?f:null}
 // Cloudflare Radar's Outage Center entries that name a country (disruptions.radar, 7 days). These are outages Cloudflare has
 // confirmed and described; they get a diamond around the country's mark. Entries that name only a network have no place to draw.
 const RADAR_STALE_H=3;
@@ -102,6 +105,6 @@ g.no .no-dot{fill:rgba(255,179,71,.95)}g.no .no-dot.sm{fill:rgba(255,236,200,.95
 g.no .no-pulse{fill:none;stroke:rgba(255,179,71,.8);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:noPulse 1.6s ease-out infinite}
 g.no .no-hit{fill:transparent;stroke:none}
 @keyframes noPulse{from{transform:scale(.8);opacity:.85}to{transform:scale(2.7);opacity:0}}`;document.head.appendChild(st)}
-window.OwlNetOut={data,fresh,marks,tipHtml,mark2d,sig:SIG,len,fmtT,stats:()=>L&&L.stats(),staleHours:STALE_H};
+window.OwlNetOut={data,fresh,marks,tipHtml,mark2d,shape,sig:SIG,len,fmtT,stats:()=>L&&L.stats(),staleHours:STALE_H};
 if(isOn())sync();
 })();

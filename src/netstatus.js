@@ -26,15 +26,22 @@
   /* ---------- Outages on a flat map (the maintainer, 17 Dec 2026) ----------
      The same marks as the globe's outage layer (src/netout.js): a pulsing ring where an IODA detection was still running
      when collected, a plain ring where it ended in the last 24 hours, a diamond where Cloudflare Radar confirmed an outage in
-     the last 7 days. Marks sit at the middle of each country; countries are not shaded, because neither source says how much
-     of a country was cut off. Tapping a mark shows its note and a button down to that country's lines in the lists below. */
+     the last 7 days. Marks sit at the middle of each country. Tapping a mark shows its note and a button down to that country's lines in the
+     lists below.
+     Regions (the maintainer, 19 Dec 2026): the map moved to the top of the page, and each country with a mark is now also
+     hatched, so the places to look at stand out. This reverses the 17 Dec choice not to shade, on three conditions that keep
+     it honest: the hatching is the WHOLE country, and the page says so (neither source says where in a country an outage
+     was, or how much of it was cut off); it is hatching, not a solid fill; and its three looks only repeat the three marks
+     (still running, ended, confirmed by Cloudflare). Nothing is darker for "worse": the site ranks no outage. A country
+     with both a Cloudflare entry and an IODA detection takes the Cloudflare look, since that one is confirmed. */
   function mapSec(NO, RO, IO) { if (!NO || !window.d3 || !(window.__obs || {}).countries) return '';
     if (!IO && !RO.length) return '';
     const n = NO.marks().length;
     return `<section class="ns-g ns-mapsec"><h3>Outages on the map <span class="ns-n">${n ? n + (n === 1 ? ' country' : ' countries') : 'none to draw'}</span></h3>
-      ${n ? `<p class="small muted">Each mark sits at the middle of the country; it does not show where in the country the outage was, or how much of it was cut off. Hover or tap a mark for its note.</p>
+      ${n ? `<p class="small muted">A hatched country is one where an outage was detected or confirmed. The hatching covers the whole country because neither source says where in it the outage was, or how much of it was cut off; each mark sits at the country's middle. Hover or tap a country or its mark for the note.</p>
       <div class="ns-map"><svg role="img" aria-label="World map of the countries with a measured internet outage"></svg><div class="ns-maptip" hidden></div></div>
-      <div class="ns-mapkey"><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><circle r="9" class="k-pulse"/><circle r="3.9" class="k-dot"/></svg>IODA detection still running when collected</span><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><circle r="4.9" class="k-ring"/></svg>IODA detection that ended (last 24 hours)</span><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0,-10.5L10.5,0L0,10.5L-10.5,0Z" class="k-dia"/></svg>Outage Cloudflare confirmed (last 7 days)</span></div>`
+      <div class="ns-mapkey"><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><circle r="9" class="k-pulse"/><circle r="3.9" class="k-dot"/></svg>IODA detection still running when collected</span><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><circle r="4.9" class="k-ring"/></svg>IODA detection that ended (last 24 hours)</span><span><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0,-10.5L10.5,0L0,10.5L-10.5,0Z" class="k-dia"/></svg>Outage Cloudflare confirmed (last 7 days)</span></div>
+      <div class="ns-mapkey ns-regkey"><span><i class="k-reg k-on" aria-hidden="true"></i>Country with a detection still running</span><span><i class="k-reg k-off" aria-hidden="true"></i>Country with a detection that ended</span><span><i class="k-reg k-rad" aria-hidden="true"></i>Country with a confirmed outage</span><span class="k-note">Hatching marks the country, not the area affected.</span></div>`
       : `<p class="small muted">${IO && !NO.fresh() ? 'The detection list is too old to draw, and Cloudflare lists no outage that names a country.' : 'No country has a detected or confirmed outage in these lists right now.'}</p>`}</section>`; }
   function drawMap(h) { const box = h.querySelector('.ns-map'), NO = window.OwlNetOut, d3 = window.d3, O = window.__obs; if (!box || !NO || !d3 || !O || !O.countries) return;
     const W = box.clientWidth && box.clientWidth < 600 ? 560 : 960, H = W / 2, pr = d3.geoNaturalEarth1().fitExtent([[4, 4], [W - 4, H - 4]], { type: 'Sphere' }), pa = d3.geoPath(pr);
@@ -42,6 +49,14 @@
     svg.append('path').datum({ type: 'Sphere' }).attr('class', 'nm-sea').attr('d', pa);
     svg.append('path').datum(d3.geoGraticule10()).attr('class', 'nm-grat').attr('d', pa);
     svg.append('g').selectAll('path').data(O.countries).join('path').attr('class', 'nm-land').attr('d', pa);
+    /* regions: the whole country hatched, in the look of its mark (see the note above mapSec) */
+    const uid = 'nr' + Math.random().toString(36).slice(2, 7), defs = svg.append('defs'), lookOf = k => k.rad.length ? 'rad' : k.on ? 'on' : 'off';
+    const pat = (id, size, draw) => { const p = defs.append('pattern').attr('id', uid + id).attr('patternUnits', 'userSpaceOnUse').attr('width', size).attr('height', size).attr('patternTransform', 'rotate(45)'); draw(p); };
+    pat('on', 5, p => { p.append('rect').attr('width', 5).attr('height', 5).attr('fill', 'rgba(255,179,71,.16)'); p.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 5).attr('stroke', 'rgba(255,179,71,.95)').attr('stroke-width', 2); });
+    pat('off', 7, p => { p.append('rect').attr('width', 7).attr('height', 7).attr('fill', 'rgba(255,179,71,.07)'); p.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 7).attr('stroke', 'rgba(255,179,71,.6)').attr('stroke-width', 1); });
+    pat('rad', 6, p => { p.append('rect').attr('width', 6).attr('height', 6).attr('fill', 'rgba(255,236,200,.14)'); p.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 6).attr('stroke', 'rgba(255,236,200,.95)').attr('stroke-width', 1.6); p.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 6).attr('y2', 0).attr('stroke', 'rgba(255,236,200,.95)').attr('stroke-width', 1.6); });
+    const regs = svg.append('g').attr('class', 'nm-regs').selectAll('path').data(NO.marks().filter(k => NO.shape && NO.shape(k.code)), k => k.code).join('path')
+      .attr('class', k => 'nm-reg nr-' + lookOf(k)).attr('data-cc', k => k.code).attr('d', k => pa(NO.shape(k.code))).attr('fill', k => `url(#${uid}${lookOf(k)})`);
     const tip = box.querySelector('.ns-maptip'); let pinned = null;
     const below = W < 960; if (below) { tip.classList.add('below'); box.after(tip); } /* a phone's map is too small to float a note over */
     const rowOf = k => h.querySelector(`.inc[data-cc~="${k.code}"]`);
@@ -61,7 +76,12 @@
       .on('pointerleave', e => { if (!pinned && !tip.contains(e.relatedTarget)) tip.hidden = true; })
       .on('click', function (e, k) { e.stopPropagation(); pinned = k; show(k, this); })
       .on('keydown', function (e, k) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pinned = k; show(k, this); } });
-    tip.addEventListener('pointerleave', e => { if (!pinned && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('g.no'))) tip.hidden = true; });
+    /* a hatched country answers like its mark: the note is placed by the mark, so it never covers it */
+    const markEl = k => sel.filter(m => m.code === k.code).node();
+    regs.on('pointerenter', (e, k) => { if (!pinned && e.pointerType === 'mouse') show(k, markEl(k)); })
+      .on('pointerleave', e => { if (!pinned && !tip.contains(e.relatedTarget) && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('g.no,.nm-reg'))) tip.hidden = true; })
+      .on('click', (e, k) => { e.stopPropagation(); pinned = k; show(k, markEl(k)); });
+    tip.addEventListener('pointerleave', e => { if (!pinned && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('g.no,.nm-reg'))) tip.hidden = true; });
     svg.on('click', () => { pinned = null; tip.hidden = true; }); }
   function draw(force) { if (!host || !host.isConnected) { clearInterval(timer); host = null; return; }
     const D = window.DIS || {}, S = D.services || [], E = D.errors || [];
@@ -82,13 +102,13 @@
     const nB = B.filter(s => show(grp(s))).length, nOK = OK.filter(s => show(grp(s))).length;
     const chip = (k, label, b, n) => `<button type="button" class="ns-chip" data-f="${esc(k)}" aria-pressed="${flt === k}">${b ? dot(b > 0 ? 'bad' : 'ok') : dot('ok')}${esc(label)} <span class="ns-n">${b ? b + ' of ' + n : n}</span></button>`;
     host.innerHTML = `<div class="pg-gen"><div class="ns-page">
+      ${mapSec(NO, RO, IO)}
       <p class="lead">What ${S.length || 'the'} large networks, cloud platforms and online services say about themselves right now. Problems come first: an open incident, or a part a company marks as not fully working. Below them is every service that reports no problem. Each line is the company's own wording and links to its status page.</p>
       ${S.length ? `<div class="ns-sum"><span class="${B.length ? 'ns-bad' : ''}"><b>${B.length}</b> reporting a problem</span>${NT.length ? `<span><b>${NT.length}</b> with advisories or maintenance</span>` : ''}<span><b>${OK.length}</b> reporting no problem</span>${notRead.length ? `<span><b>${notRead.length}</b> not read</span>` : ''}<span class="ns-t">${D.asOf ? 'Collected ' + esc(when(D.asOf)) + ' · read again about every 10 minutes' : ''}</span></div>
       <div class="ns-chips" role="group" aria-label="Kind of service">${chip('all', 'All', B.length, S.length)}${groups.map(g => chip(g, g, B.filter(s => grp(s) === g).length, S.filter(s => grp(s) === g).length)).join('')}</div>` : '<p>The status pages have not loaded. Nothing is shown in their place; try again in a moment.</p>'}
       ${S.length ? `<section class="ns-g"><h3>${dot('bad')}Reporting a problem <span class="ns-n">${nB}</span></h3>${nB ? groups.map(badBlock).join('') : `<p class="ns-clear">No problem is reported${flt === 'all' ? ' by any status page that was read' : ' in this group'}.</p>`}</section>
       ${noteRows.length ? `<section class="ns-g"><h3>${dot('off')}Advisories and maintenance <span class="ns-n">${noteRows.length}</span></h3><p class="small muted">Items a company posts on its status page that it words as an advisory, a notice or planned maintenance. They are not counted as problems.</p><div class="sg-list">${noteRows.join('')}</div></section>` : ''}
       <section class="ns-g"><h3>${dot('ok')}Reporting no problem <span class="ns-n">${nOK}</span></h3>${nOK ? groups.map(okBlock).join('') : '<p class="small muted">None in this group.</p>'}</section>` : ''}
-      ${mapSec(NO, RO, IO)}
       ${RO.length ? `<section class="ns-g"><h3>Measured outages, last 7 days <span class="ns-n">${RO.length}</span></h3><p class="small muted">Outages Cloudflare has confirmed from its own traffic measurements and listed in its Radar Outage Center, in Cloudflare's words. These are independent of the companies' own reports above.</p><div class="sg-list">${RO.map(o => `<div class="inc ${o[4] ? '' : 'red'}" data-cc="${esc((Array.isArray(o[8]) ? o[8] : []).join(' '))}"><b>${esc([o[0], o[1]].filter(Boolean).join(' · ') || 'Location not given')}${o[2] ? ' <span class="ns-n">' + esc(o[2].replace(/_/g, ' ').toLowerCase()) + '</span>' : ''}</b><span class="meta">${esc(o[3] ? o[3] + ' UTC' : '')}${o[4] ? ' to ' + esc(o[4]) + ' UTC' : o[3] ? ' · no end time given' : ''}${o[6] ? ` · <a href="${esc(o[6])}" target="_blank" rel="noopener">source ↗</a>` : ''}</span>${o[7] ? `<span class="body">${esc(o[7])}</span>` : ''}${o[5] ? `<span class="body">${esc(o[5])}</span>` : ''}</div>`).join('')}</div>${window.owlSrc ? window.owlSrc('radar', { t: (D.radar || {}).asOf }) : ''}</section>` : ''}
       ${IO ? `<section class="ns-g"><h3>Detected outages by country, last 24 hours <span class="ns-n">${IOE.length}</span></h3>${NO.fresh() ? `<p class="small muted">Automated detections by IODA at Georgia Tech, which watches routing, probing and traffic signals for every country. A line here means one signal dropped; it is not a confirmed outage, and small places trigger more often. Also on the globe: People &amp; systems &gt; Internet outages by country.</p><div class="sg-list">${IOE.map(e => `<div class="inc ${e[5] ? 'yellow' : ''}" data-cc="${esc(e[0])}"><b>${esc(e[1])} <span class="ns-n">${e[5] ? 'still running when collected' : 'ended'}</span></b><span class="meta">${esc(NO.sig(e[4]))} · from ${esc(NO.fmtT(e[2]))} · ${esc(NO.len(e[3]))}${e[5] ? ' so far' : ''} · <a href="https://ioda.inetintel.cc.gatech.edu/country/${esc(e[0])}" target="_blank" rel="noopener">IODA ↗</a></span></div>`).join('') || '<p class="small">IODA lists no country-level outage in the last 24 hours.</p>'}</div>` : `<p class="small muted">The last list is from ${esc(NO.fmtT(IO.asOf))}, more than ${NO.staleHours} hours ago, so it is not shown.</p>`}${window.owlSrc ? window.owlSrc('ioda', { t: IO.asOf, b: 'Automated detections; not every one is a real outage, and local or mobile-only outages can be missed.' }) : ''}</section>` : ''}
       ${window.OwlNetTrends ? window.OwlNetTrends.html() : ''}
@@ -149,6 +169,12 @@
 .ns-banner .nb-x{position:absolute;top:8px;right:10px;border:0;background:transparent;color:var(--ink-2);font-size:1.2rem;cursor:pointer;line-height:1}
 .ns-map{position:relative;margin:8px 0 6px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgb(10 14 22 / .35)}.ns-map>svg{display:block;width:100%;height:auto}
 .ns-map .nm-sea{fill:rgb(20 32 52 / .55)}.ns-map .nm-grat{fill:none;stroke:rgb(255 255 255 / .06);stroke-width:.6}.ns-map .nm-land{fill:rgb(150 165 185 / .28);stroke:rgb(10 14 22 / .7);stroke-width:.5}
+.ns-map .nm-reg{stroke:rgba(255,179,71,.9);stroke-width:1;cursor:pointer}.ns-map .nm-reg.nr-off{stroke:rgba(255,179,71,.6);stroke-dasharray:3 2}.ns-map .nm-reg.nr-rad{stroke:rgba(255,236,200,.95);stroke-width:1.3}.ns-map .nm-reg:hover{stroke-width:2}
+.ns-regkey{margin-top:4px}.ns-regkey .k-reg{display:inline-block;width:22px;height:14px;flex:none;border-radius:3px;border:1px solid rgba(255,179,71,.9)}
+.ns-regkey .k-on{background:repeating-linear-gradient(45deg,rgba(255,179,71,.95) 0 2px,rgba(255,179,71,.16) 2px 5px)}
+.ns-regkey .k-off{border-style:dashed;border-color:rgba(255,179,71,.6);background:repeating-linear-gradient(45deg,rgba(255,179,71,.6) 0 1px,rgba(255,179,71,.07) 1px 7px)}
+.ns-regkey .k-rad{border-color:rgba(255,236,200,.95);background:repeating-linear-gradient(45deg,rgba(255,236,200,.95) 0 1.6px,transparent 1.6px 6px),repeating-linear-gradient(-45deg,rgba(255,236,200,.95) 0 1.6px,rgba(255,236,200,.14) 1.6px 6px)}
+.ns-regkey .k-note{font-style:italic}
 .ns-map g.no{cursor:pointer;outline:none}.ns-map g.no:focus-visible .no-hit{stroke:#fff3e0;stroke-width:1.5}
 .ns-maptip{position:absolute;z-index:2;max-width:280px;padding:7px 10px;border-radius:8px;font-size:.76rem;line-height:1.4;background:rgb(10 14 22 / .94);color:#fff3e0;border:1px solid rgb(255 179 71 / .45)}.ns-maptip .ns-go{margin-top:6px;font-size:.76rem}.ns-maptip.below{position:static;max-width:none;margin:0 0 8px;font-size:.82rem}
 .ns-mapkey{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.78rem;color:var(--ink-2)}.ns-mapkey span{display:inline-flex;align-items:center;gap:6px}.ns-mapkey svg{width:20px;height:20px;flex:none}
