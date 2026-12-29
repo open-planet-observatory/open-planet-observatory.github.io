@@ -2663,7 +2663,12 @@
       "HS-ESS1-2",
       "Construct an explanation of the Big Bang theory based on astronomical evidence of light spectra, motion of distant galaxies, and composition of matter in the universe."
      ]
-    ]
+    ],
+    "thanks": {
+     "text": "The round-trip question, and the worked case of a distance 40 million km shorter, were suggested by Strange by Degrees, a science publication. It publishes a printable worksheet on light travel time with an answer key, for high school and introductory college, 20 to 30 minutes.",
+     "label": "Strange by Degrees: Light travel time worksheet, Io and Voyager 1",
+     "url": "https://strangebydegrees.com/learn/light-travel-time-worksheet/"
+    }
    },
    "levels": {
     "k2": {
@@ -2897,7 +2902,7 @@
     },
     "g68": {
      "title": "From light-seconds to light-years",
-     "mins": 15,
+     "mins": 17,
      "steps": [
       {
        "say": "Light covers about 300,000 km per second. The Moon is about 1.3 light-seconds away. Notice how a unit of time becomes a unit of distance.",
@@ -2929,6 +2934,26 @@
       },
       {
        "say": "Voyager 1 today: about {voyager.au} AU from Earth, or {voyager.lh} light-hours. A command sent from Earth takes that long to arrive, and the reply takes just as long to come back.",
+       "live": "voyager",
+       "act": [
+        [
+         "universe",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "say": "Add the two trips together. A command sent now, answered at once, comes back in about {voyager.rt}: nearly two days of waiting. Now predict: Voyager 1 never turns round. Can it still get closer to Earth?",
+       "live": "voyager",
+       "act": [
+        [
+         "universe",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "say": "It can. Voyager 1 always moves away from the Sun, but Earth circles the Sun faster than Voyager travels. For part of each year Earth is heading Voyager's way and gains on it. Today the distance from Earth is {voyager.dir}, by about {voyager.kms} km every second.",
        "live": "voyager",
        "act": [
         [
@@ -3017,8 +3042,26 @@
        ]
       },
       {
+       "t": "tf",
+       "q": "The distance between Earth and Voyager 1 grows on every day of the year.",
+       "ok": false,
+       "why": "NASA: at times the distance between Earth and each Voyager actually decreases, because Earth moves around the Sun more quickly.",
+       "src": [
+        "NASA: Voyager frequently asked questions",
+        "https://science.nasa.gov/mission/voyager/frequently-asked-questions/"
+       ]
+      },
+      {
        "t": "live",
        "id": "voyagerLH",
+       "src": [
+        "NASA JPL Horizons, via this site's Voyager countdown",
+        "https://ssd.jpl.nasa.gov/horizons/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "voyagerRT",
        "src": [
         "NASA JPL Horizons, via this site's Voyager countdown",
         "https://ssd.jpl.nasa.gov/horizons/"
@@ -3028,7 +3071,7 @@
     },
     "adult": {
      "title": "Light-time, lookback and the edge we can see",
-     "mins": 15,
+     "mins": 18,
      "steps": [
       {
        "say": "Light-time is a ruler, and also a delay. You see the Moon about 1.3 seconds late and the Sun about 8 minutes 20 seconds late.",
@@ -3053,6 +3096,45 @@
       {
        "say": "Voyager 1, launched 5 September 1977, is now about {voyager.lh} light-hours ({voyager.au} AU) from Earth, computed from JPL ephemerides. NASA calculated it would reach one light-day, about 25.9 billion km, on 18 November 2026.",
        "live": "voyager",
+       "act": [
+        [
+         "universe",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "say": "Turn the ruler into a wait. A command sent now reaches Voyager 1 in about {voyager.lh} hours, and an immediate reply takes as long to return: about {voyager.rt} in all. The team that flies it has described waiting two days for a response.",
+       "live": "voyager",
+       "act": [
+        [
+         "universe",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "say": "A prediction before you go on. Voyager 1 is leaving at nearly 61,000 km an hour and never turns back. Can the wait for a reply still get shorter?",
+       "live": "voyager",
+       "act": [
+        [
+         "universe",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "say": "It can. NASA notes that at times the distance between Earth and each Voyager decreases, because Earth moves around the Sun more quickly than they travel. Voyager's distance from the Sun only grows; its distance from Earth rises and falls with our own orbit. Today it is {voyager.dir}, by about {voyager.kms} km every second.",
+       "live": "voyager",
+       "act": [
+        [
+         "universe",
+         "voyager"
+        ]
+       ]
+      },
+      {
+       "say": "Work one case by hand. Start at one light-day and make the Earth to Voyager distance 40 million km shorter. Light covers about 300,000 km a second, so the signal saves about 133 seconds: about 2 minutes 13 seconds each way, about 4 minutes 27 seconds on a command and its reply. Small beside a two-day wait, and still real.",
        "act": [
         [
          "universe",
@@ -3132,8 +3214,69 @@
        ]
       },
       {
+       "t": "mc",
+       "q": "The Earth to Voyager 1 distance becomes 40 million km shorter. About how much sooner does a one-way radio signal arrive?",
+       "a": [
+        "About 2 minutes 13 seconds",
+        "About 13 seconds",
+        "About 2 hours"
+       ],
+       "ok": 0,
+       "why": "40 million km divided by about 300,000 km per second is about 133 seconds. NASA gives light's speed as about 186,000 miles every second.",
+       "src": [
+        "NASA: Voyager 1: What is a light-day?",
+        "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Voyager 1 never turns back. How can its distance from Earth shrink for part of the year?",
+       "a": [
+        "Earth moves around the Sun more quickly than Voyager travels",
+        "Voyager slows down each winter",
+        "The Sun pulls Voyager back in"
+       ],
+       "ok": 0,
+       "why": "NASA: at times the distance between Earth and each Voyager actually decreases, because Earth moves around the Sun more quickly.",
+       "src": [
+        "NASA: Voyager frequently asked questions",
+        "https://science.nasa.gov/mission/voyager/frequently-asked-questions/"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "About how long does the Voyager team wait between sending a command and getting a response?",
+       "a": [
+        "About two days",
+        "About two hours",
+        "About two weeks"
+       ],
+       "ok": 0,
+       "why": "One light-day out and one back. NASA quotes the mission's project manager: you wait two days before you finally get a response.",
+       "src": [
+        "NASA: Where are Voyager 1 and Voyager 2 now?",
+        "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+       ]
+      },
+      {
        "t": "live",
        "id": "voyagerAU",
+       "src": [
+        "NASA JPL Horizons, via this site's Voyager countdown",
+        "https://ssd.jpl.nasa.gov/horizons/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "voyagerRT",
+       "src": [
+        "NASA JPL Horizons, via this site's Voyager countdown",
+        "https://ssd.jpl.nasa.gov/horizons/"
+       ]
+      },
+      {
+       "t": "live",
+       "id": "voyagerDir",
        "src": [
         "NASA JPL Horizons, via this site's Voyager countdown",
         "https://ssd.jpl.nasa.gov/horizons/"
