@@ -92,7 +92,7 @@ ${stat(F.stories, 'untold histories, built on primary sources', 'untold/')}
 <li><b>Worksheets that rebuild themselves:</b> print one with its answer key and the live questions come from that day’s data.</li>
 <li><b>Class mode, a new warm-up question every morning,</b> and the NGSS standards listed on every lesson.</li>
 <li><b>Models that admit they are models.</b> Take away Earth’s tilt. Double its spin. Move the Moon to the other side of the planet. Each one is labelled “Model, not live”.</li>
-<li><b>Built with teachers.</b> Two of these lessons began as a question an educator sent in. Send yours.</li>
+<li><b>Built from questions people send in.</b> Several lessons began as a question from an educator or a science writer. Send yours.</li>
 <li><b>No accounts, and nothing collected about students.</b></li>
 </ul></section>
 <section class="pt-card"><h3>Students</h3><p class="pt-tag">Homework has never looked like this.</p><ul>
