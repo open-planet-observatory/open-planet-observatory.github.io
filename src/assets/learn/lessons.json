@@ -1696,7 +1696,10 @@
      ]
     ],
     "thanks": {
-     "text": "The idea of comparing two journeys with a dot every 1,000 km, on a globe and on a flat map, was suggested by CommonRadar. The figure, the distances and the city positions are this site's own."
+     "head": "With thanks",
+     "text": "The idea of comparing two journeys with a dot every 1,000 km, on a globe and on a flat map, was suggested by CommonRadar, which drew the Rome pair on an OpenStreetMap map. The figure, the distances and the city positions in this lesson are this site's own.",
+     "label": "CommonRadar: Rome to Osaka and Kuala Lumpur in 1,000 km steps (uMap)",
+     "url": "https://umap.openstreetmap.fr/en/map/rome-to-osaka-and-kuala-lumpur-in-1000-km-steps_1502261"
     }
    },
    "levels": {

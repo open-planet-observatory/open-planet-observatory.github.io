@@ -366,7 +366,7 @@
       <div class="foot">Gaps marked ________ are filled from what the site shows on the day. Questions marked “today’s data” were built from the live data when this sheet was printed.</div>
       <div class="key"><h1>Answer key</h1><div class="meta">${esc(D.title)} · ${esc(lvl.label || '')}</div><h2>Answers</h2><ol>${kHTML}</ol>
       ${(T.goals || []).length ? `<h2>Goals</h2><ul>${T.goals.map(g => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}${(T.discuss || []).length ? `<h2>Talk about</h2><ul>${T.discuss.map(g => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}
-      ${T.thanks ? `<h2>${T.thanks.url ? 'Offline companion' : 'With thanks'}</h2><p>${esc(T.thanks.text)}</p>${T.thanks.url ? `<p class="src">${esc(T.thanks.label)} · ${esc(T.thanks.url)}</p>` : ''}` : ''}
+      ${T.thanks ? `<h2>${esc(T.thanks.head || (T.thanks.url ? 'Offline companion' : 'With thanks'))}</h2><p>${esc(T.thanks.text)}</p>${T.thanks.url ? `<p class="src">${esc(T.thanks.label)} · ${esc(T.thanks.url)}</p>` : ''}` : ''}
       ${(T.ngss || []).length ? `<h2>NGSS performance expectations</h2><ul>${T.ngss.map(n => `<li><b>${esc(n[0])}</b> ${esc(n[1])}</li>`).join('')}</ul><p class="src">${NGSS_NOTE}</p>` : ''}
       <div class="foot">theowlmanac.com · free public data for research and education · every figure links to its source on the site.</div></div></body></html>`;
     const f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0'; document.body.appendChild(f);
