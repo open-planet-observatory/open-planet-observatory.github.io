@@ -1674,6 +1674,601 @@
    }
   },
   {
+   "id": "mapdots",
+   "topic": "Earth",
+   "icon": "⋯",
+   "teacher": {
+    "goals": [
+     "The Earth is round, and no flat map can show all of it without stretching something.",
+     "A dot every 1,000 km makes the stretching visible: evenly spaced on a globe, pulled apart on a Mercator map away from the Equator.",
+     "Older learners: the shortest path over a sphere is a great circle; a Mercator map trades true distance for true compass direction."
+    ],
+    "discuss": [
+     "Before the dots appear: which journey looks longer on the flat map, and how sure are you?",
+     "The two journeys have the same number of dots. What does that tell you, and what does the spacing of the dots tell you?",
+     "If flat maps always stretch something, what would you want a map to keep true for a walker, a sailor, and someone comparing the sizes of countries?"
+    ],
+    "uses": "The Distance dots figure: the same two journeys on a round Earth and on a Mercator map, with a dot every 1,000 km. Distances and dot counts in the lesson are worked out in the browser from city positions. They are shortest paths over the Earth, not flight routes.",
+    "ngss": [
+     [
+      "4-ESS2-2",
+      "Analyze and interpret data from maps to describe patterns of Earth's features."
+     ]
+    ],
+    "thanks": {
+     "text": "The idea of comparing two journeys with a dot every 1,000 km, on a globe and on a flat map, was suggested by CommonRadar. The figure, the distances and the city positions are this site's own."
+    }
+   },
+   "levels": {
+    "k2": {
+     "title": "Which trip is longer?",
+     "mins": 8,
+     "steps": [
+      {
+       "say": "Hello, explorer! This is a flat map of the world. Two trips start in Rome. One goes to Osaka. One goes to Kuala Lumpur. Which line looks longer to you?",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         false
+        ]
+       ]
+      },
+      {
+       "say": "Let's measure with dots. Each dot is one giant step of 1,000 kilometres. Count the dots on each trip.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Both trips have {d.adots} dots! They are almost the same length. But look closely: on the top line the dots are far apart, so that line looks longer.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Now look at the round Earth. Here the dots are the same distance apart on both trips. This is how far apart they really are.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "globe",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "The Earth is round like a ball. To make a flat map, the ball has to be stretched, and this map stretches the top of the world the most.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "So a flat map can fool your eyes, and a globe helps you check. Next time you see a flat map, ask: where is it stretched?",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "both",
+         true
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "Both trips had the same number of dots. What does that tell you?",
+       "a": [
+        "They are about the same length",
+        "The top trip is much longer",
+        "The bottom trip is much longer"
+       ],
+       "ok": 0,
+       "why": "Each dot is 1,000 kilometres. The same number of dots means about the same distance."
+      },
+      {
+       "t": "tf",
+       "q": "A flat map of the whole world always stretches something.",
+       "ok": true,
+       "why": "Yes. The Earth is round, and a round thing cannot be made flat without stretching.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "On the flat map, where were the dots farthest apart?",
+       "a": [
+        "Near the top of the map",
+        "In the middle of the map",
+        "They were all the same"
+       ],
+       "ok": 0,
+       "why": "This kind of map stretches most near the top and bottom, far from the middle line called the Equator."
+      }
+     ]
+    },
+    "g35": {
+     "title": "Which journey is really longer?",
+     "mins": 12,
+     "steps": [
+      {
+       "say": "A flat map of the world, and two journeys from Rome: one to Osaka in Japan, one to Kuala Lumpur in Malaysia. Predict before you go on: which is longer, and by how much?",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         false
+        ]
+       ]
+      },
+      {
+       "say": "Now with a dot every 1,000 km. Rome to Osaka is {d.akm} km and has {d.adots} dots. Rome to Kuala Lumpur is {d.bkm} km and has {d.bdots} dots. Nearly the same! Yet on this map the Osaka line is {d.map} the other.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "The same two journeys on the round Earth. The dots are evenly spaced, as they should be: each one is 1,000 km from the last.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "globe",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Side by side. The journey to Osaka goes far north, up to {d.afar} degrees. This kind of map, called a Mercator map, stretches everything more the farther it is from the Equator. Up there it stretches distances {d.astretch} times.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "A test of that idea: two journeys along the Equator, from Quito. If the map only stretches away from the Equator, the dots here should be evenly spaced on both maps. Are they?",
+       "act": [
+        [
+         "dots",
+         "equator",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "One more. London to Tokyo against London to Johannesburg. On the flat map the Tokyo line is {d.map} the other. On the Earth it is only {d.real} the other.",
+       "live": "dots:tokyo",
+       "act": [
+        [
+         "dots",
+         "tokyo",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "The shortest path over a round Earth is called a great circle. On a flat map it often looks like a curve, which is why long journeys seem to bend. Try your own cities with the menus under the maps.",
+       "act": [
+        [
+         "dots",
+         "tokyo",
+         "both",
+         true
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "What is the shortest path between two points on the surface of a sphere called?",
+       "a": [
+        "A great circle",
+        "A straight map line",
+        "A time zone"
+       ],
+       "ok": 0,
+       "why": "USGS: a great circle is the shortest path between two points on the surface of a sphere.",
+       "src": [
+        "USGS: Great Circle",
+        "https://www.usgs.gov/media/images/great-circlegif"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": "Every flat map of the round Earth is distorted somewhere.",
+       "ok": true,
+       "why": "USGS: every flat map of a curved surface is distorted.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "On a Mercator map Greenland looks larger than South America. What is true?",
+       "a": [
+        "South America is about eight times as large",
+        "They are the same size",
+        "Greenland is twice as large"
+       ],
+       "ok": 0,
+       "why": "USGS: Greenland looks larger than South America, although South America is eight times as large in reality.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "On the Mercator map, where were the dots farthest apart?",
+       "a": [
+        "Far from the Equator",
+        "On the Equator",
+        "Everywhere the same"
+       ],
+       "ok": 0,
+       "why": "The map stretches more and more toward the poles, so equal steps of 1,000 km look longer and longer there."
+      }
+     ]
+    },
+    "g68": {
+     "title": "Test a flat map with dots",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "A claim to test: a flat map shows which of two journeys is longer. Here are two from Rome on a Mercator map. Write down which looks longer and by roughly how much.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         false
+        ]
+       ]
+      },
+      {
+       "say": "The measurement. A dot every 1,000 km of real distance: Rome to Osaka {d.akm} km, Rome to Kuala Lumpur {d.bkm} km. On the Earth the first is {d.real} the second. On the map its line is {d.map} the other. The claim fails.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Where does the extra length come from? Look at the gaps between dots, not the lines. Each gap is the same 1,000 km, so wherever the gaps are wide, the map is stretching.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "The control: the same journeys on a globe, where equal distances look equal. The shortest path over a sphere is a great circle, and that is what both lines are.",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "globe",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "The rule behind it. A Mercator map stretches distances by 1 divided by the cosine of the latitude: 1 at the Equator, 2 at 60 degrees, and without limit at the poles, which is why the poles cannot be shown on it at all. The Osaka path reaches {d.afar} degrees north: {d.astretch} times.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Test the rule where it predicts no stretch. Two journeys from Quito along the Equator: on the Earth the first is {d.real} the second, and on the map its line is {d.map} the other. The map is honest here.",
+       "live": "dots:equator",
+       "act": [
+        [
+         "dots",
+         "equator",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "A harder case. New York to Madrid and New York to Lima are nearly the same distance. Notice the Madrid path: both cities are near 40 degrees north, yet the shortest path bows north of both on the flat map.",
+       "act": [
+        [
+         "dots",
+         "atlantic",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Why keep such a map? It was made in 1569 for sailors, and it has one property no other has: a straight line on it is a constant compass direction. It gave up true distance to keep true direction. Every flat map makes a trade like that.",
+       "act": [
+        [
+         "dots",
+         "atlantic",
+         "both",
+         true
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "What is a great circle?",
+       "a": [
+        "The shortest path between two points on the surface of a sphere",
+        "Any line of latitude",
+        "The edge of a flat map"
+       ],
+       "ok": 0,
+       "why": "USGS: the shortest path between two points on the surface of a sphere.",
+       "src": [
+        "USGS: Great Circle",
+        "https://www.usgs.gov/media/images/great-circlegif"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "Why can't the poles be shown on a Mercator map?",
+       "a": [
+        "On that map they would be infinitely far away",
+        "They are covered in ice",
+        "Nobody has mapped them"
+       ],
+       "ok": 0,
+       "why": "USGS: the poles cannot be shown on a Mercator projection, because they are infinitely far away on it.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "What did the Mercator map of 1569 keep true, for sailors?",
+       "a": [
+        "Compass directions, as straight lines",
+        "The sizes of countries",
+        "Distances everywhere"
+       ],
+       "ok": 0,
+       "why": "USGS: it shows compass directions as straight lines, so a navigator could draw a straight line to a destination and sail in that direction.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "By the rule in this lesson, how much does a Mercator map stretch distances at 60 degrees north?",
+       "a": [
+        "2 times",
+        "1.2 times",
+        "10 times"
+       ],
+       "ok": 0,
+       "why": "1 divided by the cosine of 60 degrees is 2."
+      },
+      {
+       "t": "tf",
+       "q": "On a Mercator map, the journey with the longer line is always the longer journey.",
+       "ok": false,
+       "why": "Rome to Osaka and Rome to Kuala Lumpur are nearly the same distance, yet one line is far longer on the map. Distances at high latitudes appear larger than they are.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      }
+     ]
+    },
+    "adult": {
+     "title": "What a flat map costs",
+     "mins": 15,
+     "steps": [
+      {
+       "say": "Two journeys from Rome on a Mercator map, one of the most commonly used projections. Before any numbers: which is longer, and by how much?",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "flat",
+         false
+        ]
+       ]
+      },
+      {
+       "say": "Measured over the Earth: {d.akm} km to Osaka, {d.bkm} km to Kuala Lumpur, so the first is {d.real} the second. Measured on the map, its line is {d.map} the other. The dots, one per 1,000 km, show where the map adds length.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "The cost is exact. Mercator stretches distances by 1 over the cosine of the latitude, the same in every direction at a point, which keeps shapes and angles locally true. Areas therefore grow by the square: 4 times at 60 degrees. The Osaka path peaks at {d.afar} degrees, a stretch of {d.astretch}.",
+       "live": "dots:rome",
+       "act": [
+        [
+         "dots",
+         "rome",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "Along the Equator the stretch is 1 and the map is faithful: from Quito, the first journey is {d.real} the second on the Earth, and its line is {d.map} the other on the map.",
+       "live": "dots:equator",
+       "act": [
+        [
+         "dots",
+         "equator",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "London to Tokyo against London to Johannesburg: {d.akm} km and {d.bkm} km. On the Earth the first is {d.real} the second; on the map its line is {d.map} the other. The farther from the Equator a journey goes, the more this map overstates it.",
+       "live": "dots:tokyo",
+       "act": [
+        [
+         "dots",
+         "tokyo",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "What it buys. On a Mercator map a straight line is a constant compass bearing, the property it was designed for in 1569. The shortest path, a great circle, is generally not that straight line: New York to Madrid bows north of both cities.",
+       "act": [
+        [
+         "dots",
+         "atlantic",
+         "both",
+         true
+        ]
+       ]
+      },
+      {
+       "say": "What this figure leaves out. The paths are great circles on a sphere, with distances from an ellipsoid model of the Earth; they differ by a fraction of a percent. They are not flight routes, which bend for winds and airspace. And Mercator is one projection of many: each keeps something true and gives something up. Try your own pairs.",
+       "act": [
+        [
+         "dots",
+         "atlantic",
+         "both",
+         true
+        ]
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "t": "mc",
+       "q": "What is the shortest path between two points on the surface of a sphere?",
+       "a": [
+        "A great circle",
+        "A line of constant compass bearing",
+        "A line of latitude"
+       ],
+       "ok": 0,
+       "why": "USGS: a great circle is the shortest path between two points on the surface of a sphere.",
+       "src": [
+        "USGS: Great Circle",
+        "https://www.usgs.gov/media/images/great-circlegif"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "What does a straight line on a Mercator map represent?",
+       "a": [
+        "A constant compass direction",
+        "The shortest path",
+        "A line of equal distance from the Equator"
+       ],
+       "ok": 0,
+       "why": "USGS: the projection shows compass directions as straight lines in all directions from all points.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "On a Mercator map Greenland looks larger than South America. In reality?",
+       "a": [
+        "South America is about eight times as large",
+        "They are about equal",
+        "Greenland is about twice as large"
+       ],
+       "ok": 0,
+       "why": "USGS: South America is eight times as large in reality.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      },
+      {
+       "t": "mc",
+       "q": "If Mercator stretches distances 2 times at 60 degrees, how much does it enlarge areas there?",
+       "a": [
+        "4 times",
+        "2 times",
+        "8 times"
+       ],
+       "ok": 0,
+       "why": "The stretch is the same in both directions, so areas grow by its square: 2 times 2."
+      },
+      {
+       "t": "tf",
+       "q": "A projection exists that shows area, shape, scale and direction all accurately at once.",
+       "ok": false,
+       "why": "USGS: no single projection can accurately portray area, shape, scale and direction.",
+       "src": [
+        "USGS: Exploring Maps",
+        "https://pubs.usgs.gov/unnumbered/70043847/report.pdf"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "sky",
    "topic": "Space",
    "icon": "☾",
