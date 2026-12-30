@@ -109,7 +109,9 @@ let justLooking=false;try{justLooking=localStorage.getItem('owl-why')==='look'}c
 // a #page= link (the Untold reading pages' "See it on the live globe", "About the site") starts on that section instead of
 // Situations, so the address and the panel never flash to #panel=situations first (7 Dec 2026 live test); page.js expands it
 const wp=window.__wantPage&&PANELS.some(p=>p[0]===window.__wantPage)?window.__wantPage:'';
-if(wp){window.__pgBack=true;try{openPanel(wp)}finally{window.__pgBack=false}}else if(hp&&PANELS.some(p=>p[0]===hp))openPanel(hp);else if(innerWidth>860&&!justLooking)openPanel('situations');else closeDrawer();
+if(wp){window.__pgBack=true;try{openPanel(wp)}finally{window.__pgBack=false}}else if(hp&&PANELS.some(p=>p[0]===hp))openPanel(hp);else if(innerWidth>860&&!justLooking&&!window.__wantPage)openPanel('situations');else closeDrawer();
+// (30 Dec 2026) a #page= link to a page that is not a panel (Distance dots, Why The Owlmanac) no longer opens Situations on wide
+// screens first: page.js follows whichever panel is open, so Situations replaced the page the link asked for
 if(innerWidth<=860)html.classList.add('rail-closed');
 
 // regions
